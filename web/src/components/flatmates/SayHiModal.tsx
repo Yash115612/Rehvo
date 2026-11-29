@@ -69,31 +69,43 @@ export const SayHiModal: React.FC<SayHiModalProps> = ({ flatmate, isOpen, onClos
         </div>
 
         {/* Action Header */}
-        <div className="bg-gradient-to-r from-[#0F766E] to-[#064E3B] p-4 rounded-2xl text-white space-y-1">
-          <div className="text-xs font-black uppercase tracking-wider text-emerald-200 flex items-center gap-1.5">
-            <MessageSquare className="w-3.5 h-3.5" />
-            <span>Chat on the REHVO App</span>
+        <div className="bg-gradient-to-r from-[#001741] to-[#0B1F3A] p-4 rounded-2xl text-white space-y-1">
+          <div className="text-xs font-black uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+            <MessageSquare className="w-3.5 h-3.5 text-[#F97316]" />
+            <span>Connect with {flatmate.name.split(' ')[0]}</span>
           </div>
-          <p className="text-xs text-emerald-100/90 font-medium leading-relaxed">
-            To message {flatmate.name.split(' ')[0]} directly and find shared flats without middlemen, download the REHVO mobile app.
+          <p className="text-xs text-slate-200 font-medium leading-relaxed">
+            Message directly with 100% verified KYC identity. No middlemen or broker interference.
           </p>
         </div>
 
+        {/* Web App Direct Chat Action */}
+        <div className="space-y-2">
+          <Link
+            href="/chat"
+            onClick={onClose}
+            className="w-full h-11 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white font-extrabold text-xs flex items-center justify-center gap-2 transition shadow-md shadow-orange-950/20 active:scale-95"
+          >
+            <MessageSquare className="w-4 h-4" />
+            <span>Start Direct Chat in Web App</span>
+          </Link>
+        </div>
+
         {/* QR Code Section */}
-        <div className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] flex items-center gap-4">
-          <div className="w-20 h-20 bg-white rounded-xl p-1.5 border border-[#CBD5E1] shadow-xs flex items-center justify-center shrink-0">
-            <QrCode className="w-full h-full text-[#031B2A]" />
+        <div className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] flex items-center gap-4">
+          <div className="w-16 h-16 bg-white rounded-xl p-1.5 border border-[#D9E0E8] shadow-xs flex items-center justify-center shrink-0">
+            <QrCode className="w-full h-full text-[#001741]" />
           </div>
           <div className="space-y-0.5">
-            <div className="text-[11px] font-black text-[#0F766E] uppercase tracking-wider flex items-center gap-1">
+            <div className="text-[11px] font-black text-[#F97316] uppercase tracking-wider flex items-center gap-1">
               <Smartphone className="w-3 h-3" />
-              <span>Scan with phone</span>
+              <span>Mobile App Sync</span>
             </div>
-            <div className="text-xs font-black text-[#031B2A]">
-              Instant App Store Download
+            <div className="text-xs font-black text-[#182230]">
+              Instant Push Notifications
             </div>
-            <p className="text-[11px] text-[#64748B] leading-tight">
-              Open your camera to install on iPhone or Android.
+            <p className="text-[11px] text-[#5B6573] leading-tight">
+              Scan with phone to receive instant WhatsApp &amp; mobile alerts.
             </p>
           </div>
         </div>

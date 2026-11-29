@@ -30,32 +30,30 @@ export const PropertyDownloadActions: React.FC<PropertyDownloadActionsProps> = (
   return (
     <>
       <div className="pt-2 space-y-2.5">
-        {/* Primary Action Button: Rent on REHVO App */}
-        <button
-          type="button"
-          onClick={handleOpenRent}
-          className="w-full h-12 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs font-black flex items-center justify-center gap-2 shadow-md transition active:scale-98 cursor-pointer"
+        {/* Primary Action Button: Schedule Physical Visit */}
+        <Link
+          href="/visits"
+          className="w-full h-12 rounded-xl bg-[#001741] hover:bg-[#0B1F3A] text-white text-xs font-black flex items-center justify-center gap-2 shadow-md transition active:scale-95 cursor-pointer"
         >
-          <CalendarCheck className="w-4 h-4" />
-          <span>Rent &bull; Book Free Physical Visit</span>
-        </button>
+          <CalendarCheck className="w-4 h-4 text-[#F97316]" />
+          <span>Book Free Physical Walkthrough</span>
+        </Link>
 
         {/* Secondary Action Button: Direct Chat with Landlord */}
-        <button
-          type="button"
-          onClick={handleOpenChat}
-          className="w-full h-12 rounded-full bg-[#CCFBF1] hover:bg-[#99F6E4] text-[#064E3B] text-xs font-black flex items-center justify-center gap-2 transition active:scale-98 cursor-pointer"
+        <Link
+          href="/chat"
+          className="w-full h-12 rounded-xl bg-[#FFF7ED] hover:bg-[#FFEDD5] text-[#001741] border border-[#FED7AA] text-xs font-black flex items-center justify-center gap-2 transition active:scale-95 cursor-pointer"
         >
-          <MessageSquare className="w-4 h-4 text-[#0F766E]" />
-          <span>Direct Chat with Landlord (App Only)</span>
-        </button>
+          <MessageSquare className="w-4 h-4 text-[#F97316]" />
+          <span>Direct Chat with Verified Owner</span>
+        </Link>
 
         {/* Quick App Store Link */}
         <div className="text-center pt-2">
           <button
             type="button"
             onClick={handleOpenRent}
-            className="text-[11px] text-[#0F766E] hover:underline inline-flex items-center gap-1 font-bold cursor-pointer"
+            className="text-[11px] text-[#F97316] hover:underline inline-flex items-center gap-1 font-bold cursor-pointer"
           >
             <Smartphone className="w-3.5 h-3.5" />
             <span>Scan QR or Download REHVO App &rarr;</span>
@@ -64,19 +62,18 @@ export const PropertyDownloadActions: React.FC<PropertyDownloadActionsProps> = (
       </div>
 
       {/* Mobile Sticky Bottom CTA Bar */}
-      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-[#E2E8F0] p-3 px-4 flex items-center justify-between gap-3 shadow-2xl">
+      <div className="lg:hidden fixed bottom-14 left-0 right-0 z-30 bg-white/95 backdrop-blur-xl border-t border-[#D9E0E8] p-3 px-4 flex items-center justify-between gap-3 shadow-2xl">
         <div>
-          <div className="text-[10px] font-bold text-[#64748B] uppercase">Monthly Rent</div>
-          <div className="text-lg font-black text-[#031B2A] tracking-tight">{formattedPrice}</div>
+          <div className="text-[10px] font-bold text-[#5B6573] uppercase">Monthly Rent</div>
+          <div className="text-lg font-black text-[#182230] tracking-tight">{formattedPrice}</div>
         </div>
-        <button
-          type="button"
-          onClick={handleOpenRent}
-          className="flex-1 max-w-[200px] h-11 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs font-black flex items-center justify-center gap-1.5 shadow-md transition active:scale-98 cursor-pointer"
+        <Link
+          href="/visits"
+          className="flex-1 max-w-[200px] h-11 rounded-xl bg-[#001741] hover:bg-[#0B1F3A] text-white text-xs font-black flex items-center justify-center gap-1.5 shadow-md transition active:scale-95 cursor-pointer"
         >
-          <CalendarCheck className="w-3.5 h-3.5" />
-          <span>Rent on App</span>
-        </button>
+          <CalendarCheck className="w-3.5 h-3.5 text-[#F97316]" />
+          <span>Book Walkthrough</span>
+        </Link>
       </div>
 
       {/* App Download Modal */}

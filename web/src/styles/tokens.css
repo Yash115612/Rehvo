@@ -20,21 +20,21 @@
   --rehvo-orange-border: #FED7AA;
 
   /* Backgrounds & Surfaces */
-  --rehvo-bg: #FFFFFF;
-  --rehvo-background: #FFFFFF;
+  --rehvo-bg: #F5F7FA;
+  --rehvo-background: #F5F7FA;
   --rehvo-surface: #FFFFFF;
   --rehvo-surface-subtle: #F8FAFC;
   --rehvo-surface-muted: #F1F5F9;
 
   /* Text Hierarchy */
-  --rehvo-text-primary: #001741;
+  --rehvo-text-primary: #182230;
   --rehvo-text-body: #334155;
-  --rehvo-text-secondary: #475569;
+  --rehvo-text-secondary: #5B6573;
   --rehvo-text-muted: #64748B;
   --rehvo-text-inverted: #FFFFFF;
 
   /* Borders */
-  --rehvo-border: #E2E8F0;
+  --rehvo-border: #D9E0E8;
   --rehvo-border-subtle: #F1F5F9;
   --rehvo-border-strong: #CBD5E1;
 

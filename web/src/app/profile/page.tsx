@@ -25,6 +25,11 @@ import {
   Home,
   Sparkles,
   AlertCircle,
+  Coins,
+  KeyRound,
+  Calendar,
+  MessageCircle,
+  LayoutDashboard,
 } from 'lucide-react';
 import { useAuth } from '@/lib/auth/AuthContext';
 import { updateProfile } from '@/services/profile';
@@ -152,36 +157,36 @@ export default function ProfileHubPage() {
 
               <div className="space-y-1">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <h1 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+                  <h1 className="text-2xl sm:text-3xl font-black text-[#182230] tracking-tight">
                     {displayName}
                   </h1>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#CCFBF1] text-[#064E3B] text-[10px] font-black uppercase tracking-wider">
-                    <ShieldCheck className="w-3 h-3 text-[#0F766E]" />
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-black uppercase tracking-wider border border-emerald-200">
+                    <ShieldCheck className="w-3 h-3 text-emerald-600" />
                     <span>{profile?.verification_status === 'verified' ? 'Verified Member' : 'Member'}</span>
                   </span>
                 </div>
 
-                <div className="flex items-center gap-4 text-xs font-semibold text-[#64748B] flex-wrap">
+                <div className="flex items-center gap-4 text-xs font-semibold text-[#5B6573] flex-wrap">
                   <span className="flex items-center gap-1">
-                    <Mail className="w-3.5 h-3.5 text-[#94A3B8]" />
+                    <Mail className="w-3.5 h-3.5 text-slate-400" />
                     <span>{user.email}</span>
                   </span>
                   {profile?.phone && (
                     <span className="flex items-center gap-1">
-                      <Phone className="w-3.5 h-3.5 text-[#94A3B8]" />
+                      <Phone className="w-3.5 h-3.5 text-slate-400" />
                       <span>{profile.phone}</span>
                     </span>
                   )}
                   {profile?.locality && (
                     <span className="flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-[#94A3B8]" />
+                      <MapPin className="w-3.5 h-3.5 text-slate-400" />
                       <span>{profile.locality}, {profile.city || 'Mumbai'}</span>
                     </span>
                   )}
                 </div>
 
                 {profile?.occupation && (
-                  <div className="text-xs font-medium text-[#0F766E] flex items-center gap-1 pt-0.5">
+                  <div className="text-xs font-medium text-[#F97316] flex items-center gap-1 pt-0.5">
                     <Briefcase className="w-3.5 h-3.5" />
                     <span>{profile.occupation}</span>
                   </div>
@@ -194,9 +199,9 @@ export default function ProfileHubPage() {
               <button
                 type="button"
                 onClick={() => setEditModalOpen(true)}
-                className="flex-1 sm:flex-initial h-10 px-4 rounded-full bg-[#F0FDFA] hover:bg-[#CCFBF1] text-[#0F766E] border border-[#99F6E4] text-xs font-black flex items-center justify-center gap-1.5 transition cursor-pointer"
+                className="flex-1 sm:flex-initial h-10 px-4 rounded-xl bg-[#FFF7ED] hover:bg-[#FFEDD5] text-[#001741] border border-[#FED7AA] text-xs font-black flex items-center justify-center gap-1.5 transition cursor-pointer"
               >
-                <Edit3 className="w-3.5 h-3.5" />
+                <Edit3 className="w-3.5 h-3.5 text-[#F97316]" />
                 <span>Edit Profile</span>
               </button>
 
@@ -219,52 +224,165 @@ export default function ProfileHubPage() {
           )}
         </div>
 
+        {/* R-Cash Coin Rewards Hub */}
+        <div className="bg-gradient-to-r from-[#001741] to-[#0B1F3A] rounded-[28px] p-6 sm:p-7 text-white shadow-md flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="flex items-center gap-4">
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-white shadow-lg shrink-0">
+              <Coins className="w-8 h-8 text-white" />
+            </div>
+            <div>
+              <span className="text-[10px] uppercase font-bold text-amber-300 tracking-wider block">
+                REHVO Loyalty Wallet
+              </span>
+              <h2 className="text-2xl font-black text-white mt-0.5">840 R-Cash Coins Available</h2>
+              <p className="text-xs text-slate-300 mt-1">
+                Earn 1% cash-back on every rent payment. Redeemable for rent discounts and verified home services.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <Link
+              href="/rental"
+              className="px-5 py-2.5 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-black transition active:scale-95 shadow-md shadow-orange-950/40 whitespace-nowrap"
+            >
+              Pay Rent &amp; Earn
+            </Link>
+          </div>
+        </div>
+
+        {/* Web App Workspaces Grid */}
+        <div>
+          <h3 className="text-base font-black text-[#182230] mb-4">My REHVO Workspaces</h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <Link
+              href="/rental"
+              className="bg-white rounded-[24px] p-5 border border-[#D9E0E8] shadow-sm hover:shadow-md hover:border-[#F97316]/50 transition flex flex-col justify-between group"
+            >
+              <div className="flex items-center justify-between mb-3">
+                <div className="w-10 h-10 rounded-xl bg-[#FFF7ED] text-[#F97316] flex items-center justify-center">
+                  <KeyRound className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-black uppercase text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
+                  Active
+                </span>
+              </div>
+              <div>
+                <h4 className="text-sm font-black text-[#182230] group-hover:text-[#F97316] transition">
+                  My Rental Tenancy
+                </h4>
+                <p className="text-xs text-[#5B6573] mt-0.5">Move-in baseline, maintenance tickets, receipts</p>
+              </div>
+            </Link>
+
+            <Link
+              href="/owner"
+              className="bg-white rounded-[24px] p-5 border border-[#D9E0E8] shadow-sm hover:shadow-md hover:border-[#001741]/50 transition flex flex-col justify-between group"
+            >
+              <div className="flex items-center justify-between mb-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                  <LayoutDashboard className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-black uppercase text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full">
+                  Host
+                </span>
+              </div>
+              <div>
+                <h4 className="text-sm font-black text-[#182230] group-hover:text-[#001741] transition">
+                  Owner Hub
+                </h4>
+                <p className="text-xs text-[#5B6573] mt-0.5">Listings, leads, scheduled walkthroughs, OTP</p>
+              </div>
+            </Link>
+
+            <Link
+              href="/visits"
+              className="bg-white rounded-[24px] p-5 border border-[#D9E0E8] shadow-sm hover:shadow-md hover:border-indigo-500/50 transition flex flex-col justify-between group"
+            >
+              <div className="flex items-center justify-between mb-3">
+                <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
+                  <Calendar className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-black uppercase text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full">
+                  Visits
+                </span>
+              </div>
+              <div>
+                <h4 className="text-sm font-black text-[#182230] group-hover:text-indigo-700 transition">
+                  Scheduled Visits
+                </h4>
+                <p className="text-xs text-[#5B6573] mt-0.5">Direct homeowner in-person walkthroughs</p>
+              </div>
+            </Link>
+
+            <Link
+              href="/chat"
+              className="bg-white rounded-[24px] p-5 border border-[#D9E0E8] shadow-sm hover:shadow-md hover:border-emerald-500/50 transition flex flex-col justify-between group"
+            >
+              <div className="flex items-center justify-between mb-3">
+                <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                  <MessageCircle className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-black uppercase text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
+                  Chat
+                </span>
+              </div>
+              <div>
+                <h4 className="text-sm font-black text-[#182230] group-hover:text-emerald-700 transition">
+                  Direct Messages
+                </h4>
+                <p className="text-xs text-[#5B6573] mt-0.5">Chat with verified landlords and flatmates</p>
+              </div>
+            </Link>
+          </div>
+        </div>
+
         {/* Quick Stats Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <Link
             href="/search"
-            className="bg-white rounded-[26px] p-6 border border-[#E2E8F0] shadow-card hover:shadow-card-hover hover:border-[#0F766E]/40 transition flex items-center justify-between group"
+            className="bg-white rounded-[24px] p-6 border border-[#D9E0E8] shadow-sm hover:shadow-md transition flex items-center justify-between group"
           >
             <div className="space-y-1">
-              <div className="text-[11px] font-bold text-[#64748B] uppercase">Saved Homes</div>
-              <div className="text-3xl font-black text-[#031B2A]">{savedPropertyIds.length}</div>
-              <div className="text-[11px] text-[#0F766E] font-bold flex items-center gap-1 group-hover:underline">
+              <div className="text-[11px] font-bold text-[#5B6573] uppercase">Saved Homes</div>
+              <div className="text-3xl font-black text-[#182230]">{savedPropertyIds.length}</div>
+              <div className="text-[11px] text-[#F97316] font-bold flex items-center gap-1 group-hover:underline">
                 <span>Browse listings</span>
                 <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
               </div>
             </div>
-            <div className="w-12 h-12 rounded-2xl bg-[#EEF2FF] text-[#4F46E5] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center">
               <Heart className="w-6 h-6" />
             </div>
           </Link>
 
           <Link
             href="/list-property"
-            className="bg-white rounded-[26px] p-6 border border-[#E2E8F0] shadow-card hover:shadow-card-hover hover:border-[#0F766E]/40 transition flex items-center justify-between group"
+            className="bg-white rounded-[24px] p-6 border border-[#D9E0E8] shadow-sm hover:shadow-md transition flex items-center justify-between group"
           >
             <div className="space-y-1">
-              <div className="text-[11px] font-bold text-[#64748B] uppercase">List Property</div>
-              <div className="text-xl font-black text-[#031B2A]">
+              <div className="text-[11px] font-bold text-[#5B6573] uppercase">List Property</div>
+              <div className="text-xl font-black text-[#182230]">
                 {hasPublishedProperty ? 'Active Listing' : 'Post Flat'}
               </div>
-              <div className="text-[11px] text-[#0F766E] font-bold flex items-center gap-1 group-hover:underline">
+              <div className="text-[11px] text-[#F97316] font-bold flex items-center gap-1 group-hover:underline">
                 <span>Add new listing</span>
                 <PlusCircle className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
               </div>
             </div>
-            <div className="w-12 h-12 rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-2xl bg-[#FFF7ED] text-[#F97316] flex items-center justify-center">
               <Building2 className="w-6 h-6" />
             </div>
           </Link>
 
           <Link
             href="/flatmates"
-            className="bg-white rounded-[26px] p-6 border border-[#E2E8F0] shadow-card hover:shadow-card-hover hover:border-[#0F766E]/40 transition flex items-center justify-between group"
+            className="bg-white rounded-[24px] p-6 border border-[#D9E0E8] shadow-sm hover:shadow-md transition flex items-center justify-between group"
           >
             <div className="space-y-1">
-              <div className="text-[11px] font-bold text-[#64748B] uppercase">Flatmates</div>
-              <div className="text-xl font-black text-[#031B2A]">Find Roommates</div>
-              <div className="text-[11px] text-[#0F766E] font-bold flex items-center gap-1 group-hover:underline">
+              <div className="text-[11px] font-bold text-[#5B6573] uppercase">Flatmates</div>
+              <div className="text-xl font-black text-[#182230]">Find Roommates</div>
+              <div className="text-[11px] text-[#F97316] font-bold flex items-center gap-1 group-hover:underline">
                 <span>Explore profiles</span>
                 <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
               </div>
@@ -276,19 +394,19 @@ export default function ProfileHubPage() {
         </div>
 
         {/* Useful Quick Hub Links */}
-        <div className="bg-gradient-to-r from-[#0F766E] to-[#064E3B] rounded-[32px] p-8 text-white shadow-card-hover relative overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="bg-gradient-to-r from-[#001741] to-[#0B1F3A] rounded-[28px] p-7 text-white shadow-md relative overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-2 text-center sm:text-left">
-            <span className="px-3 py-1 rounded-full bg-white/15 text-[#CCFBF1] text-[10px] font-black uppercase tracking-wider">
-              REHVO Marketplace
+            <span className="px-3 py-1 rounded-full bg-white/15 text-slate-200 text-[10px] font-black uppercase tracking-wider">
+              Zero Brokerage Marketplace
             </span>
             <h2 className="text-2xl font-black tracking-tight">Looking to list your property?</h2>
-            <p className="text-xs text-[#CCFBF1]/90 max-w-lg font-medium">
+            <p className="text-xs text-slate-300 max-w-lg font-medium">
               List your Mumbai flat, room, or commercial space in 2 minutes. Connect with verified tenants with transparent pricing.
             </p>
           </div>
           <Link
             href="/list-property"
-            className="h-11 px-6 rounded-full bg-white hover:bg-[#CCFBF1] text-[#064E3B] text-xs font-black flex items-center gap-2 shadow-md transition shrink-0"
+            className="h-11 px-6 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-black flex items-center gap-2 shadow-md transition shrink-0"
           >
             <span>List Property Now</span>
             <ArrowRight className="w-4 h-4" />

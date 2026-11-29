@@ -34,18 +34,18 @@ const config: Config = {
           'orange-border': '#FED7AA',
 
           // Surfaces & Backgrounds
-          bg: '#FFFFFF',
-          background: '#FFFFFF',
+          bg: '#F5F7FA',
+          background: '#F5F7FA',
           surface: '#FFFFFF',
           'surface-subtle': '#F8FAFC',
           'surface-muted': '#F1F5F9',
 
           // Text & Borders
-          primary: '#001741',
+          primary: '#182230',
           body: '#334155',
-          secondary: '#475569',
+          secondary: '#5B6573',
           muted: '#64748B',
-          border: '#E2E8F0',
+          border: '#D9E0E8',
           'border-subtle': '#F1F5F9',
           'border-focus': '#CBD5E1',
 

@@ -4,6 +4,7 @@ import './globals.css';
 import '@/styles/theme.css';
 import { Navbar } from '@/components/v10/Navbar';
 import { Footer } from '@/components/v10/Footer';
+import { AppBottomNav } from '@/components/layout/AppBottomNav';
 import { Providers } from '@/components/Providers';
 import { generateOrganizationSchema, generateWebSiteSchema } from '@/lib/seo/schema';
 import { ErrorBoundary } from '@/components/common/ErrorBoundary';
@@ -187,6 +188,7 @@ export default function RootLayout({
               {children}
             </main>
             <Footer />
+            <AppBottomNav />
           </ErrorBoundary>
         </Providers>
       </body>

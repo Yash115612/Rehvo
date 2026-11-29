@@ -22,6 +22,10 @@ import {
   User,
   LogOut,
   Heart,
+  KeyRound,
+  Calendar,
+  MessageCircle,
+  LayoutDashboard,
 } from 'lucide-react';
 import { useAuth } from '@/lib/auth/AuthContext';
 import { useHeroTheme } from '@/components/v10/HeroThemeContext';
@@ -346,7 +350,41 @@ export const Navbar: React.FC = () => {
                         className="w-full px-3 py-2 rounded-xl flex items-center gap-2 hover:bg-[#FFF7ED] transition"
                       >
                         <User className="w-3.5 h-3.5 text-slate-400" />
-                        <span>Profile & Account</span>
+                        <span>Profile & Rewards</span>
+                      </Link>
+                      <Link
+                        href="/rental"
+                        onClick={() => setUserDropdownOpen(false)}
+                        className="w-full px-3 py-2 rounded-xl flex items-center gap-2 hover:bg-[#FFF7ED] transition"
+                      >
+                        <KeyRound className="w-3.5 h-3.5 text-[#F97316]" />
+                        <span>My Rental Tenancy</span>
+                      </Link>
+                      <Link
+                        href="/owner"
+                        onClick={() => setUserDropdownOpen(false)}
+                        className="w-full px-3 py-2 rounded-xl flex items-center gap-2 hover:bg-[#FFF7ED] transition"
+                      >
+                        <LayoutDashboard className="w-3.5 h-3.5 text-blue-600" />
+                        <span>Owner Dashboard</span>
+                      </Link>
+                      <Link
+                        href="/visits"
+                        onClick={() => setUserDropdownOpen(false)}
+                        className="w-full px-3 py-2 rounded-xl flex items-center gap-2 hover:bg-[#FFF7ED] transition"
+                      >
+                        <Calendar className="w-3.5 h-3.5 text-indigo-600" />
+                        <span>Scheduled Visits</span>
+                      </Link>
+                      <Link
+                        href="/chat"
+                        onClick={() => setUserDropdownOpen(false)}
+                        className="w-full px-3 py-2 rounded-xl flex items-center justify-between hover:bg-[#FFF7ED] transition"
+                      >
+                        <div className="flex items-center gap-2">
+                          <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
+                          <span>Messages & Chat</span>
+                        </div>
                       </Link>
                       <Link
                         href="/favorites"
@@ -506,6 +544,47 @@ export const Navbar: React.FC = () => {
                     </Link>
                   );
                 })}
+              </div>
+
+              {/* Web App Workspace Hub */}
+              <div className="pt-3 space-y-1.5">
+                <span className="text-[10px] font-black uppercase tracking-wider text-[#64748B] px-1 mb-1 block">
+                  My Workspaces
+                </span>
+                <div className="grid grid-cols-2 gap-2">
+                  <Link
+                    href="/rental"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="p-2.5 rounded-xl bg-slate-50 hover:bg-[#FFF7ED] border border-slate-100 flex items-center gap-2 transition"
+                  >
+                    <KeyRound className="w-3.5 h-3.5 text-[#F97316]" />
+                    <span className="text-xs font-bold text-[#001741]">My Rental</span>
+                  </Link>
+                  <Link
+                    href="/owner"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="p-2.5 rounded-xl bg-slate-50 hover:bg-[#FFF7ED] border border-slate-100 flex items-center gap-2 transition"
+                  >
+                    <LayoutDashboard className="w-3.5 h-3.5 text-blue-600" />
+                    <span className="text-xs font-bold text-[#001741]">Owner Hub</span>
+                  </Link>
+                  <Link
+                    href="/visits"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="p-2.5 rounded-xl bg-slate-50 hover:bg-[#FFF7ED] border border-slate-100 flex items-center gap-2 transition"
+                  >
+                    <Calendar className="w-3.5 h-3.5 text-indigo-600" />
+                    <span className="text-xs font-bold text-[#001741]">My Visits</span>
+                  </Link>
+                  <Link
+                    href="/chat"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="p-2.5 rounded-xl bg-slate-50 hover:bg-[#FFF7ED] border border-slate-100 flex items-center gap-2 transition"
+                  >
+                    <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
+                    <span className="text-xs font-bold text-[#001741]">Messages</span>
+                  </Link>
+                </div>
               </div>
 
               {/* Services 2-Column Grid */}

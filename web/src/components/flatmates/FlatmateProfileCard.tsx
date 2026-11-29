@@ -144,7 +144,7 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
           {tags.map((tag) => (
             <span
               key={tag}
-              className="text-[10.5px] font-bold text-[#0F766E] bg-[#F0FDFA] px-2.5 py-1 rounded-full border border-[#CCFBF1]"
+              className="text-[10.5px] font-bold text-[#F97316] bg-[#FFF7ED] px-2.5 py-1 rounded-full border border-[#FED7AA]"
             >
               {tag}
             </span>
@@ -152,9 +152,9 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
         </div>
 
         {/* Compatibility Match Card */}
-        <div className="flex items-center justify-between text-xs py-2 px-3 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] mb-4">
-          <span className="text-[#64748B] font-semibold text-[11px]">VibeMatch Compatibility</span>
-          <span className="inline-flex items-center gap-1 font-black text-[#0F766E] text-xs">
+        <div className="flex items-center justify-between text-xs py-2 px-3 rounded-xl bg-[#F5F7FA] border border-[#D9E0E8] mb-4">
+          <span className="text-[#5B6573] font-semibold text-[11px]">VibeMatch Compatibility</span>
+          <span className="inline-flex items-center gap-1 font-black text-[#F97316] text-xs">
             <Sparkles className="w-3 h-3" />
             <span>High Compatibility</span>
           </span>
@@ -162,21 +162,21 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
       </div>
 
       {/* Action Buttons: [ View Profile ] [ Say Hi ] */}
-      <div className="flex items-center gap-2 pt-2 border-t border-[#E2E8F0]">
+      <div className="flex items-center gap-2 pt-2 border-t border-[#D9E0E8]">
         <Link
           href={'/flatmates/' + flatmate.id}
-          className="flex-1 h-10 px-3 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] transition flex items-center justify-center gap-1 cursor-pointer active:scale-95 text-center truncate"
+          className="flex-1 h-10 px-3 rounded-full bg-[#F5F7FA] hover:bg-slate-100 border border-[#D9E0E8] text-xs font-bold text-[#182230] transition flex items-center justify-center gap-1 cursor-pointer active:scale-95 text-center truncate"
         >
           <span>View Profile</span>
-          <ArrowRight className="w-3.5 h-3.5 shrink-0 text-[#64748B]" />
+          <ArrowRight className="w-3.5 h-3.5 shrink-0 text-[#5B6573]" />
         </Link>
 
         <button
           type="button"
           onClick={handleSayHiClick}
-          className="flex-1 h-10 px-3 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs font-black transition flex items-center justify-center gap-1.5 shadow-sm cursor-pointer active:scale-95 truncate"
+          className="flex-1 h-10 px-3 rounded-full bg-[#001741] hover:bg-[#0B1F3A] text-white text-xs font-black transition flex items-center justify-center gap-1.5 shadow-sm cursor-pointer active:scale-95 truncate"
         >
-          <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+          <MessageCircle className="w-3.5 h-3.5 shrink-0 text-[#F97316]" />
           <span>Say Hi 👋</span>
         </button>
       </div>
