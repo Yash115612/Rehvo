@@ -37,7 +37,7 @@ const HIGHLIGHTS = [
 export const SocietyPromoSection: React.FC = () => {
   return (
     <section className="w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16">
-      <div className="relative overflow-hidden rounded-[24px] sm:rounded-[40px] bg-gradient-to-br from-[#031B2A] via-[#042838] to-[#064E3B] text-white p-5 xs:p-6 sm:p-12 lg:p-16 shadow-2xl border border-white/10">
+      <div className="relative overflow-hidden rounded-[24px] sm:rounded-[40px] bg-gradient-to-br from-[#001741] via-[#042838] to-[#064E3B] text-white p-5 xs:p-6 sm:p-12 lg:p-16 shadow-2xl border border-white/10">
         {/* Glow Elements */}
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-[#0F766E]/30 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-[#10B981]/20 rounded-full blur-3xl pointer-events-none" />
@@ -61,7 +61,7 @@ export const SocietyPromoSection: React.FC = () => {
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
               <Link
                 href="/society-services"
-                className="h-11 sm:h-13 px-6 sm:px-8 rounded-full bg-[#10B981] hover:bg-[#059669] text-[#031B2A] hover:text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-950/40 active:scale-95 transition-all duration-200"
+                className="h-11 sm:h-13 px-6 sm:px-8 rounded-full bg-[#10B981] hover:bg-[#059669] text-[#001741] hover:text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-950/40 active:scale-95 transition-all duration-200"
               >
                 <span>Onboard Your Society</span>
                 <ArrowRight className="w-4 h-4" />

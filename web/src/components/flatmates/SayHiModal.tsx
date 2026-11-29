@@ -33,14 +33,14 @@ export const SayHiModal: React.FC<SayHiModalProps> = ({ flatmate, isOpen, onClos
   if (!isOpen || !flatmate) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#031B2A]/60 backdrop-blur-md animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#001741]/60 backdrop-blur-md animate-in fade-in duration-200">
       <div
         className="relative w-full max-w-md bg-white rounded-[32px] p-6 sm:p-7 shadow-2xl border border-stone-200/90 space-y-5 animate-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           onClick={onClose}
-          className="absolute right-4 top-4 w-9 h-9 rounded-full bg-[#F1F5F9] hover:bg-[#E2E8F0] flex items-center justify-center text-[#64748B] hover:text-[#031B2A] cursor-pointer transition"
+          className="absolute right-4 top-4 w-9 h-9 rounded-full bg-[#F1F5F9] hover:bg-[#E2E8F0] flex items-center justify-center text-[#64748B] hover:text-[#001741] cursor-pointer transition"
           aria-label="Close modal"
         >
           <X className="w-4 h-4" />
@@ -63,7 +63,7 @@ export const SayHiModal: React.FC<SayHiModalProps> = ({ flatmate, isOpen, onClos
               <Sparkles className="w-3 h-3" />
               <span>Verified Flatmate</span>
             </div>
-            <h3 className="text-lg font-black text-[#031B2A] truncate">{flatmate.name}</h3>
+            <h3 className="text-lg font-black text-[#001741] truncate">{flatmate.name}</h3>
             <p className="text-xs text-[#64748B] font-semibold truncate">{flatmate.locality}, Mumbai</p>
           </div>
         </div>
@@ -116,7 +116,7 @@ export const SayHiModal: React.FC<SayHiModalProps> = ({ flatmate, isOpen, onClos
             href="https://apps.apple.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="h-11 px-3 rounded-xl bg-[#031B2A] hover:bg-black text-white flex items-center justify-center gap-2 text-xs font-bold transition shadow-sm active:scale-98"
+            className="h-11 px-3 rounded-xl bg-[#001741] hover:bg-black text-white flex items-center justify-center gap-2 text-xs font-bold transition shadow-sm active:scale-98"
           >
             <span className="text-[11px] font-black">App Store</span>
           </a>
@@ -124,7 +124,7 @@ export const SayHiModal: React.FC<SayHiModalProps> = ({ flatmate, isOpen, onClos
             href="https://play.google.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="h-11 px-3 rounded-xl bg-[#031B2A] hover:bg-black text-white flex items-center justify-center gap-2 text-xs font-bold transition shadow-sm active:scale-98"
+            className="h-11 px-3 rounded-xl bg-[#001741] hover:bg-black text-white flex items-center justify-center gap-2 text-xs font-bold transition shadow-sm active:scale-98"
           >
             <span className="text-[11px] font-black">Google Play</span>
           </a>

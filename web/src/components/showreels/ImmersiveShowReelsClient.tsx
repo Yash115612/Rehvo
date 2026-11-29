@@ -171,7 +171,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
                 <div
                   className={`w-11 h-11 rounded-full flex items-center justify-center backdrop-blur-md transition shadow-lg ${
                     savedReels[currentReel.id]
-                      ? 'bg-[#0E8F73] text-white'
+                      ? 'bg-[#F97316] text-white'
                       : 'bg-black/50 text-white hover:bg-black/70'
                   }`}
                 >
@@ -220,7 +220,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
               <div className="flex items-center gap-2">
                 <Link
                   href="/download"
-                  className="flex-1 py-3 px-4 rounded-xl bg-[#0E8F73] hover:bg-[#0b735c] text-white font-black text-xs transition flex items-center justify-center gap-1.5 shadow-lg shadow-emerald-950/40"
+                  className="flex-1 py-3 px-4 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white font-black text-xs transition flex items-center justify-center gap-1.5 shadow-lg shadow-emerald-950/40"
                   onClick={(e) => e.stopPropagation()}
                 >
                   <Calendar size={14} />
@@ -244,7 +244,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
         {/* Right 5 Cols: Video Queue & Locality Highlights */}
         <div className="lg:col-span-5 space-y-4">
           <div className="flex items-center justify-between pb-2 border-b border-slate-200">
-            <h3 className="text-lg font-black text-[#031B2A] tracking-tight">
+            <h3 className="text-lg font-black text-[#001741] tracking-tight">
               Featured Walkthroughs ({reels.length})
             </h3>
             <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-100">
@@ -261,7 +261,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
                   onClick={() => handleSelectReel(idx)}
                   className={`p-3.5 rounded-2xl border transition-all cursor-pointer flex items-center gap-3.5 ${
                     isCurrent
-                      ? 'bg-emerald-50/60 border-[#0E8F73] shadow-md ring-2 ring-emerald-500/20'
+                      ? 'bg-emerald-50/60 border-[#F97316] shadow-md ring-2 ring-emerald-500/20'
                       : 'bg-white border-slate-200/80 hover:border-slate-300 hover:shadow-sm'
                   }`}
                 >
@@ -274,7 +274,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-black/20 flex items-center justify-center z-10">
-                      <div className="w-7 h-7 rounded-full bg-white/90 text-[#031B2A] flex items-center justify-center">
+                      <div className="w-7 h-7 rounded-full bg-white/90 text-[#001741] flex items-center justify-center">
                         <Play size={12} className="translate-x-0.5 fill-current" />
                       </div>
                     </div>
@@ -282,13 +282,13 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
 
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between text-xs mb-1">
-                      <span className="font-bold text-[#0E8F73] truncate">
+                      <span className="font-bold text-[#F97316] truncate">
                         {reel.locality}
                       </span>
-                      <span className="font-black text-[#031B2A] shrink-0">{reel.price}</span>
+                      <span className="font-black text-[#001741] shrink-0">{reel.price}</span>
                     </div>
 
-                    <h4 className="text-sm font-bold text-[#031B2A] line-clamp-1 leading-snug">
+                    <h4 className="text-sm font-bold text-[#001741] line-clamp-1 leading-snug">
                       {reel.title}
                     </h4>
 
@@ -301,7 +301,7 @@ export function ImmersiveShowReelsClient({ reels }: { reels: ShowReelItem[] }) {
                         {reel.duration}
                       </span>
                       {isCurrent && (
-                        <span className="text-[10px] font-black text-[#0E8F73] flex items-center gap-1 animate-pulse">
+                        <span className="text-[10px] font-black text-[#F97316] flex items-center gap-1 animate-pulse">
                           ● Now Playing
                         </span>
                       )}

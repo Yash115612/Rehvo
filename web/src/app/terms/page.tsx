@@ -14,31 +14,30 @@ export const metadata: Metadata = constructSeoMetadata({
 
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-[#F8FAFC]">
+    <div className="min-h-screen bg-[#F5F7FA] text-[#182230] pb-20">
       {/* Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#064E3B] to-[#031B2A] text-white pt-16 pb-16 px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-b from-[#001741] to-[#0B1F3A] text-white pt-10 pb-16 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto mb-6">
           <Breadcrumb items={[{ name: 'Terms of Service', url: '/terms' }]} />
         </div>
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#CCFBF1_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
-        <div className="max-w-4xl mx-auto text-center relative z-10">
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#CCFBF1] bg-[#CCFBF1]/15 px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-4 border border-[#CCFBF1]/20">
-            <Scale className="w-3.5 h-3.5 text-[#D4AF37]" />
+        <div className="max-w-4xl mx-auto text-center relative z-10 space-y-4">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-300 bg-white/10 px-3.5 py-1.5 rounded-full uppercase tracking-wider border border-white/10 backdrop-blur-md">
+            <Scale className="w-3.5 h-3.5 text-[#F97316]" />
             Legal Marketplace Agreement
           </div>
-          <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white">
             Terms of Service
           </h1>
-          <p className="mt-3 text-sm sm:text-base text-emerald-100/80 max-w-xl mx-auto">
-            Last Updated: September 2026 • REHVO Technologies Private Limited
+          <p className="mt-3 text-sm sm:text-base text-slate-300 max-w-xl mx-auto font-medium">
+            Last Updated: November 2026 • REHVO Technologies Private Limited
           </p>
         </div>
       </section>
 
       {/* Main Legal Content */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="bg-white rounded-[28px] p-8 sm:p-14 border border-[#E2E8F0] shadow-sm space-y-10 text-xs sm:text-sm text-[#031B2A] leading-relaxed">
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 -mt-8">
+        <div className="bg-white rounded-[28px] p-8 sm:p-14 border border-[#D9E0E8] shadow-sm space-y-10 text-xs sm:text-sm text-[#182230] leading-relaxed">
           <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 flex items-start gap-3">
             <ShieldAlert className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
             <p className="text-xs text-amber-900 leading-relaxed">
@@ -47,7 +46,7 @@ export default function TermsPage() {
           </div>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               1. Platform Nature & Services
             </h2>
             <p className="text-[#64748B]">
@@ -56,7 +55,7 @@ export default function TermsPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               2. Owner Representation & Listing Integrity
             </h2>
             <div className="space-y-2 text-[#64748B]">
@@ -70,7 +69,7 @@ export default function TermsPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               3. Tenant & Flatmate Conduct
             </h2>
             <p className="text-[#64748B]">
@@ -79,7 +78,7 @@ export default function TermsPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               4. Society Passes & Security Verification
             </h2>
             <p className="text-[#64748B]">
@@ -88,7 +87,7 @@ export default function TermsPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               5. Governing Law & Jurisdiction
             </h2>
             <p className="text-[#64748B]">
@@ -97,7 +96,7 @@ export default function TermsPage() {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-base sm:text-lg font-extrabold text-[#031B2A]">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#001741]">
               6. Legal Inquiries
             </h2>
             <p className="text-[#64748B]">

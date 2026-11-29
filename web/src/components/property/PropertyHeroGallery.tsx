@@ -163,10 +163,10 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
                 router.push(isCommercial ? '/commercial' : '/rent');
               }
             }}
-            className="rehvo-glass-subtle hover:bg-white/80 text-[#031B2A] text-xs font-extrabold px-3.5 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs"
+            className="rehvo-glass-subtle hover:bg-white/80 text-[#001741] text-xs font-extrabold px-3.5 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs"
             aria-label="Back to listings"
           >
-            <ArrowLeft className="w-4 h-4 text-[#031B2A]" />
+            <ArrowLeft className="w-4 h-4 text-[#001741]" />
             <span className="hidden sm:inline">Back</span>
           </button>
 
@@ -174,7 +174,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
             <button
               type="button"
               onClick={handleShare}
-              className="rehvo-glass-subtle hover:bg-white/80 text-[#031B2A] text-xs font-bold px-3 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs"
+              className="rehvo-glass-subtle hover:bg-white/80 text-[#001741] text-xs font-bold px-3 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs"
               aria-label="Share property"
             >
               {copiedShare ? (
@@ -195,7 +195,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
               onClick={handleSave}
               disabled={isSaving}
               className={`rehvo-glass-subtle hover:bg-white/80 text-xs font-bold px-3.5 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs ${
-                saved ? 'text-[#0F766E]' : 'text-[#031B2A]'
+                saved ? 'text-[#0F766E]' : 'text-[#001741]'
               }`}
               aria-label={saved ? 'Unsave property' : 'Save property'}
             >
@@ -246,7 +246,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
             </div>
 
             {/* Expand Overlay Pill */}
-            <div className="absolute bottom-4 left-4 rehvo-glass-subtle px-3 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-[#031B2A] group-hover:bg-white transition shadow-sm">
+            <div className="absolute bottom-4 left-4 rehvo-glass-subtle px-3 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-[#001741] group-hover:bg-white transition shadow-sm">
               <Maximize2 className="w-3.5 h-3.5 text-[#0F766E]" />
               <span>Click to view fullscreen</span>
             </div>
@@ -279,7 +279,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
                 className="relative flex-1 w-full rounded-[20px] overflow-hidden bg-[#F8FAFC] border border-dashed border-[#CBD5E1] flex flex-col items-center justify-center text-center p-4 cursor-pointer hover:bg-white transition"
               >
                 <CheckCircle2 className="w-6 h-6 text-[#3C8D68] mb-1.5" />
-                <span className="text-xs font-extrabold text-[#031B2A]">Verified Direct Listing</span>
+                <span className="text-xs font-extrabold text-[#001741]">Verified Direct Listing</span>
                 <span className="text-[11px] text-[#64748B] mt-0.5">Physical photos verified by REHVO</span>
               </div>
             )}
@@ -288,7 +288,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
             <button
               type="button"
               onClick={() => openLightbox(0)}
-              className="rehvo-glass-subtle hover:bg-white text-[#031B2A] font-extrabold text-xs py-3 px-4 rounded-[18px] flex items-center justify-center gap-2 transition active:scale-98 border border-[#E2E8F0] shadow-2xs"
+              className="rehvo-glass-subtle hover:bg-white text-[#001741] font-extrabold text-xs py-3 px-4 rounded-[18px] flex items-center justify-center gap-2 transition active:scale-98 border border-[#E2E8F0] shadow-2xs"
             >
               <Grid className="w-4 h-4 text-[#0F766E]" />
               <span>View all {totalImages} photos</span>
@@ -347,7 +347,7 @@ export const PropertyHeroGallery: React.FC<PropertyHeroGalleryProps> = ({ proper
 
       {/* FULLSCREEN LIGHTBOX MODAL */}
       {lightboxOpen && (
-        <div className="fixed inset-0 z-50 bg-[#031B2A]/95 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-6 animate-in fade-in duration-200">
+        <div className="fixed inset-0 z-50 bg-[#001741]/95 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-6 animate-in fade-in duration-200">
           {/* Lightbox Header */}
           <div className="flex items-center justify-between text-white max-w-7xl mx-auto w-full">
             <div className="flex items-center gap-3">

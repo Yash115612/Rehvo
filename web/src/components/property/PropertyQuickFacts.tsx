@@ -168,7 +168,7 @@ export const PropertyQuickFacts: React.FC<PropertyQuickFactsProps> = ({ property
 
   return (
     <div className="space-y-4">
-      <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+      <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
         Quick Facts
       </h2>
 
@@ -188,7 +188,7 @@ export const PropertyQuickFacts: React.FC<PropertyQuickFactsProps> = ({ property
                 <span className="text-[11px] font-bold text-[#64748B] block truncate">
                   {fact.label}
                 </span>
-                <span className="text-sm font-black text-[#031B2A] block capitalize truncate mt-0.5">
+                <span className="text-sm font-black text-[#001741] block capitalize truncate mt-0.5">
                   {fact.value}
                 </span>
               </div>

@@ -41,7 +41,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
               <Sparkles className="w-3.5 h-3.5" />
               <span>CURATED RESIDENCES</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight">
               Places worth seeing
             </h2>
             <p className="text-sm sm:text-base font-medium text-[#64748B] mt-2 max-w-xl">
@@ -77,11 +77,11 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                 </Link>
 
                 <div className="absolute top-3.5 left-3.5 flex items-center gap-2 pointer-events-none">
-                  <span className="bg-[#031B2A]/90 backdrop-blur-xs text-white text-[10.5px] font-black uppercase px-3 py-1 rounded-full flex items-center gap-1.5">
+                  <span className="bg-[#001741]/90 backdrop-blur-xs text-white text-[10.5px] font-black uppercase px-3 py-1 rounded-full flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#16A34A]" />
                     <span>VERIFIED LISTING</span>
                   </span>
-                  <span className="bg-[#FFFFFF]/90 backdrop-blur-xs text-[#031B2A] text-[10.5px] font-bold px-2.5 py-1 rounded-full hidden sm:inline-block">
+                  <span className="bg-[#FFFFFF]/90 backdrop-blur-xs text-[#001741] text-[10.5px] font-bold px-2.5 py-1 rounded-full hidden sm:inline-block">
                     Featured
                   </span>
                 </div>
@@ -96,7 +96,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                   className={`absolute top-3.5 right-3.5 w-10 h-10 rounded-full flex items-center justify-center transition shadow-sm ${
                     isSpotlightSaved
                       ? 'bg-[#0F766E] text-white'
-                      : 'bg-white/90 text-[#031B2A] hover:bg-white hover:text-[#0F766E]'
+                      : 'bg-white/90 text-[#001741] hover:bg-white hover:text-[#0F766E]'
                   }`}
                 >
                   <Heart className={`w-4 h-4 ${isSpotlightSaved ? 'fill-white' : ''}`} />
@@ -106,7 +106,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
               {/* Spotlight Info */}
               <div className="space-y-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-2xl sm:text-3xl font-black text-[#031B2A]">
+                  <span className="text-2xl sm:text-3xl font-black text-[#001741]">
                     ₹{spotlight.price?.toLocaleString('en-IN')}
                     <span className="text-xs text-[#64748B] font-semibold ml-1">/month</span>
                   </span>
@@ -115,7 +115,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                   </span>
                 </div>
 
-                <h3 className="text-lg sm:text-xl font-black text-[#031B2A] group-hover:text-[#0F766E] transition-colors">
+                <h3 className="text-lg sm:text-xl font-black text-[#001741] group-hover:text-[#0F766E] transition-colors">
                   <Link href={`/property/${spotlightSlug}`}>{spotlight.title}</Link>
                 </h3>
 
@@ -125,7 +125,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                 </p>
 
                 {/* Specs Bar */}
-                <div className="py-2.5 px-4 bg-[#FFFFFF] rounded-xl border border-[#E2E8F0] flex items-center justify-between text-xs text-[#031B2A] font-bold">
+                <div className="py-2.5 px-4 bg-[#FFFFFF] rounded-xl border border-[#E2E8F0] flex items-center justify-between text-xs text-[#001741] font-bold">
                   <span>{spotlightBhk}</span>
                   <span className="text-[#E2E8F0]">•</span>
                   <span>{spotlightArea}</span>
@@ -139,7 +139,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
             <div className="pt-4 mt-4 border-t border-[#E2E8F0]">
               <Link
                 href={`/property/${spotlightSlug}`}
-                className="w-full py-3 rounded-xl bg-[#031B2A] hover:bg-[#0F766E] text-white font-extrabold text-xs flex items-center justify-center gap-2 transition-colors shadow-sm"
+                className="w-full py-3 rounded-xl bg-[#001741] hover:bg-[#0F766E] text-white font-extrabold text-xs flex items-center justify-center gap-2 transition-colors shadow-sm"
               >
                 <span>View Featured Residence</span>
                 <ArrowRight className="w-4 h-4" />
@@ -180,7 +180,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
 
                     <div className="flex-1 min-w-0 space-y-1.5">
                       <div className="flex items-center justify-between">
-                        <span className="text-lg font-black text-[#031B2A]">
+                        <span className="text-lg font-black text-[#001741]">
                           ₹{prop.price?.toLocaleString('en-IN')}
                           <span className="text-[11px] text-[#64748B] font-semibold">/mo</span>
                         </span>
@@ -197,7 +197,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                         </button>
                       </div>
 
-                      <h4 className="text-sm font-bold text-[#031B2A] group-hover:text-[#0F766E] transition-colors truncate">
+                      <h4 className="text-sm font-bold text-[#001741] group-hover:text-[#0F766E] transition-colors truncate">
                         <Link href={`/property/${propSlug}`}>{prop.title}</Link>
                       </h4>
 
@@ -213,7 +213,7 @@ export const ResidentialRentSection: React.FC<ResidentialRentSectionProps> = ({ 
                     </div>
                   </div>
 
-                  <div className="pt-3 mt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-bold text-[#031B2A] group-hover:text-[#0F766E] transition-colors">
+                  <div className="pt-3 mt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-bold text-[#001741] group-hover:text-[#0F766E] transition-colors">
                     <span>View Property Details</span>
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>

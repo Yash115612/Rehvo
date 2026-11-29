@@ -12,7 +12,7 @@ export const BenefitsStrip: React.FC = () => {
         {/* Header Row */}
         <div className="flex items-center justify-between">
           <div>
-            <h3 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight">
+            <h3 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight">
               Benefits
             </h3>
             <p className="text-xs sm:text-sm font-medium text-[#64748B]">
@@ -45,7 +45,7 @@ export const BenefitsStrip: React.FC = () => {
                 <div className="text-[10px] sm:text-xs font-black text-[#64748B] uppercase tracking-wider truncate">
                   R-Cash System
                 </div>
-                <div className="text-sm sm:text-lg font-black text-[#031B2A] group-hover:text-[#0F766E] transition truncate">
+                <div className="text-sm sm:text-lg font-black text-[#001741] group-hover:text-[#0F766E] transition truncate">
                   Earn 1% Cashback
                 </div>
                 <div className="text-[10px] sm:text-[11px] font-medium text-[#059669] truncate">
@@ -72,7 +72,7 @@ export const BenefitsStrip: React.FC = () => {
                 <div className="text-[10px] sm:text-xs font-black text-[#64748B] uppercase tracking-wider truncate">
                   Rewards Hub
                 </div>
-                <div className="text-sm sm:text-lg font-black text-[#031B2A] group-hover:text-[#D97706] transition truncate">
+                <div className="text-sm sm:text-lg font-black text-[#001741] group-hover:text-[#D97706] transition truncate">
                   Up to ₹5,000 Cards
                 </div>
                 <div className="text-[10px] sm:text-[11px] font-medium text-[#D97706] truncate">
@@ -99,7 +99,7 @@ export const BenefitsStrip: React.FC = () => {
                 <div className="text-[10px] sm:text-xs font-black text-[#64748B] uppercase tracking-wider truncate">
                   Share &amp; Earn
                 </div>
-                <div className="text-sm sm:text-lg font-black text-[#031B2A] group-hover:text-[#16A34A] transition truncate">
+                <div className="text-sm sm:text-lg font-black text-[#001741] group-hover:text-[#16A34A] transition truncate">
                   ₹300 Per Invite
                 </div>
                 <div className="text-[10px] sm:text-[11px] font-medium text-[#16A34A] truncate">

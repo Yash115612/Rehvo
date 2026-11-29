@@ -119,7 +119,7 @@ export const TrendingLocalities: React.FC = () => {
               </span>
               <span className="text-[11px] font-bold text-[#64748B]">MUMBAI RENTAL INDEX</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
               Trending Localities in Mumbai
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-0.5">
@@ -146,7 +146,7 @@ export const TrendingLocalities: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-black shrink-0 transition cursor-pointer ${
                 activeZone === zone
                   ? 'bg-[#0F766E] text-white shadow-2xs'
-                  : 'bg-[#F8FAFC] text-[#64748B] hover:bg-[#F1F5F9] hover:text-[#031B2A] border border-[#E2E8F0]'
+                  : 'bg-[#F8FAFC] text-[#64748B] hover:bg-[#F1F5F9] hover:text-[#001741] border border-[#E2E8F0]'
               }`}
             >
               {zone}
@@ -175,7 +175,7 @@ export const TrendingLocalities: React.FC = () => {
                 </div>
 
                 {/* Locality Name & Suburb */}
-                <h3 className="text-base sm:text-lg font-black text-[#031B2A] group-hover:text-[#0F766E] transition-colors leading-snug">
+                <h3 className="text-base sm:text-lg font-black text-[#001741] group-hover:text-[#0F766E] transition-colors leading-snug">
                   {loc.name}
                 </h3>
                 <p className="text-[11px] font-medium text-[#64748B] mt-0.5">
@@ -193,7 +193,7 @@ export const TrendingLocalities: React.FC = () => {
               <div className="mt-4 pt-3 border-t border-[#F1F5F9] flex items-center justify-between text-xs">
                 <div>
                   <span className="block text-[9.5px] font-bold uppercase text-[#94A3B8]">Avg. Rent</span>
-                  <span className="font-extrabold text-[#031B2A] group-hover:text-[#0F766E] transition-colors">
+                  <span className="font-extrabold text-[#001741] group-hover:text-[#0F766E] transition-colors">
                     {loc.avgRent}
                   </span>
                 </div>

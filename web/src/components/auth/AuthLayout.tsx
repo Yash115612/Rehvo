@@ -20,9 +20,9 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({
   return (
     <div className="min-h-screen bg-[#F8FAFC] flex items-center justify-center p-4 sm:p-6 lg:p-10">
       {/* Outer Centered Shell */}
-      <div className="w-full max-w-6xl bg-[#FFFFFF] rounded-[28px] sm:rounded-[36px] border border-[#E2E8F0] shadow-[0_20px_50px_rgba(3, 27, 42,0.06)] overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+      <div className="w-full max-w-6xl bg-[#FFFFFF] rounded-[28px] sm:rounded-[36px] border border-[#D9E0E8] shadow-[0_20px_50px_rgba(0,23,65,0.06)] overflow-hidden grid grid-cols-1 lg:grid-cols-12">
         {/* Left Side: Brand Visual Panel (5 Cols on Desktop) */}
-        <div className="hidden lg:flex lg:col-span-5 relative bg-[#031B2A] text-white p-8 lg:p-12 flex-col justify-between overflow-hidden min-h-[640px]">
+        <div className="hidden lg:flex lg:col-span-5 relative bg-[#001741] text-white p-8 lg:p-12 flex-col justify-between overflow-hidden min-h-[640px]">
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <RehvoImage
@@ -34,7 +34,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({
               sizes="(max-width: 1024px) 100vw, 45vw"
             />
             {/* Gradient Scrim */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A] via-[#031B2A]/60 to-[#031B2A]/40" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#001741] via-[#001741]/75 to-[#0B1F3A]/50" />
           </div>
 
           {/* Top Brand Logo Capsule */}
@@ -57,8 +57,8 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({
           {/* Middle Editorial Value Proposition */}
           <div className="relative z-10 space-y-4 my-auto py-8">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-white text-[11px] font-bold">
-              <Sparkles className="w-3.5 h-3.5 text-[#0F766E]" />
-              <span>Verified Marketplace Marketplace</span>
+              <Sparkles className="w-3.5 h-3.5 text-[#F97316]" />
+              <span>Verified Rental Marketplace</span>
             </div>
 
             <h2 className="text-3xl lg:text-4xl font-black tracking-tight leading-[1.15] text-white">
@@ -104,7 +104,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({
           <div className="flex items-center justify-between mb-6">
             <Link
               href={backHref}
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#64748B] hover:text-[#031B2A] px-3 py-1.5 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] transition"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#64748B] hover:text-[#001741] px-3 py-1.5 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] transition"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>{backLabel}</span>

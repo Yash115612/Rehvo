@@ -136,9 +136,9 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
 
       {/* Author Hero Card */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-[#031B2A] flex items-center justify-center p-3 border border-slate-200 shrink-0">
+            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-[#001741] flex items-center justify-center p-3 border border-[#D9E0E8] shrink-0">
               <Image
                 src={author.avatar}
                 alt={author.name}
@@ -148,29 +148,29 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
               />
             </div>
             <div className="space-y-2">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
                 <ShieldCheck size={14} />
                 <span>Verified Google E-E-A-T Research Entity</span>
               </div>
-              <h1 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+              <h1 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
                 {author.name}
               </h1>
-              <p className="text-xs sm:text-sm font-semibold text-slate-500">
+              <p className="text-xs sm:text-sm font-semibold text-[#5B6573]">
                 {author.role}
               </p>
             </div>
           </div>
 
-          <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-4xl pt-2 border-t border-slate-100">
+          <p className="text-sm sm:text-base text-[#5B6573] leading-relaxed max-w-4xl pt-2 border-t border-[#D9E0E8]">
             {author.bio}
           </p>
 
           {/* Author Performance Stats */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-100">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-[#D9E0E8]">
             {author.stats.map((stat, idx) => (
-              <div key={idx} className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/60 text-center">
-                <div className="text-lg sm:text-2xl font-black text-[#031B2A]">{stat.value}</div>
-                <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{stat.label}</div>
+              <div key={idx} className="p-3.5 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center">
+                <div className="text-lg sm:text-2xl font-black text-[#001741]">{stat.value}</div>
+                <div className="text-[11px] font-semibold text-[#5B6573] mt-0.5">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -181,18 +181,18 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Credentials */}
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-4">
-            <div className="flex items-center gap-2 text-[#0E8F73] font-bold text-xs">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-8 shadow-xs space-y-4">
+            <div className="flex items-center gap-2 text-[#F97316] font-bold text-xs">
               <Award size={18} />
               <span className="uppercase tracking-wider">Expertise & Professional Credentials</span>
             </div>
-            <h2 className="text-lg font-black text-[#031B2A]">
+            <h2 className="text-lg font-black text-[#001741]">
               Domain Experience & Verification Rigor
             </h2>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-2.5 text-xs sm:text-sm text-[#5B6573]">
               {author.credentials.map((cred, idx) => (
                 <li key={idx} className="flex items-start gap-2">
-                  <CheckCircle2 size={16} className="text-[#0E8F73] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#F97316] shrink-0 mt-0.5" />
                   <span>{cred}</span>
                 </li>
               ))}
@@ -200,18 +200,18 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
           </div>
 
           {/* Review Methodology */}
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-4">
-            <div className="flex items-center gap-2 text-blue-600 font-bold text-xs">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-8 shadow-xs space-y-4">
+            <div className="flex items-center gap-2 text-[#001741] font-bold text-xs">
               <FileCheck size={18} />
               <span className="uppercase tracking-wider">Editorial Integrity & Fact Checking</span>
             </div>
-            <h2 className="text-lg font-black text-[#031B2A]">
+            <h2 className="text-lg font-black text-[#001741]">
               Our Research Methodology
             </h2>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+            <ul className="space-y-2.5 text-xs sm:text-sm text-[#5B6573]">
               {author.reviewMethodology.map((meth, idx) => (
                 <li key={idx} className="flex items-start gap-2">
-                  <CheckCircle2 size={16} className="text-blue-600 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#F97316] shrink-0 mt-0.5" />
                   <span>{meth}</span>
                 </li>
               ))}
@@ -223,15 +223,15 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
       {/* Published Market Reports */}
       {publishedReports.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-              <div className="flex items-center gap-2 text-rose-600 font-bold text-xs">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
+            <div className="flex items-center justify-between pb-3 border-b border-[#D9E0E8]">
+              <div className="flex items-center gap-2 text-[#F97316] font-bold text-xs">
                 <TrendingUp size={18} />
-                <h2 className="text-base sm:text-lg font-black text-[#031B2A]">
+                <h2 className="text-base sm:text-lg font-black text-[#001741]">
                   Published Real Estate Market Reports
                 </h2>
               </div>
-              <Link href="/reports" className="text-xs font-bold text-[#0E8F73] hover:underline flex items-center gap-1">
+              <Link href="/reports" className="text-xs font-bold text-[#F97316] hover:underline flex items-center gap-1">
                 <span>All reports</span>
                 <ArrowRight size={12} />
               </Link>
@@ -242,15 +242,15 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
                 <Link
                   key={report.slug}
                   href={`/reports/${report.slug}`}
-                  className="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#0E8F73] hover:shadow-xs transition group block space-y-2"
+                  className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] hover:border-[#F97316] hover:shadow-xs transition group block space-y-2"
                 >
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-600 border border-rose-200 uppercase">
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 uppercase">
                     Market Intelligence
                   </span>
-                  <h3 className="text-sm font-black text-[#031B2A] group-hover:text-[#0E8F73] transition line-clamp-1">
+                  <h3 className="text-sm font-black text-[#001741] group-hover:text-[#F97316] transition line-clamp-1">
                     {report.title}
                   </h3>
-                  <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                  <p className="text-xs text-[#5B6573] line-clamp-2 leading-relaxed">
                     {report.summary}
                   </p>
                 </Link>
@@ -262,15 +262,15 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
 
       {/* Published Guides & Articles */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-            <div className="flex items-center gap-2 text-[#0E8F73] font-bold text-xs">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
+          <div className="flex items-center justify-between pb-3 border-b border-[#D9E0E8]">
+            <div className="flex items-center gap-2 text-[#F97316] font-bold text-xs">
               <BookOpen size={18} />
-              <h2 className="text-base sm:text-lg font-black text-[#031B2A]">
+              <h2 className="text-base sm:text-lg font-black text-[#001741]">
                 Published Rental Guides & Tenant Advisory
               </h2>
             </div>
-            <Link href="/blog" className="text-xs font-bold text-[#0E8F73] hover:underline flex items-center gap-1">
+            <Link href="/blog" className="text-xs font-bold text-[#F97316] hover:underline flex items-center gap-1">
               <span>All articles</span>
               <ArrowRight size={12} />
             </Link>
@@ -281,15 +281,15 @@ export default function AuthorProfilePage({ params }: AuthorPageProps) {
               <Link
                 key={article.slug}
                 href={`/blog/${article.slug}`}
-                className="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#0E8F73] hover:shadow-xs transition group block space-y-2"
+                className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] hover:border-[#F97316] hover:shadow-xs transition group block space-y-2"
               >
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 uppercase">
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 uppercase">
                   {article.category}
                 </span>
-                <h3 className="text-xs sm:text-sm font-bold text-[#031B2A] group-hover:text-[#0E8F73] transition line-clamp-2 leading-snug">
+                <h3 className="text-xs sm:text-sm font-bold text-[#001741] group-hover:text-[#F97316] transition line-clamp-2 leading-snug">
                   {article.title}
                 </h3>
-                <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
+                <p className="text-[11px] text-[#5B6573] line-clamp-2 leading-relaxed">
                   {article.metaDescription}
                 </p>
               </Link>

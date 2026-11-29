@@ -20,7 +20,7 @@ export const SocialAuth: React.FC<SocialAuthProps> = ({
         type="button"
         onClick={onGoogleClick}
         disabled={isLoading}
-        className="w-full h-12 bg-[#FFFFFF] hover:bg-[#F8FAFC] text-[#031B2A] font-bold text-xs sm:text-sm px-4 rounded-2xl border border-[#E2E8F0] hover:border-[#CBD5E1] shadow-xs transition-all duration-200 flex items-center justify-center gap-3 disabled:opacity-50 cursor-pointer active:scale-98"
+        className="w-full h-12 bg-[#FFFFFF] hover:bg-[#F8FAFC] text-[#001741] font-bold text-xs sm:text-sm px-4 rounded-2xl border border-[#E2E8F0] hover:border-[#CBD5E1] shadow-xs transition-all duration-200 flex items-center justify-center gap-3 disabled:opacity-50 cursor-pointer active:scale-98"
       >
         <svg className="w-4 h-4" viewBox="0 0 24 24">
           <path

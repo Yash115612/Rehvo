@@ -34,7 +34,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
             <MapPin className="w-4 h-4" />
           </div>
           <div>
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
               Location & Neighborhood
             </h2>
             <p className="text-xs text-[#64748B] font-medium mt-0.5">
@@ -48,7 +48,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
           href={mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="rehvo-glass-subtle hover:bg-white text-[#031B2A] text-xs font-extrabold px-4 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs w-fit"
+          className="rehvo-glass-subtle hover:bg-white text-[#001741] text-xs font-extrabold px-4 py-2 rounded-full inline-flex items-center gap-1.5 transition active:scale-95 shadow-2xs w-fit"
         >
           <Navigation className="w-3.5 h-3.5 text-[#0F766E]" />
           <span>Open in Google Maps</span>
@@ -66,7 +66,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
             <MapPin className="w-6 h-6" />
           </div>
           <div>
-            <h4 className="text-base font-black text-[#031B2A]">
+            <h4 className="text-base font-black text-[#001741]">
               {property.locality}
             </h4>
             <p className="text-xs text-[#64748B] font-semibold mt-0.5">
@@ -92,7 +92,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
             <div className="p-4 rounded-[18px] bg-[#F8FAFC]/80 border border-[#E2E8F0]">
               <div className="flex items-center gap-2 mb-1.5">
                 <Train className="w-4 h-4 text-[#0F766E]" />
-                <span className="text-xs font-bold text-[#031B2A]">Metro Access</span>
+                <span className="text-xs font-bold text-[#001741]">Metro Access</span>
               </div>
               <p className="text-xs text-[#64748B] leading-relaxed font-medium">
                 {localityData.metroStation}
@@ -104,7 +104,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
             <div className="p-4 rounded-[18px] bg-[#F8FAFC]/80 border border-[#E2E8F0]">
               <div className="flex items-center gap-2 mb-1.5">
                 <Train className="w-4 h-4 text-[#4263EB]" />
-                <span className="text-xs font-bold text-[#031B2A]">Railway Station</span>
+                <span className="text-xs font-bold text-[#001741]">Railway Station</span>
               </div>
               <p className="text-xs text-[#64748B] leading-relaxed font-medium">
                 {localityData.railwayStation}
@@ -116,7 +116,7 @@ export const PropertyLocationSection: React.FC<PropertyLocationSectionProps> = (
             <div className="p-4 rounded-[18px] bg-[#F8FAFC]/80 border border-[#E2E8F0]">
               <div className="flex items-center gap-2 mb-1.5">
                 <Building className="w-4 h-4 text-[#3C8D68]" />
-                <span className="text-xs font-bold text-[#031B2A]">Nearby Hubs</span>
+                <span className="text-xs font-bold text-[#001741]">Nearby Hubs</span>
               </div>
               <p className="text-xs text-[#64748B] leading-relaxed font-medium">
                 {localityData.commercialHubs.slice(0, 2).join(', ')}

@@ -34,7 +34,7 @@ export const FeaturedProperties: React.FC<FeaturedPropertiesProps> = ({ properti
               <Sparkles className="w-3 h-3 text-[#0F766E]" />
               <span>HANDPICKED BY REHVO</span>
             </div>
-            <h2 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
               Featured Verified Homes
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1 font-medium">
@@ -49,7 +49,7 @@ export const FeaturedProperties: React.FC<FeaturedPropertiesProps> = ({ properti
                 type="button"
                 onClick={() => scroll('left')}
                 aria-label="Scroll left"
-                className="w-10 h-10 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] transition shadow-xs cursor-pointer"
+                className="w-10 h-10 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#001741] transition shadow-xs cursor-pointer"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
@@ -57,7 +57,7 @@ export const FeaturedProperties: React.FC<FeaturedPropertiesProps> = ({ properti
                 type="button"
                 onClick={() => scroll('right')}
                 aria-label="Scroll right"
-                className="w-10 h-10 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] transition shadow-xs cursor-pointer"
+                className="w-10 h-10 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#001741] transition shadow-xs cursor-pointer"
               >
                 <ChevronRight className="w-5 h-5" />
               </button>

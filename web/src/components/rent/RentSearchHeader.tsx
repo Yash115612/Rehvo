@@ -199,8 +199,8 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
                 href={cat.href}
                 className={`h-8 px-3.5 sm:px-4 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all duration-200 cursor-pointer ${
                   cat.active
-                    ? 'rehvo-glass-card text-[#031B2A] shadow-xs font-black -translate-y-0.5'
-                    : 'text-[#64748B] hover:text-[#031B2A] hover:bg-white/40'
+                    ? 'rehvo-glass-card text-[#001741] shadow-xs font-black -translate-y-0.5'
+                    : 'text-[#64748B] hover:text-[#001741] hover:bg-white/40'
                 }`}
               >
                 <Icon
@@ -246,14 +246,14 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
             value={localityInput}
             onChange={(e) => onLocalityChange(e.target.value)}
             placeholder="Search locality, society or landmark in Mumbai..."
-            className="w-full bg-transparent text-xs sm:text-sm font-semibold text-[#031B2A] placeholder:text-[#64748B] focus:outline-none truncate"
+            className="w-full bg-transparent text-xs sm:text-sm font-semibold text-[#001741] placeholder:text-[#64748B] focus:outline-none truncate"
           />
           {localityInput && (
             <button
               type="button"
               onClick={onClearSearch}
               aria-label="Clear location"
-              className="p-1 text-[#64748B] hover:text-[#031B2A] cursor-pointer"
+              className="p-1 text-[#64748B] hover:text-[#001741] cursor-pointer"
             >
               <X className="w-3.5 h-3.5" />
             </button>
@@ -281,7 +281,7 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
               setBudgetDropdownOpen(false);
               setFocusedBhkIndex(-1);
             }}
-            className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
+            className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
               bhkDropdownOpen ? 'text-[#0F766E]' : 'hover:text-[#0F766E]'
             }`}
             aria-haspopup="listbox"
@@ -322,10 +322,10 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
                       }}
                       className={`w-full min-h-[40px] px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-between text-left transition-all duration-150 cursor-pointer ${
                         isSelected
-                          ? 'bg-white/90 text-[#031B2A] font-black shadow-xs'
+                          ? 'bg-white/90 text-[#001741] font-black shadow-xs'
                           : isFocused
-                          ? 'bg-white/60 text-[#031B2A]'
-                          : 'text-[#031B2A] hover:bg-white/60'
+                          ? 'bg-white/60 text-[#001741]'
+                          : 'text-[#001741] hover:bg-white/60'
                       }`}
                     >
                       <span>{opt.label}</span>
@@ -359,7 +359,7 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
               setBhkDropdownOpen(false);
               setFocusedBudgetIndex(-1);
             }}
-            className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
+            className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
               budgetDropdownOpen ? 'text-[#0F766E]' : 'hover:text-[#0F766E]'
             }`}
             aria-haspopup="listbox"
@@ -400,10 +400,10 @@ export const RentSearchHeader: React.FC<RentSearchHeaderProps> = ({
                       }}
                       className={`w-full min-h-[40px] px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-between text-left transition-all duration-150 cursor-pointer ${
                         isSelected
-                          ? 'bg-white/90 text-[#031B2A] font-black shadow-xs'
+                          ? 'bg-white/90 text-[#001741] font-black shadow-xs'
                           : isFocused
-                          ? 'bg-white/60 text-[#031B2A]'
-                          : 'text-[#031B2A] hover:bg-white/60'
+                          ? 'bg-white/60 text-[#001741]'
+                          : 'text-[#001741] hover:bg-white/60'
                       }`}
                     >
                       <span>{opt.label}</span>

@@ -186,7 +186,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
               type="button"
               onClick={handleShare}
               aria-label="Share property"
-              className="w-8 h-8 rounded-full bg-white/90 backdrop-blur-md hover:bg-white text-[#031B2A] flex items-center justify-center transition shadow-xs cursor-pointer"
+              className="w-8 h-8 rounded-full bg-white/90 backdrop-blur-md hover:bg-white text-[#001741] flex items-center justify-center transition shadow-xs cursor-pointer"
             >
               {copied ? <Check className="w-3.5 h-3.5 text-[#0F766E]" /> : <Share2 className="w-3.5 h-3.5" />}
             </button>
@@ -195,11 +195,11 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
               type="button"
               onClick={handleSave}
               aria-label="Save property"
-              className="w-8 h-8 rounded-full bg-white/90 backdrop-blur-md hover:bg-white text-[#031B2A] flex items-center justify-center transition shadow-xs cursor-pointer"
+              className="w-8 h-8 rounded-full bg-white/90 backdrop-blur-md hover:bg-white text-[#001741] flex items-center justify-center transition shadow-xs cursor-pointer"
             >
               <Heart
                 className={`w-3.5 h-3.5 transition-colors ${
-                  isSaved ? 'fill-[#EF4444] text-[#EF4444]' : 'text-[#031B2A]'
+                  isSaved ? 'fill-[#EF4444] text-[#EF4444]' : 'text-[#001741]'
                 }`}
               />
             </button>
@@ -230,7 +230,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
 
         {/* Bottom Image Overlay: AI Match Pill & Rating */}
         <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2 z-10 pointer-events-none">
-          <div className="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur-md text-[#031B2A] text-[10px] font-black px-2.5 py-1 rounded-full shadow-2xs">
+          <div className="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur-md text-[#001741] text-[10px] font-black px-2.5 py-1 rounded-full shadow-2xs">
             <Sparkles className="w-3 h-3 text-[#D97706]" />
             <span>AI MATCH {aiMatch}%</span>
           </div>
@@ -265,7 +265,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
           {/* Row A: Price & Deposit Hint */}
           <div className="flex items-baseline justify-between gap-2">
             <div>
-              <span className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight group-hover/link:text-[#0F766E] transition-colors">
+              <span className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight group-hover/link:text-[#0F766E] transition-colors">
                 {formattedPrice}
               </span>
               <span className="text-xs text-[#64748B] font-semibold ml-1">/ mo</span>
@@ -276,7 +276,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
           </div>
 
           {/* Row B: Title */}
-          <h3 className="text-xs sm:text-base font-extrabold text-[#031B2A] line-clamp-1 group-hover/link:text-[#0F766E] transition-colors">
+          <h3 className="text-xs sm:text-base font-extrabold text-[#001741] line-clamp-1 group-hover/link:text-[#0F766E] transition-colors">
             {property.title}
           </h3>
 
@@ -311,7 +311,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
         {/* Row E: Location & Transit Intelligence Badges */}
         <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
           <div className="flex items-center gap-1.5 flex-wrap text-[10px] font-extrabold">
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-[#0E8F73] border border-emerald-100">
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-[#F97316] border border-emerald-100">
               <span>🚇</span>
               <span>{metroDistance}</span>
             </span>
@@ -330,7 +330,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
               <Sparkles className="w-3 h-3 text-[#D97706] shrink-0" />
               <span className="truncate">{aiWhy}</span>
             </div>
-            <div className="text-[#0E8F73] font-black text-[10px] shrink-0">Zero Commission</div>
+            <div className="text-[#F97316] font-black text-[10px] shrink-0">Zero Commission</div>
           </div>
         </div>
 
@@ -346,7 +346,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
           </button>
           <Link
             href={`/property/${slug}`}
-            className="h-10 px-4 rounded-xl bg-[#F8FAFC] hover:bg-slate-200 text-[#031B2A] transition font-extrabold text-xs flex items-center justify-center cursor-pointer active:scale-95"
+            className="h-10 px-4 rounded-xl bg-[#F8FAFC] hover:bg-slate-200 text-[#001741] transition font-extrabold text-xs flex items-center justify-center cursor-pointer active:scale-95"
           >
             <span>Details →</span>
           </Link>

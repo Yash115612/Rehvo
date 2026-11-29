@@ -64,14 +64,14 @@ export const PropertyHeaderIdentity: React.FC<PropertyHeaderIdentityProps> = ({ 
       </div>
 
       {/* Property Title */}
-      <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight leading-tight">
+      <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight leading-tight">
         {property.title}
       </h1>
 
       {/* Location Bar */}
       <div className="flex items-center gap-2 text-sm text-[#64748B] font-medium pt-0.5">
         <MapPin className="w-4 h-4 text-[#0F766E] flex-shrink-0" />
-        <span className="text-[#031B2A] font-semibold">
+        <span className="text-[#001741] font-semibold">
           {property.locality}, {property.city}
         </span>
         {property.address && property.address !== property.locality && (

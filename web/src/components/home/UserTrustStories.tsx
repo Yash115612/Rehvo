@@ -26,7 +26,7 @@ export const UserTrustStories: React.FC = () => {
   return (
     <section className="py-12 sm:py-16 bg-white border-b border-stone-200/80">
       <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#031B2A] rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden">
+        <div className="bg-[#001741] rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden">
           {/* Subtle glow background */}
           <div className="absolute top-0 right-0 w-96 h-96 bg-[#CCFBF1]0/10 rounded-full blur-3xl pointer-events-none" />
 

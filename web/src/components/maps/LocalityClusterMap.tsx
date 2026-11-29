@@ -42,8 +42,8 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="w-2 h-2 rounded-full bg-[#0E8F73]" />
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+            <span className="w-2 h-2 rounded-full bg-[#F97316]" />
+            <h2 className="text-lg sm:text-xl font-black text-[#001741]">
               Interactive Locality Map &amp; Verified Clusters
             </h2>
           </div>
@@ -53,7 +53,7 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
         </div>
 
         <div className="flex items-center gap-2">
-          <span className="px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] text-xs font-black border border-emerald-200">
+          <span className="px-3 py-1 rounded-full bg-emerald-50 text-[#F97316] text-xs font-black border border-emerald-200">
             {properties.length} Verified Properties Mapped
           </span>
           <a
@@ -81,8 +81,8 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
           />
 
           {/* Floating Locality Pill */}
-          <div className="absolute top-3 left-3 bg-[#031B2A]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-black flex items-center gap-1.5 shadow-md">
-            <MapPin className="w-3.5 h-3.5 text-[#0E8F73]" />
+          <div className="absolute top-3 left-3 bg-[#001741]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-black flex items-center gap-1.5 shadow-md">
+            <MapPin className="w-3.5 h-3.5 text-[#F97316]" />
             <span>{localityName} Hub</span>
           </div>
 
@@ -110,7 +110,7 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
                   />
                 </div>
                 <div className="space-y-1">
-                  <div className="text-base font-black text-[#031B2A]">
+                  <div className="text-base font-black text-[#001741]">
                     ₹{selectedProperty.price.toLocaleString('en-IN')}
                     <span className="text-xs font-normal text-slate-500">/mo</span>
                   </div>
@@ -124,7 +124,7 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
 
                 <Link
                   href={`/property/${generatePropertySlug(selectedProperty)}`}
-                  className="w-full h-9 rounded-xl bg-[#0E8F73] hover:bg-[#0B725C] text-white text-xs font-black flex items-center justify-center gap-1.5 transition"
+                  className="w-full h-9 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-black flex items-center justify-center gap-1.5 transition"
                 >
                   <span>View Full Listing &amp; Photos</span>
                   <ArrowRight size={13} />
@@ -146,7 +146,7 @@ export const LocalityClusterMap: React.FC<LocalityClusterMapProps> = ({
                     onClick={() => setSelectedProperty(p)}
                     className={`px-2.5 py-1 rounded-lg text-xs font-bold transition cursor-pointer ${
                       isSelected
-                        ? 'bg-[#031B2A] text-white shadow-xs'
+                        ? 'bg-[#001741] text-white shadow-xs'
                         : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                     }`}
                   >

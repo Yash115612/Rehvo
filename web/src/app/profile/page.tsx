@@ -218,7 +218,7 @@ export default function ProfileHubPage() {
 
           {profile?.bio && (
             <div className="mt-6 pt-6 border-t border-[#F1F5F9] text-xs text-[#475569] leading-relaxed">
-              <p className="font-semibold text-[#031B2A] mb-1">About Me</p>
+              <p className="font-semibold text-[#001741] mb-1">About Me</p>
               <p>{profile.bio}</p>
             </div>
           )}
@@ -422,14 +422,14 @@ export default function ProfileHubPage() {
             <button
               type="button"
               onClick={() => setEditModalOpen(false)}
-              className="absolute top-5 right-5 p-2 rounded-full text-[#94A3B8] hover:text-[#031B2A] hover:bg-[#F1F5F9] cursor-pointer"
+              className="absolute top-5 right-5 p-2 rounded-full text-[#94A3B8] hover:text-[#001741] hover:bg-[#F1F5F9] cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
 
             <form onSubmit={handleSaveProfile} className="space-y-4">
               <div>
-                <h3 className="text-xl font-black text-[#031B2A]">Edit Your Profile</h3>
+                <h3 className="text-xl font-black text-[#001741]">Edit Your Profile</h3>
                 <p className="text-xs text-[#64748B] mt-0.5">Keep your personal and contact details updated.</p>
               </div>
 
@@ -456,7 +456,7 @@ export default function ProfileHubPage() {
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   required
-                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                 />
               </div>
 
@@ -469,7 +469,7 @@ export default function ProfileHubPage() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98200 12345"
-                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                 />
               </div>
 
@@ -482,7 +482,7 @@ export default function ProfileHubPage() {
                     type="text"
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
-                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
                 <div>
@@ -494,7 +494,7 @@ export default function ProfileHubPage() {
                     value={locality}
                     placeholder="e.g. Bandra West"
                     onChange={(e) => setLocality(e.target.value)}
-                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
               </div>
@@ -508,7 +508,7 @@ export default function ProfileHubPage() {
                   value={occupation}
                   placeholder="e.g. Software Engineer at Tech Corp"
                   onChange={(e) => setOccupation(e.target.value)}
-                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                 />
               </div>
 
@@ -521,7 +521,7 @@ export default function ProfileHubPage() {
                   value={bio}
                   onChange={(e) => setBio(e.target.value)}
                   placeholder="Tell potential roommates or landlords a little about yourself..."
-                  className="w-full p-3.5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-medium text-[#031B2A] focus:outline-none focus:border-[#0F766E] resize-none"
+                  className="w-full p-3.5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-medium text-[#001741] focus:outline-none focus:border-[#0F766E] resize-none"
                 />
               </div>
 

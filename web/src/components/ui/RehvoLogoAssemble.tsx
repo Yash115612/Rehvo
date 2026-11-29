@@ -65,17 +65,17 @@ export const RehvoLogoAssemble: React.FC<RehvoLogoAssembleProps> = ({
             aria-label="REHVO"
           >
             {/* R */}
-            <span className="inline-block text-[#031B2A] animate-assemble-r">
+            <span className="inline-block text-[#001741] animate-assemble-r">
               R
             </span>
 
             {/* E */}
-            <span className="inline-block text-[#031B2A] animate-assemble-e">
+            <span className="inline-block text-[#001741] animate-assemble-e">
               E
             </span>
 
             {/* H */}
-            <span className="inline-block text-[#031B2A] animate-assemble-h">
+            <span className="inline-block text-[#001741] animate-assemble-h">
               H
             </span>
 
@@ -89,7 +89,7 @@ export const RehvoLogoAssemble: React.FC<RehvoLogoAssembleProps> = ({
             </span>
 
             {/* O */}
-            <span className="inline-block text-[#031B2A] animate-assemble-o">
+            <span className="inline-block text-[#001741] animate-assemble-o">
               O
             </span>
           </div>

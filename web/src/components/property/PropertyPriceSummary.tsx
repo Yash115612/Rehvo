@@ -40,7 +40,7 @@ export const PropertyPriceSummary: React.FC<PropertyPriceSummaryProps> = ({ prop
             Monthly Rent
           </span>
           <div className="flex items-baseline gap-1.5">
-            <span className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <span className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               {formattedPrice}
             </span>
             <span className="text-xs font-semibold text-[#64748B]">/month</span>
@@ -58,7 +58,7 @@ export const PropertyPriceSummary: React.FC<PropertyPriceSummaryProps> = ({ prop
           <span className="text-xs font-bold text-[#64748B] uppercase tracking-wider block">
             Security Deposit
           </span>
-          <span className="text-xl sm:text-2xl font-extrabold text-[#031B2A] tracking-tight block">
+          <span className="text-xl sm:text-2xl font-extrabold text-[#001741] tracking-tight block">
             {formattedDeposit}
           </span>
           <span className="text-[11px] font-bold text-[#0F766E] flex items-center gap-1">
@@ -72,7 +72,7 @@ export const PropertyPriceSummary: React.FC<PropertyPriceSummaryProps> = ({ prop
           <span className="text-xs font-bold text-[#64748B] uppercase tracking-wider block">
             Maintenance & Commission
           </span>
-          <span className="text-base sm:text-lg font-bold text-[#031B2A] block">
+          <span className="text-base sm:text-lg font-bold text-[#001741] block">
             {formattedMaintenance}
           </span>
           <span className="text-[11px] font-extrabold text-[#3C8D68] flex items-center gap-1">

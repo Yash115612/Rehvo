@@ -53,8 +53,8 @@ export const RentMarketplaceNav: React.FC = () => {
               href={tab.href}
               className={`h-9 px-4 sm:px-5 rounded-full text-xs font-bold flex items-center gap-2 transition-all duration-200 active:scale-95 whitespace-nowrap cursor-pointer ${
                 isActive
-                  ? 'rehvo-glass-card text-[#031B2A] shadow-xs font-extrabold -translate-y-0.5'
-                  : 'text-[#64748B] hover:text-[#031B2A] hover:bg-white/40'
+                  ? 'rehvo-glass-card text-[#001741] shadow-xs font-extrabold -translate-y-0.5'
+                  : 'text-[#64748B] hover:text-[#001741] hover:bg-white/40'
               }`}
             >
               <Icon

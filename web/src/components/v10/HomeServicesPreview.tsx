@@ -72,7 +72,7 @@ export const HomeServicesPreview: React.FC = () => {
             <div className="text-[11px] font-black tracking-widest text-[#0F766E] uppercase">
               VERIFIED SERVICE PARTNERS
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Essential Home Services
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1 font-medium max-w-xl">
@@ -107,7 +107,7 @@ export const HomeServicesPreview: React.FC = () => {
 
                 <div className="flex-1 space-y-1">
                   <div className="flex items-center justify-between">
-                    <h3 className="text-sm font-black text-[#031B2A] group-hover:text-[#0F766E] transition">
+                    <h3 className="text-sm font-black text-[#001741] group-hover:text-[#0F766E] transition">
                       {srv.title}
                     </h3>
                     <span className="text-[10px] font-extrabold text-[#0F766E] bg-[#CCFBF1] px-2 py-0.5 rounded-md">

@@ -95,7 +95,7 @@ export const ExploreByWhatMatters: React.FC = () => {
           <span className="text-[11px] font-black uppercase tracking-widest text-[#0F766E] block mb-1">
             EXPLORE
           </span>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#031B2A] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#001741] tracking-tight">
             Explore by what matters
           </h2>
           <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-1">
@@ -125,7 +125,7 @@ export const ExploreByWhatMatters: React.FC = () => {
 
                   {/* Title & Subtitle */}
                   <div>
-                    <h3 className="font-extrabold text-sm sm:text-base text-[#031B2A] group-hover:text-[#0F766E] transition-colors leading-tight">
+                    <h3 className="font-extrabold text-sm sm:text-base text-[#001741] group-hover:text-[#0F766E] transition-colors leading-tight">
                       {item.title}
                     </h3>
                     <p className="text-[11px] text-[#64748B] mt-0.5 line-clamp-2 leading-snug">
@@ -134,7 +134,7 @@ export const ExploreByWhatMatters: React.FC = () => {
                   </div>
 
                   {/* Explore Link */}
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#031B2A] group-hover:text-[#0F766E] transition-colors">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#001741] group-hover:text-[#0F766E] transition-colors">
                     {item.linkText}
                   </span>
                 </div>

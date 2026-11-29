@@ -74,7 +74,7 @@ export const PropertyAmenities: React.FC<PropertyAmenitiesProps> = ({ property }
         <div className="w-8 h-8 rounded-xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
           <Sparkles className="w-4 h-4" />
         </div>
-        <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
           Amenities & Facilities
         </h2>
       </div>
@@ -92,7 +92,7 @@ export const PropertyAmenities: React.FC<PropertyAmenitiesProps> = ({ property }
               <div className="w-7 h-7 rounded-lg bg-white border border-[#E2E8F0] text-[#3C8D68] flex items-center justify-center flex-shrink-0 shadow-2xs">
                 <Icon className="w-3.5 h-3.5" />
               </div>
-              <span className="text-xs font-bold text-[#031B2A] truncate">
+              <span className="text-xs font-bold text-[#001741] truncate">
                 {formatAmenityName(amenity)}
               </span>
             </div>

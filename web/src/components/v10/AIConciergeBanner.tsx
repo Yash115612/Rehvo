@@ -8,7 +8,7 @@ export const AIConciergeBanner: React.FC = () => {
   return (
     <section className="py-12 sm:py-16 bg-[#F8FAFC]">
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-br from-[#031B2A] via-[#064E3B] to-[#0F766E] rounded-[24px] sm:rounded-[32px] p-5 xs:p-6 sm:p-10 lg:p-12 text-white shadow-card-hover relative overflow-hidden">
+        <div className="bg-gradient-to-br from-[#001741] via-[#064E3B] to-[#0F766E] rounded-[24px] sm:rounded-[32px] p-5 xs:p-6 sm:p-10 lg:p-12 text-white shadow-card-hover relative overflow-hidden">
           {/* Ambient Lighting Accents */}
           <div className="absolute top-0 right-0 w-96 h-96 bg-[#CCFBF1]/15 rounded-full blur-[100px] pointer-events-none" />
 
@@ -57,7 +57,7 @@ export const AIConciergeBanner: React.FC = () => {
               </div>
 
               {/* AI Bubble */}
-              <div className="bg-[#031B2A]/80 backdrop-blur-lg rounded-2xl rounded-tl-none p-3.5 sm:p-4 border border-teal-500/30 max-w-full sm:max-w-sm space-y-2">
+              <div className="bg-[#001741]/80 backdrop-blur-lg rounded-2xl rounded-tl-none p-3.5 sm:p-4 border border-teal-500/30 max-w-full sm:max-w-sm space-y-2">
                 <div className="flex items-center gap-1.5 text-[10px] font-black text-[#2DD4BF] uppercase">
                   <Sparkles className="w-3 h-3" />
                   <span>REHVO AI Concierge</span>

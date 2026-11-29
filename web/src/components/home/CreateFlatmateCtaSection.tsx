@@ -18,7 +18,7 @@ export const CreateFlatmateCtaSection: React.FC = () => {
                 <span>FLATMATE COMMUNITY</span>
               </div>
 
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight">
                 Looking for the right flatmate?
               </h2>
 
@@ -27,19 +27,19 @@ export const CreateFlatmateCtaSection: React.FC = () => {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-6">
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
                   <span>Verified Profiles & Work Info</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
                   <span>Budget & Locality Matching</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
                   <span>Direct In-App Messaging</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
                   <span>Verified Listing Guarantee</span>
                 </div>
@@ -58,7 +58,7 @@ export const CreateFlatmateCtaSection: React.FC = () => {
 
               <Link
                 href="/flatmates"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFFFFF] hover:bg-[#F1F5F9] text-[#031B2A] text-xs font-bold px-6 py-3 rounded-full border border-[#E2E8F0] transition"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFFFFF] hover:bg-[#F1F5F9] text-[#001741] text-xs font-bold px-6 py-3 rounded-full border border-[#E2E8F0] transition"
               >
                 <Users className="w-4 h-4 text-[#3C8D68]" />
                 <span>Browse Flatmates</span>
@@ -67,7 +67,7 @@ export const CreateFlatmateCtaSection: React.FC = () => {
           </div>
 
           {/* Right Column: Social Human Lifestyle Photography (5 Cols) */}
-          <div className="lg:col-span-5 relative h-[280px] sm:h-[380px] rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#031B2A] shadow-inner">
+          <div className="lg:col-span-5 relative h-[280px] sm:h-[380px] rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#001741] shadow-inner">
             <RehvoImage
               src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1000&auto=format&fit=crop&q=80"
               alt="Compatible flatmates sharing a living space"
@@ -76,7 +76,7 @@ export const CreateFlatmateCtaSection: React.FC = () => {
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/85 via-transparent to-transparent z-10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/85 via-transparent to-transparent z-10 pointer-events-none" />
 
             <div className="absolute bottom-5 left-5 right-5 text-white z-20 space-y-1.5">
               <span className="bg-[#3C8D68] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-full inline-block shadow-xs">

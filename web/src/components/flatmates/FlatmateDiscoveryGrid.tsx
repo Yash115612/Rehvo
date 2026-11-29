@@ -41,7 +41,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
     <section className="space-y-5 pt-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-200/80 pb-3">
         <div>
-          <h2 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight">
+          <h2 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight">
             Discover flatmates
           </h2>
           <p className="text-xs text-[#64748B] font-semibold mt-0.5">
@@ -53,7 +53,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
           <button
             type="button"
             onClick={() => setSortOpen((prev) => !prev)}
-            className="h-9 px-4 rounded-full rehvo-glass-card hover:bg-white/90 text-xs font-bold text-[#031B2A] flex items-center gap-2 shadow-xs transition cursor-pointer border border-white/70"
+            className="h-9 px-4 rounded-full rehvo-glass-card hover:bg-white/90 text-xs font-bold text-[#001741] flex items-center gap-2 shadow-xs transition cursor-pointer border border-white/70"
           >
             <span className="text-[#64748B]">Sort:</span>
             <span>{currentSortLabel}</span>
@@ -72,7 +72,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
                       setSortOpen(false);
                       setCurrentPage(1);
                     }}
-                    className={'w-full px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-between text-left transition cursor-pointer ' + (sortBy === opt.value ? 'bg-white/90 text-[#031B2A] font-black' : 'text-[#031B2A] hover:bg-white/60')}
+                    className={'w-full px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-between text-left transition cursor-pointer ' + (sortBy === opt.value ? 'bg-white/90 text-[#001741] font-black' : 'text-[#001741] hover:bg-white/60')}
                   >
                     <span>{opt.label}</span>
                     {sortBy === opt.value && <Check className="w-3.5 h-3.5 text-[#3C8D68]" />}
@@ -89,7 +89,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
           <div className="w-14 h-14 rounded-2xl bg-[#EBF5F0] text-[#3C8D68] flex items-center justify-center mx-auto shadow-xs">
             <Users className="w-7 h-7" />
           </div>
-          <h3 className="text-lg sm:text-xl font-black text-[#031B2A]">No flatmates match your criteria</h3>
+          <h3 className="text-lg sm:text-xl font-black text-[#001741]">No flatmates match your criteria</h3>
           <p className="text-xs text-[#64748B] font-semibold max-w-sm mx-auto leading-relaxed">
             Try broadening your budget range, changing the room preference, or clearing filters.
           </p>
@@ -97,7 +97,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
             <button
               type="button"
               onClick={onClearFilters}
-              className="h-10 px-6 rounded-full bg-[#031B2A] hover:bg-black text-white text-xs font-black inline-flex items-center gap-2 shadow-md transition active:scale-95 cursor-pointer"
+              className="h-10 px-6 rounded-full bg-[#001741] hover:bg-black text-white text-xs font-black inline-flex items-center gap-2 shadow-md transition active:scale-95 cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Clear All Filters</span>
@@ -118,7 +118,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
                 type="button"
                 disabled={currentPage === 1}
                 onClick={() => setCurrentPage((p) => Math.max(p - 1, 1))}
-                className="h-9 px-4 rounded-full rehvo-glass-card text-xs font-bold text-[#031B2A] disabled:opacity-40 transition cursor-pointer"
+                className="h-9 px-4 rounded-full rehvo-glass-card text-xs font-bold text-[#001741] disabled:opacity-40 transition cursor-pointer"
               >
                 Previous
               </button>
@@ -127,7 +127,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
                   key={page}
                   type="button"
                   onClick={() => setCurrentPage(page)}
-                  className={'w-9 h-9 rounded-full text-xs font-black transition cursor-pointer ' + (currentPage === page ? 'bg-[#031B2A] text-white shadow-xs' : 'rehvo-glass-card text-[#031B2A] hover:bg-white')}
+                  className={'w-9 h-9 rounded-full text-xs font-black transition cursor-pointer ' + (currentPage === page ? 'bg-[#001741] text-white shadow-xs' : 'rehvo-glass-card text-[#001741] hover:bg-white')}
                 >
                   {page}
                 </button>
@@ -136,7 +136,7 @@ export const FlatmateDiscoveryGrid: React.FC<FlatmateDiscoveryGridProps> = ({
                 type="button"
                 disabled={currentPage === totalPages}
                 onClick={() => setCurrentPage((p) => Math.min(p + 1, totalPages))}
-                className="h-9 px-4 rounded-full rehvo-glass-card text-xs font-bold text-[#031B2A] disabled:opacity-40 transition cursor-pointer"
+                className="h-9 px-4 rounded-full rehvo-glass-card text-xs font-bold text-[#001741] disabled:opacity-40 transition cursor-pointer"
               >
                 Next
               </button>

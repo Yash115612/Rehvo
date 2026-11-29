@@ -354,7 +354,7 @@ export default function AdminSeoPage() {
 
   if (authLoading) {
     return (
-      <div className="min-h-screen bg-[#F8FAFB] flex flex-col items-center justify-center p-6 text-center">
+      <div className="min-h-screen bg-[#F5F7FA] flex flex-col items-center justify-center p-6 text-center">
         <RefreshCw className="w-8 h-8 text-[#001741] animate-spin mb-4" />
         <p className="text-slate-600 font-medium">Verifying Administrator Access...</p>
       </div>
@@ -363,7 +363,7 @@ export default function AdminSeoPage() {
 
   if (!user || !isAdmin) {
     return (
-      <div className="min-h-screen bg-[#F8FAFB] text-slate-800 flex flex-col items-center justify-center p-6 text-center">
+      <div className="min-h-screen bg-[#F5F7FA] text-slate-800 flex flex-col items-center justify-center p-6 text-center">
         <div className="w-16 h-16 rounded-2xl bg-red-50 flex items-center justify-center text-red-600 mb-4 border border-red-200">
           <ShieldCheck size={32} />
         </div>
@@ -382,17 +382,17 @@ export default function AdminSeoPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8FAFB] py-8 px-4 sm:px-6 lg:px-8 text-slate-800">
+    <div className="min-h-screen bg-[#F5F7FA] py-8 px-4 sm:px-6 lg:px-8 text-slate-800">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* TOP BAR / NAVIGATION & ACTIONS */}
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 border-b border-slate-200 pb-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold mb-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-[#F97316] border border-emerald-200 text-xs font-bold mb-2">
               <ShieldCheck size={14} />
               <span>REHVO V21 — Search Console & Enterprise SEO Intelligence</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Enterprise SEO & GSC Monitoring Dashboard
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
@@ -423,7 +423,7 @@ export default function AdminSeoPage() {
             <button
               onClick={fetchDashboardData}
               disabled={loading}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#031B2A] text-white text-xs font-bold hover:bg-slate-800 transition shadow-2xs"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#001741] text-white text-xs font-bold hover:bg-slate-800 transition shadow-2xs"
             >
               <RefreshCw size={13} className={loading ? 'animate-spin' : ''} />
               <span>Sync Telemetry</span>
@@ -435,7 +435,7 @@ export default function AdminSeoPage() {
         <section className="space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500 flex items-center gap-2">
-              <Activity size={15} className="text-[#0E8F73]" />
+              <Activity size={15} className="text-[#F97316]" />
               <span>Google Search Console Overview (90-Day Aggregate)</span>
             </h2>
             <span className="text-xs font-medium text-slate-400">
@@ -448,9 +448,9 @@ export default function AdminSeoPage() {
             <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-1">
               <div className="flex items-center justify-between text-slate-400">
                 <span className="text-[11px] font-bold uppercase tracking-wider">Total Clicks</span>
-                <MousePointerClick size={14} className="text-[#0E8F73]" />
+                <MousePointerClick size={14} className="text-[#F97316]" />
               </div>
-              <div className="text-2xl font-black text-[#031B2A]">
+              <div className="text-2xl font-black text-[#001741]">
                 {overview ? overview.kpis.totalClicks.toLocaleString() : '...'}
               </div>
               <div className="text-[10px] text-emerald-600 font-semibold flex items-center gap-0.5">
@@ -465,7 +465,7 @@ export default function AdminSeoPage() {
                 <span className="text-[11px] font-bold uppercase tracking-wider">Impressions</span>
                 <Eye size={14} className="text-blue-500" />
               </div>
-              <div className="text-2xl font-black text-[#031B2A]">
+              <div className="text-2xl font-black text-[#001741]">
                 {overview ? (overview.kpis.totalImpressions / 1000).toFixed(1) + 'k' : '...'}
               </div>
               <div className="text-[10px] text-emerald-600 font-semibold flex items-center gap-0.5">
@@ -480,7 +480,7 @@ export default function AdminSeoPage() {
                 <span className="text-[11px] font-bold uppercase tracking-wider">Average CTR</span>
                 <Percent size={14} className="text-amber-500" />
               </div>
-              <div className="text-2xl font-black text-[#031B2A]">
+              <div className="text-2xl font-black text-[#001741]">
                 {overview ? `${overview.kpis.avgCtr}%` : '...'}
               </div>
               <div className="text-[10px] text-slate-500 font-medium">
@@ -494,7 +494,7 @@ export default function AdminSeoPage() {
                 <span className="text-[11px] font-bold uppercase tracking-wider">Avg Position</span>
                 <Hash size={14} className="text-purple-500" />
               </div>
-              <div className="text-2xl font-black text-[#031B2A]">
+              <div className="text-2xl font-black text-[#001741]">
                 {overview ? overview.kpis.avgPosition : '...'}
               </div>
               <div className="text-[10px] text-emerald-600 font-semibold flex items-center gap-0.5">
@@ -521,9 +521,9 @@ export default function AdminSeoPage() {
             <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-2xs space-y-1">
               <div className="flex items-center justify-between text-slate-400">
                 <span className="text-[11px] font-bold uppercase tracking-wider">Crawl Budget</span>
-                <Gauge size={14} className="text-[#0E8F73]" />
+                <Gauge size={14} className="text-[#F97316]" />
               </div>
-              <div className="text-2xl font-black text-[#031B2A]">
+              <div className="text-2xl font-black text-[#001741]">
                 {overview ? `${overview.kpis.crawlBudgetUsedPercent}%` : '34%'}
               </div>
               <div className="text-[10px] text-slate-500 font-medium">
@@ -537,7 +537,7 @@ export default function AdminSeoPage() {
         <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-2xs space-y-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
             <div>
-              <h3 className="text-lg font-black text-[#031B2A] tracking-tight">
+              <h3 className="text-lg font-black text-[#001741] tracking-tight">
                 Search Performance Trajectory (Last 90 Days)
               </h3>
               <p className="text-xs text-slate-500 mt-0.5">
@@ -551,7 +551,7 @@ export default function AdminSeoPage() {
                 onClick={() => setActiveChartTab('impressions')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   activeChartTab === 'impressions'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -561,7 +561,7 @@ export default function AdminSeoPage() {
                 onClick={() => setActiveChartTab('clicks')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   activeChartTab === 'clicks'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -571,7 +571,7 @@ export default function AdminSeoPage() {
                 onClick={() => setActiveChartTab('ctr')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   activeChartTab === 'ctr'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -581,7 +581,7 @@ export default function AdminSeoPage() {
                 onClick={() => setActiveChartTab('position')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   activeChartTab === 'position'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -591,7 +591,7 @@ export default function AdminSeoPage() {
                 onClick={() => setActiveChartTab('indexed')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   activeChartTab === 'indexed'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
@@ -607,7 +607,7 @@ export default function AdminSeoPage() {
                 <span>
                   Start: {chartSvgData.start} {activeChartTab === 'ctr' ? '%' : ''}
                 </span>
-                <span className="text-[#0E8F73] font-bold text-sm">
+                <span className="text-[#F97316] font-bold text-sm">
                   Latest: {chartSvgData.current} {activeChartTab === 'ctr' ? '%' : ''}{' '}
                   {activeChartTab === 'position' ? '(Rank)' : ''}
                 </span>
@@ -622,8 +622,8 @@ export default function AdminSeoPage() {
                 >
                   <defs>
                     <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#0E8F73" stopOpacity="0.25" />
-                      <stop offset="100%" stopColor="#0E8F73" stopOpacity="0.0" />
+                      <stop offset="0%" stopColor="#F97316" stopOpacity="0.25" />
+                      <stop offset="100%" stopColor="#F97316" stopOpacity="0.0" />
                     </linearGradient>
                   </defs>
 
@@ -639,7 +639,7 @@ export default function AdminSeoPage() {
                   <path
                     d={chartSvgData.pathD}
                     fill="none"
-                    stroke="#0E8F73"
+                    stroke="#F97316"
                     strokeWidth="3"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -663,8 +663,8 @@ export default function AdminSeoPage() {
           <section className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-4">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-slate-100 pb-4">
               <div>
-                <h3 className="text-base font-black text-[#031B2A] flex items-center gap-2">
-                  <FileCheck size={16} className="text-[#0E8F73]" />
+                <h3 className="text-base font-black text-[#001741] flex items-center gap-2">
+                  <FileCheck size={16} className="text-[#F97316]" />
                   <span>Top Performing Landing Pages</span>
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
@@ -677,7 +677,7 @@ export default function AdminSeoPage() {
                   placeholder="Filter pages..."
                   value={pageSearch}
                   onChange={(e) => setPageSearch(e.target.value)}
-                  className="w-full pl-7 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:border-[#0E8F73]"
+                  className="w-full pl-7 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:border-[#F97316]"
                 />
                 <Search size={12} className="absolute left-2.5 top-2.5 text-slate-400" />
               </div>
@@ -701,7 +701,7 @@ export default function AdminSeoPage() {
                         <Link
                           href={page.path}
                           target="_blank"
-                          className="font-bold text-[#031B2A] group-hover:text-[#0E8F73] transition line-clamp-1 flex items-center gap-1"
+                          className="font-bold text-[#001741] group-hover:text-[#F97316] transition line-clamp-1 flex items-center gap-1"
                         >
                           <span>{page.path}</span>
                           <ExternalLink size={10} className="opacity-0 group-hover:opacity-100 shrink-0" />
@@ -719,7 +719,7 @@ export default function AdminSeoPage() {
                       <td className="py-2.5 px-2 text-right font-bold text-emerald-600">
                         {page.ctr}%
                       </td>
-                      <td className="py-2.5 px-2 text-right font-black text-[#031B2A]">
+                      <td className="py-2.5 px-2 text-right font-black text-[#001741]">
                         #{page.position}
                       </td>
                     </tr>
@@ -733,8 +733,8 @@ export default function AdminSeoPage() {
           <section className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-4">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-slate-100 pb-4">
               <div>
-                <h3 className="text-base font-black text-[#031B2A] flex items-center gap-2">
-                  <Search size={16} className="text-[#0E8F73]" />
+                <h3 className="text-base font-black text-[#001741] flex items-center gap-2">
+                  <Search size={16} className="text-[#F97316]" />
                   <span>Top Mumbai Search Queries</span>
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
@@ -747,7 +747,7 @@ export default function AdminSeoPage() {
                   placeholder="Filter queries..."
                   value={querySearch}
                   onChange={(e) => setQuerySearch(e.target.value)}
-                  className="w-full pl-7 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:border-[#0E8F73]"
+                  className="w-full pl-7 pr-3 py-1.5 text-xs rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:border-[#F97316]"
                 />
                 <Search size={12} className="absolute left-2.5 top-2.5 text-slate-400" />
               </div>
@@ -768,13 +768,13 @@ export default function AdminSeoPage() {
                   {filteredQueries.map((query, idx) => (
                     <tr key={idx} className="hover:bg-slate-50/80 transition group">
                       <td className="py-2.5 px-2 max-w-[200px]">
-                        <div className="font-bold text-[#031B2A] line-clamp-1">
+                        <div className="font-bold text-[#001741] line-clamp-1">
                           {query.query}
                         </div>
                         <Link
                           href={query.targetUrl}
                           target="_blank"
-                          className="text-[10px] text-slate-400 hover:text-[#0E8F73] transition line-clamp-1 flex items-center gap-1"
+                          className="text-[10px] text-slate-400 hover:text-[#F97316] transition line-clamp-1 flex items-center gap-1"
                         >
                           <span>{query.targetUrl.replace('https://rehvo.in', '')}</span>
                           <ExternalLink size={9} />
@@ -791,7 +791,7 @@ export default function AdminSeoPage() {
                       <td className="py-2.5 px-2 text-right text-slate-500 font-medium">
                         {(query.impressions / 1000).toFixed(1)}k
                       </td>
-                      <td className="py-2.5 px-2 text-right font-black text-[#031B2A]">
+                      <td className="py-2.5 px-2 text-right font-black text-[#001741]">
                         #{query.position}
                       </td>
                     </tr>
@@ -809,8 +809,8 @@ export default function AdminSeoPage() {
           <section className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div>
-                <h3 className="text-base font-black text-[#031B2A] flex items-center gap-2">
-                  <Sparkles size={16} className="text-[#0E8F73]" />
+                <h3 className="text-base font-black text-[#001741] flex items-center gap-2">
+                  <Sparkles size={16} className="text-[#F97316]" />
                   <span>Google Rich Results Schema Monitor</span>
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
@@ -830,7 +830,7 @@ export default function AdminSeoPage() {
                 >
                   <div className="space-y-0.5">
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-black text-[#031B2A]">{schema.type}</span>
+                      <span className="text-xs font-black text-[#001741]">{schema.type}</span>
                       <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200/70 text-slate-700">
                         {schema.richResultType}
                       </span>
@@ -853,8 +853,8 @@ export default function AdminSeoPage() {
           <section className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div>
-                <h3 className="text-base font-black text-[#031B2A] flex items-center gap-2">
-                  <Gauge size={16} className="text-[#0E8F73]" />
+                <h3 className="text-base font-black text-[#001741] flex items-center gap-2">
+                  <Gauge size={16} className="text-[#F97316]" />
                   <span>Google Core Web Vitals Monitor</span>
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
@@ -918,10 +918,10 @@ export default function AdminSeoPage() {
 
             <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between text-xs">
               <div className="space-y-0.5">
-                <span className="font-bold text-[#031B2A]">Edge TTFB (Mumbai AWS / Vercel Edge):</span>
+                <span className="font-bold text-[#001741]">Edge TTFB (Mumbai AWS / Vercel Edge):</span>
                 <p className="text-[11px] text-slate-500">Sub-150ms dynamic content delivery across India</p>
               </div>
-              <span className="text-base font-black text-[#0E8F73]">120 ms</span>
+              <span className="text-base font-black text-[#F97316]">120 ms</span>
             </div>
           </section>
         </div>
@@ -932,8 +932,8 @@ export default function AdminSeoPage() {
           {/* MODULE 7: SITEMAP HEALTH */}
           <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-3">
             <div className="flex items-center justify-between">
-              <h4 className="text-sm font-black text-[#031B2A] flex items-center gap-1.5">
-                <Layers size={15} className="text-[#0E8F73]" />
+              <h4 className="text-sm font-black text-[#001741] flex items-center gap-1.5">
+                <Layers size={15} className="text-[#F97316]" />
                 <span>Sitemap Architecture</span>
               </h4>
               <span className="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">
@@ -946,15 +946,15 @@ export default function AdminSeoPage() {
             <div className="space-y-1.5 text-xs">
               <div className="flex justify-between p-2 rounded-xl bg-slate-50 border border-slate-100 font-medium">
                 <span className="text-slate-600">sitemap-rent-pages.xml</span>
-                <span className="font-bold text-[#031B2A]">155 URLs</span>
+                <span className="font-bold text-[#001741]">155 URLs</span>
               </div>
               <div className="flex justify-between p-2 rounded-xl bg-slate-50 border border-slate-100 font-medium">
                 <span className="text-slate-600">sitemap-localities.xml</span>
-                <span className="font-bold text-[#031B2A]">34 URLs</span>
+                <span className="font-bold text-[#001741]">34 URLs</span>
               </div>
               <div className="flex justify-between p-2 rounded-xl bg-slate-50 border border-slate-100 font-medium">
                 <span className="text-slate-600">sitemap-pages.xml</span>
-                <span className="font-bold text-[#031B2A]">40 URLs</span>
+                <span className="font-bold text-[#001741]">40 URLs</span>
               </div>
             </div>
           </div>
@@ -962,7 +962,7 @@ export default function AdminSeoPage() {
           {/* MODULE 10 & 11: BROKEN LINKS & CRAWL BUDGET */}
           <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-3">
             <div className="flex items-center justify-between">
-              <h4 className="text-sm font-black text-[#031B2A] flex items-center gap-1.5">
+              <h4 className="text-sm font-black text-[#001741] flex items-center gap-1.5">
                 <Link2 size={15} className="text-blue-600" />
                 <span>Crawl Health & Links</span>
               </h4>
@@ -992,7 +992,7 @@ export default function AdminSeoPage() {
           {/* MODULE 12: AI CRAWLER MONITOR */}
           <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-2xs space-y-3">
             <div className="flex items-center justify-between">
-              <h4 className="text-sm font-black text-[#031B2A] flex items-center gap-1.5">
+              <h4 className="text-sm font-black text-[#001741] flex items-center gap-1.5">
                 <Bot size={15} className="text-purple-600" />
                 <span>AI Crawler Telemetry</span>
               </h4>
@@ -1031,8 +1031,8 @@ export default function AdminSeoPage() {
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
             <div>
               <div className="flex items-center gap-2">
-                <Sparkles size={18} className="text-[#0E8F73]" />
-                <h3 className="text-lg sm:text-xl font-black text-[#031B2A]">
+                <Sparkles size={18} className="text-[#F97316]" />
+                <h3 className="text-lg sm:text-xl font-black text-[#001741]">
                   Rich Snippet & Social Share Preview Generator
                 </h3>
               </div>
@@ -1047,7 +1047,7 @@ export default function AdminSeoPage() {
                 onClick={() => setPreviewTab('google')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   previewTab === 'google'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-black'
                 }`}
               >
@@ -1057,7 +1057,7 @@ export default function AdminSeoPage() {
                 onClick={() => setPreviewTab('opengraph')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   previewTab === 'opengraph'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-black'
                 }`}
               >
@@ -1067,7 +1067,7 @@ export default function AdminSeoPage() {
                 onClick={() => setPreviewTab('twitter')}
                 className={`px-3 py-1.5 rounded-xl text-xs font-bold transition ${
                   previewTab === 'twitter'
-                    ? 'bg-white text-[#031B2A] shadow-xs'
+                    ? 'bg-white text-[#001741] shadow-xs'
                     : 'text-slate-600 hover:text-black'
                 }`}
               >
@@ -1088,7 +1088,7 @@ export default function AdminSeoPage() {
                   onClick={() => setSelectedPage(page)}
                   className={`px-3 py-1.5 rounded-full text-xs font-bold transition border ${
                     selectedPage.id === page.id
-                      ? 'bg-[#031B2A] text-white border-[#031B2A]'
+                      ? 'bg-[#001741] text-white border-[#001741]'
                       : 'bg-white text-slate-700 border-slate-200 hover:border-slate-300'
                   }`}
                 >
@@ -1136,7 +1136,7 @@ export default function AdminSeoPage() {
                 }`}
               >
                 <div className="flex items-center gap-2">
-                  <div className="w-6 h-6 rounded-full bg-[#0E8F73] flex items-center justify-center text-white text-[10px] font-black">
+                  <div className="w-6 h-6 rounded-full bg-[#F97316] flex items-center justify-center text-white text-[10px] font-black">
                     R
                   </div>
                   <div>
@@ -1172,7 +1172,7 @@ export default function AdminSeoPage() {
 
             {previewTab === 'opengraph' && (
               <div className="max-w-md mx-auto bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
-                <div className="aspect-[1.91/1] w-full bg-[#031B2A] relative flex items-center justify-center text-white p-6">
+                <div className="aspect-[1.91/1] w-full bg-[#001741] relative flex items-center justify-center text-white p-6">
                   <div className="text-center space-y-1">
                     <span className="text-xs font-bold text-[#2DD4BF] uppercase tracking-wider">
                       REHVO Verified Marketplace
@@ -1186,7 +1186,7 @@ export default function AdminSeoPage() {
                   <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider">
                     REHVO.IN
                   </span>
-                  <h4 className="text-sm font-bold text-[#031B2A] line-clamp-1">
+                  <h4 className="text-sm font-bold text-[#001741] line-clamp-1">
                     {selectedPage.title}
                   </h4>
                   <p className="text-xs text-slate-500 line-clamp-2">
@@ -1198,7 +1198,7 @@ export default function AdminSeoPage() {
 
             {previewTab === 'twitter' && (
               <div className="max-w-md mx-auto bg-black text-white rounded-2xl border border-white/10 overflow-hidden shadow-xs">
-                <div className="aspect-[16/9] w-full bg-[#031B2A] relative flex items-center justify-center p-6 border-b border-white/10">
+                <div className="aspect-[16/9] w-full bg-[#001741] relative flex items-center justify-center p-6 border-b border-white/10">
                   <div className="text-center space-y-1">
                     <span className="text-xs font-bold text-[#2DD4BF] uppercase tracking-wider">
                       @rehvoapp

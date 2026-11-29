@@ -58,7 +58,7 @@ export const WhyRehvoSection: React.FC = () => {
           <span className="text-[11px] font-black uppercase tracking-widest text-[#0F766E] block mb-1">
             WHY REHVO?
           </span>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#031B2A] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#001741] tracking-tight">
             A better way to find your place
           </h2>
           <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-1.5">
@@ -85,7 +85,7 @@ export const WhyRehvoSection: React.FC = () => {
 
                 {/* Content */}
                 <div>
-                  <h3 className="font-extrabold text-sm sm:text-base text-[#031B2A] mb-1">
+                  <h3 className="font-extrabold text-sm sm:text-base text-[#001741] mb-1">
                     {item.title}
                   </h3>
                   <p className="text-xs font-medium text-[#64748B] leading-relaxed">

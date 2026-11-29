@@ -32,7 +32,7 @@ export const PropertySimilarSection: React.FC<PropertySimilarSectionProps> = ({
               Explore Neighborhood
             </span>
           </div>
-          <h2 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight mt-1">
+          <h2 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight mt-1">
             More Verified Properties in {currentProperty.locality}
           </h2>
           <p className="text-xs text-[#64748B] font-medium mt-0.5">

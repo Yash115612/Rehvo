@@ -89,7 +89,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
         {/* Back Link */}
         <Link
           href="/flatmates"
-          className="inline-flex items-center gap-2 text-xs font-bold text-[#64748B] hover:text-[#031B2A] transition cursor-pointer"
+          className="inline-flex items-center gap-2 text-xs font-bold text-[#64748B] hover:text-[#001741] transition cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to All Flatmates</span>
@@ -118,7 +118,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
               </div>
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-2 justify-center sm:justify-start">
-                <h1 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+                <h1 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
                   {flatmate.name}{flatmate.age ? `, ${flatmate.age}` : ''}
                 </h1>
                 <CheckCircle2 className="w-5 h-5 text-[#3C8D68] shrink-0 hidden sm:inline-block" />
@@ -129,7 +129,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
                 <span>{flatmate.profession}</span>
               </p>
 
-              <p className="text-xs sm:text-sm font-bold text-[#031B2A] flex items-center justify-center sm:justify-start gap-1.5">
+              <p className="text-xs sm:text-sm font-bold text-[#001741] flex items-center justify-center sm:justify-start gap-1.5">
                 <MapPin className="w-4 h-4 text-[#0F766E]" />
                 <span>Looking in {flatmate.locality}, {flatmate.city}</span>
               </p>
@@ -142,7 +142,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
               <span className="block text-[10px] font-black text-[#64748B] uppercase tracking-wider mb-1">
                 Max Budget
               </span>
-              <span className="text-sm sm:text-base font-black text-[#031B2A]">
+              <span className="text-sm sm:text-base font-black text-[#001741]">
                 ₹{flatmate.budget_max.toLocaleString('en-IN')}/mo
               </span>
             </div>
@@ -151,7 +151,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
               <span className="block text-[10px] font-black text-[#64748B] uppercase tracking-wider mb-1">
                 Room Preference
               </span>
-              <span className="text-sm sm:text-base font-black text-[#031B2A] truncate block">
+              <span className="text-sm sm:text-base font-black text-[#001741] truncate block">
                 {roomLabel}
               </span>
             </div>
@@ -160,7 +160,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
               <span className="block text-[10px] font-black text-[#64748B] uppercase tracking-wider mb-1">
                 Move-in Date
               </span>
-              <span className="text-sm sm:text-base font-black text-[#031B2A] truncate block">
+              <span className="text-sm sm:text-base font-black text-[#001741] truncate block">
                 {flatmate.move_in_date || 'Immediate'}
               </span>
             </div>
@@ -179,10 +179,10 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
           {/* Bio / About */}
           {flatmate.bio && (
             <div className="space-y-2">
-              <h3 className="text-xs font-black text-[#031B2A] uppercase tracking-wider">
+              <h3 className="text-xs font-black text-[#001741] uppercase tracking-wider">
                 About Me
               </h3>
-              <p className="text-xs sm:text-sm text-[#031B2A] font-semibold leading-relaxed bg-white/50 p-4 rounded-2xl border border-white/60">
+              <p className="text-xs sm:text-sm text-[#001741] font-semibold leading-relaxed bg-white/50 p-4 rounded-2xl border border-white/60">
                 {flatmate.bio}
               </p>
             </div>
@@ -191,7 +191,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
           {/* Lifestyle & Routine Tags */}
           {flatmate.lifestyle_preferences && flatmate.lifestyle_preferences.length > 0 && (
             <div className="space-y-2.5">
-              <h3 className="text-xs font-black text-[#031B2A] uppercase tracking-wider">
+              <h3 className="text-xs font-black text-[#001741] uppercase tracking-wider">
                 Lifestyle, Habits & Routine
               </h3>
               <div className="flex flex-wrap gap-2">
@@ -220,7 +220,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
 
             <Link
               href="/flatmates"
-              className="w-full sm:w-auto h-12 px-6 rounded-full rehvo-glass-subtle text-[#031B2A] font-black text-xs flex items-center justify-center transition hover:bg-white cursor-pointer"
+              className="w-full sm:w-auto h-12 px-6 rounded-full rehvo-glass-subtle text-[#001741] font-black text-xs flex items-center justify-center transition hover:bg-white cursor-pointer"
             >
               <span>Explore More Flatmates</span>
             </Link>
@@ -230,7 +230,7 @@ export default async function FlatmatesDynamicPage({ params }: FlatmatesDynamicP
         {/* Similar Flatmates Section */}
         {similarFlatmates.length > 0 && (
           <section className="space-y-4 pt-6">
-            <h3 className="text-lg font-black text-[#031B2A] tracking-tight">
+            <h3 className="text-lg font-black text-[#001741] tracking-tight">
               Similar Flatmates Looking in Mumbai
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">

@@ -46,7 +46,7 @@ export const FlatmatesBanner: React.FC = () => {
               <Users className="w-3 h-3 text-[#0F766E]" />
               <span>VIBEMATCH ROOMMATE FINDER</span>
             </div>
-            <h2 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
               Find Compatible Flatmates
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1 font-medium max-w-xl">
@@ -82,7 +82,7 @@ export const FlatmatesBanner: React.FC = () => {
                     />
                     <div>
                       <div className="flex items-center gap-1">
-                        <h3 className="text-sm font-black text-[#031B2A]">{card.name}</h3>
+                        <h3 className="text-sm font-black text-[#001741]">{card.name}</h3>
                         <ShieldCheck className="w-3.5 h-3.5 text-[#0F766E]" />
                       </div>
                       <p className="text-[11px] text-[#64748B] font-medium">{card.role}</p>
@@ -98,7 +98,7 @@ export const FlatmatesBanner: React.FC = () => {
                 <div className="space-y-2 py-3 border-y border-[#E2E8F0] text-xs">
                   <div className="flex items-center justify-between">
                     <span className="text-[#64748B] font-medium">Budget</span>
-                    <span className="font-extrabold text-[#031B2A]">{card.budget}</span>
+                    <span className="font-extrabold text-[#001741]">{card.budget}</span>
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-[#64748B] font-medium">Preferred Locality</span>
@@ -111,7 +111,7 @@ export const FlatmatesBanner: React.FC = () => {
                   {card.traits.map((trait, tIdx) => (
                     <span
                       key={tIdx}
-                      className="text-[10px] font-bold bg-white px-2.5 py-0.5 rounded-full border border-[#E2E8F0] text-[#031B2A]"
+                      className="text-[10px] font-bold bg-white px-2.5 py-0.5 rounded-full border border-[#E2E8F0] text-[#001741]"
                     >
                       {trait}
                     </span>
@@ -122,7 +122,7 @@ export const FlatmatesBanner: React.FC = () => {
               <div className="pt-5 mt-3">
                 <Link
                   href="/flatmates"
-                  className="w-full h-10 rounded-full bg-white hover:bg-[#CCFBF1] text-[#031B2A] hover:text-[#064E3B] border border-[#E2E8F0] hover:border-[#0F766E] text-xs font-bold flex items-center justify-center gap-1.5 transition"
+                  className="w-full h-10 rounded-full bg-white hover:bg-[#CCFBF1] text-[#001741] hover:text-[#064E3B] border border-[#E2E8F0] hover:border-[#0F766E] text-xs font-bold flex items-center justify-center gap-1.5 transition"
                 >
                   <span>View Compatibility</span>
                   <ArrowRight className="w-3.5 h-3.5" />

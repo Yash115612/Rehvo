@@ -15,6 +15,7 @@ import {
   ChevronDown,
   Sparkles,
   Phone,
+  KeyRound,
 } from 'lucide-react';
 import { Breadcrumb } from '@/components/public/Breadcrumb';
 
@@ -28,7 +29,7 @@ const HELP_CATEGORIES = [
   {
     id: 'chat',
     icon: MessageCircle,
-    title: 'Chat with Owner or Agent',
+    title: 'Chat with Owner',
     desc: 'Connect directly with verified homeowners and flatmates securely without middleman interference.',
   },
   {
@@ -60,38 +61,38 @@ const HELP_CATEGORIES = [
 const ALL_FAQS = [
   {
     category: 'search',
-    q: 'Is REHVO really 100% verified marketplace?',
-    a: 'Yes, absolutely. REHVO connects tenants directly with verified homeowners and flatmates. There are zero agent commissions, hidden convenience fees, or transaction percentages charged on standard listings.',
+    q: 'How does REHVO verify listed rental properties in Mumbai?',
+    a: 'Every property on REHVO undergoes a 3-step verification: 1) Municipal Index-II title deed validation, 2) Recent electricity bill matching the owner name, and 3) In-person photographic audit by our Mumbai field agents to confirm room conditions and amenities.',
   },
   {
     category: 'search',
-    q: 'How are properties physically verified on REHVO?',
-    a: 'Our on-ground operations specialists in Mumbai conduct physical visits to each listed apartment. We verify title deed ownership, exact GPS coordinates, room photos, listed amenities, and maintenance conditions before assigning the verified shield badge.',
+    q: 'Are there really Zero Commission and brokerage fees?',
+    a: 'Yes, 100%. REHVO does not charge brokerage or commission to renters or homeowners. We connect prospective tenants directly with genuine owners and flatmates.',
   },
   {
     category: 'chat',
-    q: 'Can I chat directly with property owners without revealing my phone number?',
-    a: 'Yes. REHVO features an encrypted in-app messaging workspace. You can communicate with owners, ask questions regarding building rules, and negotiate terms while maintaining complete personal privacy.',
+    q: 'How does in-app direct chat protect my privacy?',
+    a: 'REHVO in-app chat allows you to negotiate, share move-in dates, and ask queries without revealing your personal phone number until you choose to schedule a physical visit or request a call.',
   },
   {
     category: 'visits',
-    q: 'How do visit bookings and society passes work?',
-    a: 'When you schedule a visit through REHVO, the owner receives an instant calendar slot request. Once accepted, REHVO automatically generates a digital visitor QR pass that society security guards recognize for instant entry.',
+    q: 'Are physical property walkthroughs free to book?',
+    a: 'Yes. You can select an available time window directly on any property card or detail page. The homeowner confirms the slot, and meeting instructions are updated instantly in your Visits Hub.',
   },
   {
     category: 'flatmates',
-    q: 'How does VibeMatch roommate pairing work?',
-    a: 'Our VibeMatch algorithm evaluates lifestyle parameters including work hours, cleanliness preferences, dietary choices, pet policies, and social habits to score compatibility before you connect.',
+    q: 'How does the VibeMatch compatibility score work?',
+    a: 'VibeMatch analyzes 14 lifestyle dimensions including sleeping patterns, cleanliness habits, dietary preferences, pet friendliness, work-from-home frequency, and smoking habits to compute a compatibility percentage.',
   },
   {
     category: 'owners',
-    q: 'Is it free for owners to list property on REHVO?',
-    a: 'Yes! Owners can list 100% free of charge. We send a verified agent to capture high-definition photos and certify the property without taking any listing fees.',
+    q: 'What is the Move-in Handover OTP protocol?',
+    a: 'When an owner hands over the apartment keys on move-in day, the renter provides a 6-digit Handover OTP generated in their REHVO rental workspace. The owner enters this code in the Owner Console to activate the tenancy and lock the security deposit into escrow.',
   },
   {
     category: 'agreements',
     q: 'Does REHVO assist with digital rental agreements and police verification?',
-    a: 'Yes. Through our Society Services module, we generate legally compliant, biometric-e-stamped rental agreements and handle online Mumbai Police tenant intimation forms directly.',
+    a: 'Yes. Through our Society Services module, we generate legally compliant, biometric-e-stamped rental agreements under Maharashtra Rent Control Act and handle online Mumbai Police tenant intimation forms directly.',
   },
 ];
 
@@ -112,168 +113,148 @@ export default function HelpPage() {
   }, [searchQuery, selectedCategory]);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC]">
+    <div className="min-h-screen bg-[#F5F7FA] text-[#182230] pb-20">
       {/* Top Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#064E3B] to-[#031B2A] text-white pt-16 pb-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto mb-6">
+      <section className="bg-gradient-to-b from-[#001741] to-[#0B1F3A] text-white pt-10 pb-16 px-4 sm:px-6">
+        <div className="max-w-[1280px] mx-auto">
           <Breadcrumb items={[{ name: 'Help & Support', url: '/help' }]} />
-        </div>
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#CCFBF1_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
-        <div className="max-w-4xl mx-auto text-center relative z-10">
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#CCFBF1] bg-[#CCFBF1]/15 px-3.5 py-1.5 rounded-full uppercase tracking-wider mb-4 border border-[#CCFBF1]/20">
-            <HelpCircle className="w-3.5 h-3.5" />
-            REHVO Support & Help Center
-          </div>
+          <div className="text-center max-w-3xl mx-auto mt-8 space-y-4">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-300 bg-white/10 px-3.5 py-1.5 rounded-full uppercase tracking-wider backdrop-blur-md border border-white/10">
+              <HelpCircle className="w-3.5 h-3.5 text-[#F97316]" />
+              <span>REHVO KNOWLEDGE DESK</span>
+            </div>
 
-          <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
-            How can we{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-mint">
-              help you?
-            </span>
-          </h1>
+            <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+              How can we help you?
+            </h1>
 
-          <p className="mt-4 text-base sm:text-lg text-emerald-100/80 max-w-xl mx-auto leading-relaxed">
-            Search answers on verified marketplace, scheduling physical visits, flatmate compatibility, and owner verification.
-          </p>
+            <p className="text-sm sm:text-base text-slate-300 max-w-xl mx-auto font-medium">
+              Find answers on verified listings, scheduling physical visits, flatmate compatibility, and the Dual-OTP damage protection guarantee.
+            </p>
 
-          {/* Search Input */}
-          <div className="mt-8 max-w-2xl mx-auto relative">
-            <Search className="w-5 h-5 text-stone-400 absolute left-4 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search by keywords (e.g. commission, verification, security pass)..."
-              className="w-full bg-white text-stone-900 placeholder:text-stone-400 text-sm font-medium pl-12 pr-4 py-4 rounded-2xl shadow-xl focus:outline-none focus:ring-2 focus:ring-[#0F766E]"
-            />
+            {/* Search Input */}
+            <div className="max-w-xl mx-auto pt-2">
+              <div className="relative">
+                <Search className="w-5 h-5 text-[#5B6573] absolute left-4 top-1/2 -translate-y-1/2" />
+                <input
+                  type="text"
+                  placeholder="Search articles, guides, and policies..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white text-[#182230] text-xs sm:text-sm font-medium shadow-lg focus:outline-none focus:ring-2 focus:ring-[#F97316]"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Main Categories */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="text-center max-w-xl mx-auto mb-10">
-          <span className="text-xs font-bold text-[#0F766E] uppercase tracking-wider bg-[#CCFBF1] px-3 py-1 rounded-full">
-            Browse by Topic
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight mt-2">
-            Explore Support Topics
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {/* Main Content */}
+      <main className="max-w-[1280px] mx-auto px-4 sm:px-6 -mt-8 space-y-14">
+        {/* Category Cards */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
           {HELP_CATEGORIES.map((cat) => {
             const Icon = cat.icon;
             const isSelected = selectedCategory === cat.id;
             return (
               <button
                 key={cat.id}
+                type="button"
                 onClick={() => setSelectedCategory(isSelected ? null : cat.id)}
-                className={`text-left rounded-[24px] p-6 border transition duration-200 ${
+                className={`p-4 rounded-2xl border text-left transition cursor-pointer flex flex-col justify-between ${
                   isSelected
-                    ? 'bg-emerald-50 border-[#0F766E] shadow-md ring-2 ring-[#0F766E]'
-                    : 'bg-white border-[#E2E8F0] shadow-sm hover:border-[#0F766E]/40 hover:shadow-md'
+                    ? 'bg-[#FFF7ED] border-[#F97316] text-[#001741] shadow-sm'
+                    : 'bg-white border-[#D9E0E8] text-[#182230] hover:border-slate-300'
                 }`}
               >
-                <div className="w-11 h-11 rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center mb-4">
-                  <Icon className="w-5 h-5" />
+                <div
+                  className={`w-9 h-9 rounded-xl flex items-center justify-center mb-3 ${
+                    isSelected ? 'bg-[#F97316] text-white' : 'bg-[#F5F7FA] text-[#001741]'
+                  }`}
+                >
+                  <Icon className="w-4 h-4" />
                 </div>
-                <h3 className="text-base font-bold text-[#031B2A]">{cat.title}</h3>
-                <p className="text-xs text-[#64748B] mt-1.5 leading-relaxed">{cat.desc}</p>
-                <div className="mt-4 text-xs font-bold text-[#0F766E] flex items-center gap-1">
-                  <span>{isSelected ? 'Showing FAQs' : 'View answers'}</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                <div>
+                  <h3 className="text-xs font-black truncate">{cat.title}</h3>
+                  <span className="text-[10px] text-[#5B6573] block mt-0.5 line-clamp-1">
+                    {cat.desc}
+                  </span>
                 </div>
               </button>
             );
           })}
         </div>
-      </section>
 
-      {/* FAQs Section */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-        <div className="bg-white rounded-[28px] p-8 sm:p-12 border border-[#E2E8F0] shadow-sm">
-          <div className="flex items-center justify-between mb-8 pb-4 border-b border-stone-100">
-            <div>
-              <h2 className="text-2xl font-black text-[#031B2A] tracking-tight">
-                Frequently Answered Questions
-              </h2>
-              <p className="text-xs text-[#64748B] mt-1">
-                {selectedCategory ? `Filtered by topic: ${selectedCategory}` : 'Showing all general topics'}
-              </p>
-            </div>
+        {/* FAQs Accordion */}
+        <div className="bg-white rounded-[28px] p-6 sm:p-10 border border-[#D9E0E8] shadow-sm space-y-6">
+          <div className="flex items-center justify-between pb-4 border-b border-[#D9E0E8]">
+            <h2 className="text-xl font-black text-[#182230]">Frequently Asked Questions</h2>
             {selectedCategory && (
               <button
+                type="button"
                 onClick={() => setSelectedCategory(null)}
-                className="text-xs font-bold text-[#0F766E] underline"
+                className="text-xs font-bold text-[#F97316] hover:underline"
               >
-                Reset filter
+                Clear Category Filter
               </button>
             )}
           </div>
 
-          {filteredFaqs.length === 0 ? (
-            <div className="text-center py-12">
-              <p className="text-sm text-stone-500">No matching questions found for &ldquo;{searchQuery}&rdquo;.</p>
-              <button
-                onClick={() => {
-                  setSearchQuery('');
-                  setSelectedCategory(null);
-                }}
-                className="mt-3 text-xs font-bold text-[#0F766E] underline"
-              >
-                Clear search query
-              </button>
-            </div>
-          ) : (
-            <div className="divide-y divide-stone-100">
-              {filteredFaqs.map((faq, idx) => {
-                const isOpen = openFaq === idx;
-                return (
-                  <div key={idx} className="py-4">
-                    <button
-                      onClick={() => setOpenFaq(isOpen ? null : idx)}
-                      className="w-full flex items-center justify-between text-left gap-4"
-                    >
-                      <h3 className="text-sm font-bold text-[#031B2A] leading-snug">
-                        {faq.q}
-                      </h3>
-                      <ChevronDown
-                        className={`w-4 h-4 text-stone-400 shrink-0 transition-transform ${
-                          isOpen ? 'rotate-180 text-[#0F766E]' : ''
-                        }`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <div className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed pt-2">
-                        {faq.a}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          )}
+          <div className="divide-y divide-[#D9E0E8]">
+            {filteredFaqs.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div key={idx} className="py-4 first:pt-0 last:pb-0">
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    className="w-full flex items-center justify-between gap-4 text-left cursor-pointer"
+                  >
+                    <span className="text-sm font-black text-[#182230]">{faq.q}</span>
+                    <ChevronDown
+                      className={`w-4 h-4 text-[#5B6573] transition-transform duration-200 shrink-0 ${
+                        isOpen ? 'rotate-180 text-[#F97316]' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {isOpen && (
+                    <p className="mt-3 text-xs sm:text-sm text-[#5B6573] leading-relaxed pr-6 animate-in fade-in duration-150">
+                      {faq.a}
+                    </p>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
 
-        {/* Contact Escalation */}
-        <div className="mt-12 bg-emerald-50 border border-emerald-200 rounded-[24px] p-8 text-center sm:flex sm:items-center sm:justify-between sm:text-left">
-          <div>
-            <h3 className="text-base font-extrabold text-[#064E3B]">Still need assistance?</h3>
-            <p className="text-xs text-stone-600 mt-1">Our Mumbai operations team is active daily from 9:00 AM to 8:00 PM IST.</p>
+        {/* Still Need Assistance CTA */}
+        <div className="bg-gradient-to-r from-[#001741] to-[#0B1F3A] rounded-[28px] p-8 text-white shadow-md flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div className="space-y-1 text-center sm:text-left">
+            <h3 className="text-xl font-black text-white">Can&apos;t find what you&apos;re looking for?</h3>
+            <p className="text-xs text-slate-300">
+              Our Mumbai property experts are ready to assist with custom requests and disputes.
+            </p>
           </div>
-          <div className="mt-4 sm:mt-0">
+
+          <div className="flex items-center gap-3 shrink-0">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-[#0F766E] hover:bg-[#064E3B] text-white font-bold px-6 py-3 rounded-full text-xs transition shadow-sm"
+              className="px-5 py-2.5 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-black shadow-md transition"
             >
-              <span>Contact Support</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              Contact Support
+            </Link>
+            <Link
+              href="/chat"
+              className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-xs font-bold border border-white/20 transition"
+            >
+              Open Live Chat
             </Link>
           </div>
         </div>
-      </section>
+      </main>
     </div>
   );
 }

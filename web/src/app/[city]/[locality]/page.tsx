@@ -111,7 +111,7 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
   );
 
   return (
-    <div className="min-h-screen bg-[#F8FAFB] pb-16">
+    <div className="min-h-screen bg-[#F5F7FA] pb-16">
       {/* Structured Data Injections */}
       <script
         type="application/ld+json"
@@ -137,9 +137,9 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
 
       {/* Hero Header */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
               <ShieldCheck size={14} />
               <span>100% Verified Direct Owners</span>
             </span>
@@ -149,52 +149,52 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
             </span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+          <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
             Flats & Apartments for Rent in {locality.name}, {city.name}
           </h1>
 
-          <p className="text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
+          <p className="text-sm sm:text-base text-[#5B6573] max-w-3xl leading-relaxed">
             {locality.description}
           </p>
 
           {/* Locality Price Benchmark Grid */}
-          <div className="grid grid-cols-2 sm:grid-cols-6 gap-3 pt-4 border-t border-slate-100">
+          <div className="grid grid-cols-2 sm:grid-cols-6 gap-3 pt-4 border-t border-[#D9E0E8]">
             {locality.avgRent1RK ? (
-              <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-center">
-                <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">1 RK Flat</span>
-                <div className="text-base sm:text-xl font-black text-[#031B2A] mt-0.5">
-                  ₹{(locality.avgRent1RK / 1000).toFixed(0)}k<span className="text-[10px] text-slate-400">/mo</span>
+              <div className="p-3 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center">
+                <span className="text-[10px] font-bold text-[#5B6573] uppercase tracking-wider">1 RK Flat</span>
+                <div className="text-base sm:text-xl font-black text-[#001741] mt-0.5">
+                  ₹{(locality.avgRent1RK / 1000).toFixed(0)}k<span className="text-[10px] text-[#5B6573]">/mo</span>
                 </div>
               </div>
             ) : null}
-            <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-center">
-              <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">1 BHK Flat</span>
-              <div className="text-base sm:text-xl font-black text-[#031B2A] mt-0.5">
-                ₹{(locality.avgRent1BHK / 1000).toFixed(0)}k<span className="text-[10px] text-slate-400">/mo</span>
+            <div className="p-3 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center">
+              <span className="text-[10px] font-bold text-[#5B6573] uppercase tracking-wider">1 BHK Flat</span>
+              <div className="text-base sm:text-xl font-black text-[#001741] mt-0.5">
+                ₹{(locality.avgRent1BHK / 1000).toFixed(0)}k<span className="text-[10px] text-[#5B6573]">/mo</span>
               </div>
             </div>
-            <div className="p-3 rounded-2xl bg-emerald-50/60 border border-emerald-100 text-center">
-              <span className="text-[10px] font-bold text-[#0E8F73] uppercase tracking-wider">2 BHK Flat</span>
-              <div className="text-base sm:text-xl font-black text-[#0E8F73] mt-0.5">
-                ₹{(locality.avgRent2BHK / 1000).toFixed(0)}k<span className="text-[10px] text-emerald-600/70">/mo</span>
+            <div className="p-3 rounded-2xl bg-[#FFF7ED] border border-[#F97316]/20 text-center">
+              <span className="text-[10px] font-bold text-[#F97316] uppercase tracking-wider">2 BHK Flat</span>
+              <div className="text-base sm:text-xl font-black text-[#F97316] mt-0.5">
+                ₹{(locality.avgRent2BHK / 1000).toFixed(0)}k<span className="text-[10px] text-[#F97316]/70">/mo</span>
               </div>
             </div>
-            <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-center">
-              <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">3 BHK Flat</span>
-              <div className="text-base sm:text-xl font-black text-[#031B2A] mt-0.5">
-                ₹{(locality.avgRent3BHK / 1000).toFixed(0)}k<span className="text-[10px] text-slate-400">/mo</span>
+            <div className="p-3 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center">
+              <span className="text-[10px] font-bold text-[#5B6573] uppercase tracking-wider">3 BHK Flat</span>
+              <div className="text-base sm:text-xl font-black text-[#001741] mt-0.5">
+                ₹{(locality.avgRent3BHK / 1000).toFixed(0)}k<span className="text-[10px] text-[#5B6573]">/mo</span>
               </div>
             </div>
-            <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-center">
-              <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Co-Living / PG</span>
-              <div className="text-base sm:text-xl font-black text-[#031B2A] mt-0.5">
-                ₹{(locality.avgRentPG / 1000).toFixed(0)}k<span className="text-[10px] text-slate-400">/bed</span>
+            <div className="p-3 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center">
+              <span className="text-[10px] font-bold text-[#5B6573] uppercase tracking-wider">Co-Living / PG</span>
+              <div className="text-base sm:text-xl font-black text-[#001741] mt-0.5">
+                ₹{(locality.avgRentPG / 1000).toFixed(0)}k<span className="text-[10px] text-[#5B6573]">/bed</span>
               </div>
             </div>
-            <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200/60 text-center col-span-2 sm:col-span-1">
-              <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Shared Room</span>
-              <div className="text-base sm:text-xl font-black text-[#031B2A] mt-0.5">
-                ₹{(locality.avgRentFlatmate / 1000).toFixed(0)}k<span className="text-[10px] text-slate-400">/room</span>
+            <div className="p-3 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-center col-span-2 sm:col-span-1">
+              <span className="text-[10px] font-bold text-[#5B6573] uppercase tracking-wider">Shared Room</span>
+              <div className="text-base sm:text-xl font-black text-[#001741] mt-0.5">
+                ₹{(locality.avgRentFlatmate / 1000).toFixed(0)}k<span className="text-[10px] text-[#5B6573]">/room</span>
               </div>
             </div>
           </div>
@@ -204,28 +204,28 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
       {/* Quick BHK & Intent Filters for Locality */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Explore in {locality.name}:</span>
+          <span className="text-xs font-bold text-[#5B6573] uppercase tracking-wider">Explore in {locality.name}:</span>
           <Link
             href={`/rent/1-bhk-flats-for-rent-in-${locality.slug}`}
-            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#0E8F73] hover:text-[#0E8F73] transition"
+            className="px-3 py-1.5 rounded-full bg-white border border-[#D9E0E8] text-xs font-semibold text-[#182230] hover:border-[#F97316] hover:text-[#F97316] transition"
           >
             1 BHK in {locality.name}
           </Link>
           <Link
             href={`/rent/2-bhk-flats-for-rent-in-${locality.slug}`}
-            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#0E8F73] hover:text-[#0E8F73] transition"
+            className="px-3 py-1.5 rounded-full bg-white border border-[#D9E0E8] text-xs font-semibold text-[#182230] hover:border-[#F97316] hover:text-[#F97316] transition"
           >
             2 BHK in {locality.name}
           </Link>
           <Link
             href={`/rent/3-bhk-flats-for-rent-in-${locality.slug}`}
-            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#0E8F73] hover:text-[#0E8F73] transition"
+            className="px-3 py-1.5 rounded-full bg-white border border-[#D9E0E8] text-xs font-semibold text-[#182230] hover:border-[#F97316] hover:text-[#F97316] transition"
           >
             3 BHK in {locality.name}
           </Link>
           <Link
             href={`/rent/zero-commission-flats-in-${locality.slug}`}
-            className="px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-[#0E8F73] hover:bg-emerald-100 transition"
+            className="px-3 py-1.5 rounded-full bg-[#FFF7ED] border border-[#F97316]/20 text-xs font-semibold text-[#F97316] hover:bg-[#FFEDD5] transition"
           >
             Zero Commission in {locality.name}
           </Link>
@@ -234,18 +234,18 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
 
       {/* Verified Listings Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="flex items-center justify-between pb-4 border-b border-slate-200">
+        <div className="flex items-center justify-between pb-4 border-b border-[#D9E0E8]">
           <div>
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+            <h2 className="text-lg sm:text-xl font-black text-[#001741]">
               Verified Homes in {locality.name}
             </h2>
-            <p className="text-xs text-slate-500 mt-0.5">
+            <p className="text-xs text-[#5B6573] mt-0.5">
               Zero Commission listings directly from homeowners
             </p>
           </div>
           <Link
             href={`/search?city=${encodeURIComponent(city.name)}&locality=${encodeURIComponent(locality.name)}`}
-            className="text-xs font-bold text-[#0E8F73] hover:underline flex items-center gap-1"
+            className="text-xs font-bold text-[#F97316] hover:underline flex items-center gap-1"
           >
             <span>View all in {locality.name}</span>
             <ArrowRight size={12} />
@@ -258,10 +258,10 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
               <Link
                 key={property.id}
                 href={`/property/${generatePropertySlug(property)}`}
-                className="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md hover:border-[#0E8F73] transition group flex flex-col justify-between"
+                className="bg-white border border-[#D9E0E8] rounded-2xl overflow-hidden hover:shadow-md hover:border-[#F97316] transition group flex flex-col justify-between"
               >
                 <div>
-                  <div className="aspect-[4/3] w-full bg-slate-100 relative overflow-hidden">
+                  <div className="aspect-[4/3] w-full bg-[#F5F7FA] relative overflow-hidden">
                     {property.property_images?.[0]?.image_url ? (
                       <Image
                         src={property.property_images[0].image_url}
@@ -282,36 +282,36 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
                   </div>
 
                   <div className="p-4 space-y-1.5">
-                    <div className="text-base font-black text-[#031B2A]">
+                    <div className="text-base font-black text-[#001741]">
                       ₹{property.price?.toLocaleString('en-IN')}
-                      <span className="text-xs font-normal text-slate-500">/mo</span>
+                      <span className="text-xs font-normal text-[#5B6573]">/mo</span>
                     </div>
-                    <h3 className="font-bold text-xs text-[#031B2A] line-clamp-1 group-hover:text-[#0E8F73] transition">
+                    <h3 className="font-bold text-xs text-[#001741] line-clamp-1 group-hover:text-[#F97316] transition">
                       {property.title}
                     </h3>
-                    <p className="text-[11px] text-slate-500 flex items-center gap-1">
-                      <MapPin size={11} className="text-[#0E8F73]" />
+                    <p className="text-[11px] text-[#5B6573] flex items-center gap-1">
+                      <MapPin size={11} className="text-[#F97316]" />
                       <span>{property.locality}, {city.name}</span>
                     </p>
                   </div>
                 </div>
 
-                <div className="px-4 pb-4 pt-1 flex items-center justify-between text-[11px] font-bold text-slate-600 border-t border-slate-100">
+                <div className="px-4 pb-4 pt-1 flex items-center justify-between text-[11px] font-bold text-[#5B6573] border-t border-[#D9E0E8]">
                   <span>{property.bedrooms ? `${property.bedrooms} BHK` : 'Studio'}</span>
-                  <span className="text-[#0E8F73]">Zero Commission</span>
+                  <span className="text-[#F97316]">Zero Commission</span>
                 </div>
               </Link>
             ))}
           </div>
         ) : (
-          <div className="p-10 rounded-2xl bg-white border border-slate-200 text-center space-y-3 mt-6">
+          <div className="p-10 rounded-2xl bg-white border border-[#D9E0E8] text-center space-y-3 mt-6">
             <Home size={28} className="mx-auto text-slate-400" />
-            <p className="text-xs font-bold text-slate-800">
+            <p className="text-xs font-bold text-[#182230]">
               New verified homes are currently being onboarded in {locality.name}.
             </p>
             <Link
               href="/search"
-              className="inline-block px-4 py-2 rounded-xl bg-[#0E8F73] text-white text-xs font-bold hover:bg-[#10B981] transition"
+              className="inline-block px-4 py-2 rounded-xl bg-[#001741] text-white text-xs font-bold hover:bg-[#0B1F3A] transition"
             >
               Browse All Mumbai Properties
             </Link>
@@ -322,12 +322,12 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
       {/* Comprehensive Locality Deep Dive Narrative */}
       {locality.aboutNarrative && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
-            <div className="flex items-center gap-2 text-[#0E8F73] font-bold text-xs">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
+            <div className="flex items-center gap-2 text-[#F97316] font-bold text-xs">
               <Compass size={16} />
               <span className="uppercase tracking-wider">Locality Intelligence & Rental Market Analysis</span>
             </div>
-            <h2 className="text-xl sm:text-2xl font-black text-[#031B2A]">
+            <h2 className="text-xl sm:text-2xl font-black text-[#001741]">
               About Living & Renting in {locality.name}
             </h2>
             <div className="text-sm text-slate-600 leading-relaxed space-y-3 whitespace-pre-line">
@@ -351,12 +351,12 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
       {/* Nearby Localities Comparison (Task 7) */}
       {locality.nearbyLocalitiesDetailed && locality.nearbyLocalitiesDetailed.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
             <div>
-              <h2 className="text-lg sm:text-2xl font-black text-[#031B2A]">
+              <h2 className="text-lg sm:text-2xl font-black text-[#001741]">
                 Nearby Localities & Rent Comparison
               </h2>
-              <p className="text-xs text-slate-500 mt-1">
+              <p className="text-xs text-[#5B6573] mt-1">
                 Compare average monthly rental rates and travel distances around {locality.name}
               </p>
             </div>
@@ -366,20 +366,20 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
                 <Link
                   key={idx}
                   href={`/${city.slug}/${nearby.slug}`}
-                  className="p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#0E8F73] hover:shadow-xs transition group block"
+                  className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] hover:border-[#F97316] hover:shadow-xs transition group block"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-black text-[#031B2A] group-hover:text-[#0E8F73] transition">
+                    <span className="text-xs font-black text-[#001741] group-hover:text-[#F97316] transition">
                       {nearby.name}
                     </span>
                     <span className="text-[10px] font-semibold text-slate-400">
                       {nearby.distance}
                     </span>
                   </div>
-                  <div className="mt-2 text-sm font-bold text-slate-700">
-                    ₹{(nearby.avgRent2BHK / 1000).toFixed(0)}k<span className="text-xs text-slate-400 font-normal">/mo (2 BHK)</span>
+                  <div className="mt-2 text-sm font-bold text-[#182230]">
+                    ₹{(nearby.avgRent2BHK / 1000).toFixed(0)}k<span className="text-xs text-[#5B6573] font-normal">/mo (2 BHK)</span>
                   </div>
-                  <div className="mt-2 text-[11px] font-bold text-[#0E8F73] flex items-center gap-1">
+                  <div className="mt-2 text-[11px] font-bold text-[#F97316] flex items-center gap-1">
                     <span>Explore homes</span>
                     <ArrowRight size={11} className="group-hover:translate-x-0.5 transition-transform" />
                   </div>
@@ -392,34 +392,34 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
 
       {/* Locality Infrastructure & Amenities Guide */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-8">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-8">
           <div>
-            <h2 className="text-lg sm:text-2xl font-black text-[#031B2A]">
+            <h2 className="text-lg sm:text-2xl font-black text-[#001741]">
               Neighborhood Infrastructure & Connectivity — {locality.name}
             </h2>
-            <p className="text-xs text-slate-500 mt-1">
+            <p className="text-xs text-[#5B6573] mt-1">
               Public transit, healthcare, education, corporate parks, and lifestyle hotspots evaluated by REHVO
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* Metro & Transit Stations */}
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
-              <div className="flex items-center gap-2 text-[#0E8F73] font-bold text-xs">
+            <div className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] space-y-2.5">
+              <div className="flex items-center gap-2 text-[#F97316] font-bold text-xs">
                 <Train size={16} />
                 <span>Transit & Connectivity</span>
               </div>
-              <ul className="space-y-1.5 text-xs text-slate-600">
+              <ul className="space-y-1.5 text-xs text-[#5B6573]">
                 {locality.transitStations && locality.transitStations.length > 0
                   ? locality.transitStations.map((station, idx) => (
                       <li key={idx} className="flex items-start gap-1.5">
-                        <CheckCircle2 size={13} className="text-[#0E8F73] shrink-0 mt-0.5" />
+                        <CheckCircle2 size={13} className="text-[#F97316] shrink-0 mt-0.5" />
                         <span>{station.name} {station.distance ? `(${station.distance})` : ''}</span>
                       </li>
                     ))
                   : locality.metroLines.map((line, idx) => (
                       <li key={idx} className="flex items-start gap-1.5">
-                        <CheckCircle2 size={13} className="text-[#0E8F73] shrink-0 mt-0.5" />
+                        <CheckCircle2 size={13} className="text-[#F97316] shrink-0 mt-0.5" />
                         <span>{line}</span>
                       </li>
                     ))}
@@ -534,19 +534,19 @@ export default async function LocalityPage({ params }: LocalityPageProps) {
       {/* Frequently Asked Questions */}
       {locality.faqs.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+          <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
             <div className="flex items-center gap-2">
-              <HelpCircle size={18} className="text-[#0E8F73]" />
-              <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+              <HelpCircle size={18} className="text-[#F97316]" />
+              <h2 className="text-lg sm:text-xl font-black text-[#001741]">
                 Frequently Asked Questions — Renting in {locality.name}
               </h2>
             </div>
 
-            <div className="space-y-4 divide-y divide-slate-100">
+            <div className="space-y-4 divide-y divide-[#D9E0E8]">
               {locality.faqs.map((faq, idx) => (
                 <div key={idx} className="pt-4 first:pt-0 space-y-1.5">
-                  <h3 className="text-sm font-bold text-[#031B2A]">{faq.question}</h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">{faq.answer}</p>
+                  <h3 className="text-sm font-bold text-[#001741]">{faq.question}</h3>
+                  <p className="text-xs text-[#5B6573] leading-relaxed">{faq.answer}</p>
                 </div>
               ))}
             </div>

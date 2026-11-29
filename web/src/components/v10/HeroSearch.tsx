@@ -231,7 +231,7 @@ export const HeroSearch: React.FC = () => {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder={ROTATING_PLACEHOLDERS[placeholderIndex]}
-                  className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] placeholder:text-[#64748B] placeholder:transition-opacity placeholder:duration-300 focus:outline-none truncate py-1"
+                  className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#001741] placeholder:text-[#64748B] placeholder:transition-opacity placeholder:duration-300 focus:outline-none truncate py-1"
                 />
               </div>
 
@@ -277,7 +277,7 @@ export const HeroSearch: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setLocationOpen((prev) => !prev)}
-                  className="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/95 shadow-xs text-xs font-bold text-[#031B2A] hover:bg-white hover:shadow-sm transition cursor-pointer"
+                  className="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/95 shadow-xs text-xs font-bold text-[#001741] hover:bg-white hover:shadow-sm transition cursor-pointer"
                 >
                   <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
                   <MapPin className="w-3.5 h-3.5 text-[#0F766E] stroke-[2.6]" />
@@ -318,7 +318,7 @@ export const HeroSearch: React.FC = () => {
                           )}
                         </div>
                         <div className="min-w-0">
-                          <div className="text-xs font-black text-[#031B2A] group-hover:text-[#0F766E] transition-colors flex items-center gap-1.5">
+                          <div className="text-xs font-black text-[#001741] group-hover:text-[#0F766E] transition-colors flex items-center gap-1.5">
                             <span>Use Current Location</span>
                             <span className="text-[8px] font-black uppercase px-1.5 py-0.2 bg-[#CCFBF1] text-[#0F766E] rounded-md">
                               GPS
@@ -341,7 +341,7 @@ export const HeroSearch: React.FC = () => {
                         value={localitySearchFilter}
                         onChange={(e) => setLocalitySearchFilter(e.target.value)}
                         placeholder="Filter area (e.g. Bandra, Powai)..."
-                        className="w-full bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl pl-8 pr-2.5 py-1.5 text-xs text-[#031B2A] font-semibold focus:outline-none focus:border-[#0F766E]"
+                        className="w-full bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl pl-8 pr-2.5 py-1.5 text-xs text-[#001741] font-semibold focus:outline-none focus:border-[#0F766E]"
                         autoFocus
                       />
                     </div>
@@ -359,7 +359,7 @@ export const HeroSearch: React.FC = () => {
                             setLocalitySearchFilter('');
                           }}
                           className={`w-full text-left px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-between hover:bg-[#F1F5F9] transition cursor-pointer ${
-                            selectedLocality === loc ? 'text-[#0F766E] bg-[#CCFBF1]/50' : 'text-[#031B2A]'
+                            selectedLocality === loc ? 'text-[#0F766E] bg-[#CCFBF1]/50' : 'text-[#001741]'
                           }`}
                         >
                           <span className="truncate">{loc}</span>
@@ -423,7 +423,7 @@ export const HeroSearch: React.FC = () => {
               type="button"
               onClick={handlePrevAd}
               aria-label="Previous promotional slide"
-              className="hidden md:flex absolute left-4 lg:left-12 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-white shadow-md items-center justify-center text-[#031B2A] hover:text-[#0F766E] opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer z-20"
+              className="hidden md:flex absolute left-4 lg:left-12 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-white shadow-md items-center justify-center text-[#001741] hover:text-[#0F766E] opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer z-20"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -432,7 +432,7 @@ export const HeroSearch: React.FC = () => {
               type="button"
               onClick={handleNextAd}
               aria-label="Next promotional slide"
-              className="hidden md:flex absolute right-4 lg:right-12 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-white shadow-md items-center justify-center text-[#031B2A] hover:text-[#0F766E] opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer z-20"
+              className="hidden md:flex absolute right-4 lg:right-12 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-white shadow-md items-center justify-center text-[#001741] hover:text-[#0F766E] opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer z-20"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -453,7 +453,7 @@ export const HeroSearch: React.FC = () => {
                 </div>
 
                 {/* Massive Stylized Headline */}
-                <div className="text-2xl xs:text-3xl sm:text-5xl md:text-6xl lg:text-[62px] font-black text-[#031B2A] tracking-tight leading-none my-1 px-2">
+                <div className="text-2xl xs:text-3xl sm:text-5xl md:text-6xl lg:text-[62px] font-black text-[#001741] tracking-tight leading-none my-1 px-2">
                   {currentAd.title}
                 </div>
 

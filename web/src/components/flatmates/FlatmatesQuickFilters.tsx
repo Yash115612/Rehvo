@@ -43,8 +43,8 @@ export const FlatmatesQuickFilters: React.FC<FlatmatesQuickFiltersProps> = ({
               className={
                 'h-9 px-4 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-1.5 ' +
                 (isActive
-                  ? 'bg-[#031B2A] text-white shadow-xs font-black -translate-y-0.5'
-                  : 'bg-white hover:bg-slate-100 text-[#031B2A] border border-[#E2E8F0] shadow-2xs')
+                  ? 'bg-[#001741] text-white shadow-xs font-black -translate-y-0.5'
+                  : 'bg-white hover:bg-slate-100 text-[#001741] border border-[#E2E8F0] shadow-2xs')
               }
             >
               <span>{tab.label}</span>
@@ -56,7 +56,7 @@ export const FlatmatesQuickFilters: React.FC<FlatmatesQuickFiltersProps> = ({
       <button
         type="button"
         onClick={onOpenFilterDrawer}
-        className="h-9 px-3.5 sm:px-4 rounded-full bg-white hover:bg-slate-100 text-xs font-bold text-[#031B2A] flex items-center gap-1.5 shadow-2xs transition active:scale-95 cursor-pointer shrink-0 border border-[#E2E8F0]"
+        className="h-9 px-3.5 sm:px-4 rounded-full bg-white hover:bg-slate-100 text-xs font-bold text-[#001741] flex items-center gap-1.5 shadow-2xs transition active:scale-95 cursor-pointer shrink-0 border border-[#E2E8F0]"
         aria-label="Open advanced filters"
       >
         <SlidersHorizontal className="w-3.5 h-3.5 text-[#0F766E]" />

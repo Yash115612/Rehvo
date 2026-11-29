@@ -21,7 +21,7 @@ const MARKETPLACES = [
     badge: 'Direct Landlords',
     icon: Building2,
     iconBg: 'bg-[#F1F5F9]',
-    iconColor: 'text-[#031B2A]',
+    iconColor: 'text-[#001741]',
   },
   {
     id: 'pg-rooms',
@@ -41,7 +41,7 @@ const MARKETPLACES = [
     badge: 'Lifestyle Match',
     icon: Users,
     iconBg: 'bg-[#F1F5F9]',
-    iconColor: 'text-[#031B2A]',
+    iconColor: 'text-[#001741]',
   },
 ];
 
@@ -68,7 +68,7 @@ export const QuickMarketplaceSwitch: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-extrabold text-base sm:text-lg text-[#031B2A] group-hover:text-[#0F766E] transition">
+                  <h3 className="font-extrabold text-base sm:text-lg text-[#001741] group-hover:text-[#0F766E] transition">
                     {item.title}
                   </h3>
                   <p className="text-xs text-[#64748B] font-medium mt-0.5 line-clamp-1">
@@ -76,7 +76,7 @@ export const QuickMarketplaceSwitch: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="pt-3 mt-2 border-t border-[#E2E8F0]/60 flex items-center justify-between text-xs font-bold text-[#031B2A] group-hover:text-[#0F766E] transition">
+                <div className="pt-3 mt-2 border-t border-[#E2E8F0]/60 flex items-center justify-between text-xs font-bold text-[#001741] group-hover:text-[#0F766E] transition">
                   <span>Explore {item.title}</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>

@@ -86,8 +86,8 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="w-2 h-2 rounded-full bg-[#0E8F73]" />
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+            <span className="w-2 h-2 rounded-full bg-[#F97316]" />
+            <h2 className="text-lg sm:text-xl font-black text-[#001741]">
               Location &amp; Neighborhood Intelligence
             </h2>
           </div>
@@ -98,13 +98,13 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
 
         {/* Walkability Score Badge */}
         <div className="flex items-center gap-3 bg-emerald-50/70 border border-emerald-200/80 px-4 py-2.5 rounded-2xl self-start sm:self-auto">
-          <div className="w-10 h-10 rounded-xl bg-[#0E8F73] text-white flex items-center justify-center font-black text-sm shadow-xs">
+          <div className="w-10 h-10 rounded-xl bg-[#F97316] text-white flex items-center justify-center font-black text-sm shadow-xs">
             94
           </div>
           <div className="text-left">
-            <div className="text-xs font-black text-[#031B2A] flex items-center gap-1">
+            <div className="text-xs font-black text-[#001741] flex items-center gap-1">
               <span>Walker&apos;s Paradise</span>
-              <Sparkles className="w-3 h-3 text-[#0E8F73]" />
+              <Sparkles className="w-3 h-3 text-[#F97316]" />
             </div>
             <div className="text-[11px] text-emerald-700 font-medium">Daily errands do not require a car</div>
           </div>
@@ -122,8 +122,8 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
         />
 
         {/* Floating Controls Overlay */}
-        <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-200 shadow-sm text-xs font-black text-[#031B2A] flex items-center gap-1.5">
-          <MapPin className="w-3.5 h-3.5 text-[#0E8F73]" />
+        <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl border border-slate-200 shadow-sm text-xs font-black text-[#001741] flex items-center gap-1.5">
+          <MapPin className="w-3.5 h-3.5 text-[#F97316]" />
           <span>{locality}, {city}</span>
         </div>
 
@@ -131,7 +131,7 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
           href={googleMapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute bottom-3 right-3 bg-[#031B2A] hover:bg-[#0E8F73] text-white px-3.5 py-2 rounded-xl text-xs font-black flex items-center gap-1.5 shadow-lg transition active:scale-95"
+          className="absolute bottom-3 right-3 bg-[#001741] hover:bg-[#F97316] text-white px-3.5 py-2 rounded-xl text-xs font-black flex items-center gap-1.5 shadow-lg transition active:scale-95"
         >
           <span>Open in Google Maps</span>
           <ExternalLink className="w-3.5 h-3.5" />
@@ -145,7 +145,7 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
             <Train className="w-4 h-4" />
           </div>
           <div className="min-w-0">
-            <div className="text-xs font-black text-[#031B2A]">Metro Line 1 &amp; 2A</div>
+            <div className="text-xs font-black text-[#001741]">Metro Line 1 &amp; 2A</div>
             <div className="text-[11px] text-slate-500 font-medium">450m &bull; 5 min walk</div>
           </div>
         </div>
@@ -155,17 +155,17 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
             <Car className="w-4 h-4" />
           </div>
           <div className="min-w-0">
-            <div className="text-xs font-black text-[#031B2A]">Bandra Kurla Complex (BKC)</div>
+            <div className="text-xs font-black text-[#001741]">Bandra Kurla Complex (BKC)</div>
             <div className="text-[11px] text-slate-500 font-medium">8.5 km &bull; 18 min drive</div>
           </div>
         </div>
 
         <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70 flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-emerald-100 text-[#0E8F73] flex items-center justify-center shrink-0">
+          <div className="w-9 h-9 rounded-xl bg-emerald-100 text-[#F97316] flex items-center justify-center shrink-0">
             <Navigation className="w-4 h-4" />
           </div>
           <div className="min-w-0">
-            <div className="text-xs font-black text-[#031B2A]">Mumbai Airport (BOM T2)</div>
+            <div className="text-xs font-black text-[#001741]">Mumbai Airport (BOM T2)</div>
             <div className="text-[11px] text-slate-500 font-medium">6.2 km &bull; 15 min drive</div>
           </div>
         </div>
@@ -177,7 +177,7 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
           <h3 className="text-xs font-black uppercase tracking-wider text-slate-900">
             Points of Interest Within 2 KM
           </h3>
-          <span className="text-xs font-bold text-[#0E8F73]">{filteredPois.length} Places Found</span>
+          <span className="text-xs font-bold text-[#F97316]">{filteredPois.length} Places Found</span>
         </div>
 
         {/* Filter Pills */}
@@ -200,7 +200,7 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
                 onClick={() => setActiveCategory(cat.id as any)}
                 className={`h-8 px-3 rounded-full text-xs font-bold flex items-center gap-1.5 shrink-0 transition cursor-pointer ${
                   isActive
-                    ? 'bg-[#0E8F73] text-white shadow-xs'
+                    ? 'bg-[#F97316] text-white shadow-xs'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900'
                 }`}
               >
@@ -216,14 +216,14 @@ export const PropertyInteractiveMap: React.FC<PropertyInteractiveMapProps> = ({
           {filteredPois.map((poi, idx) => (
             <div
               key={idx}
-              className="p-3.5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#0E8F73]/40 transition flex items-center justify-between gap-3 shadow-2xs"
+              className="p-3.5 rounded-2xl bg-white border border-slate-200/80 hover:border-[#F97316]/40 transition flex items-center justify-between gap-3 shadow-2xs"
             >
               <div className="min-w-0 space-y-0.5">
-                <div className="text-xs font-bold text-[#031B2A] truncate">{poi.name}</div>
+                <div className="text-xs font-bold text-[#001741] truncate">{poi.name}</div>
                 <div className="text-[11px] text-slate-400 font-medium">{poi.type}</div>
               </div>
               <div className="text-right shrink-0">
-                <div className="text-xs font-black text-[#0E8F73]">{poi.distance}</div>
+                <div className="text-xs font-black text-[#F97316]">{poi.distance}</div>
                 <div className="text-[10px] text-slate-400">{poi.time}</div>
               </div>
             </div>

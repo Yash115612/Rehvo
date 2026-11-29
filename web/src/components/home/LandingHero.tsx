@@ -253,13 +253,13 @@ export const LandingHero: React.FC = () => {
       {/* Content Container */}
       <div className="relative z-10 w-full max-w-[1040px] mx-auto text-center space-y-6 sm:space-y-7">
         {/* Eyebrow Pill */}
-        <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-[#031B2A] text-[11px] sm:text-xs font-bold shadow-xs">
+        <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-[#001741] text-[11px] sm:text-xs font-bold shadow-xs">
           <span className="text-[#0F766E]">🏠</span>
           <span>Homes, spaces & people — together</span>
         </div>
 
         {/* Main Headline */}
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#031B2A] tracking-tight leading-[1.12] max-w-3xl mx-auto">
+        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#001741] tracking-tight leading-[1.12] max-w-3xl mx-auto">
           Find the right <br className="hidden sm:block" />
           experience for you.
         </h1>
@@ -292,8 +292,8 @@ export const LandingHero: React.FC = () => {
                   }}
                   className={`h-9 px-4 sm:px-5 rounded-full text-xs font-bold flex items-center gap-2 transition-all duration-200 cursor-pointer ${
                     isActive
-                      ? 'rehvo-glass-card text-[#031B2A] shadow-xs font-extrabold -translate-y-0.5'
-                      : 'text-[#64748B] hover:text-[#031B2A] hover:bg-white/40'
+                      ? 'rehvo-glass-card text-[#001741] shadow-xs font-extrabold -translate-y-0.5'
+                      : 'text-[#64748B] hover:text-[#001741] hover:bg-white/40'
                   }`}
                 >
                   <Icon
@@ -319,7 +319,7 @@ export const LandingHero: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={currentConfig.placeholder}
-                className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] placeholder:text-[#64748B]/60 focus:outline-none truncate"
+                className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#001741] placeholder:text-[#64748B]/60 focus:outline-none truncate"
               />
               <Search className="w-4 h-4 text-[#64748B]/70 shrink-0" />
             </div>
@@ -344,7 +344,7 @@ export const LandingHero: React.FC = () => {
                   setBudgetDropdownOpen(false);
                   setFocusedTypeIndex(-1);
                 }}
-                className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
+                className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
                   typeDropdownOpen ? 'text-[#0F766E]' : 'hover:text-[#0F766E]'
                 }`}
                 aria-haspopup="listbox"
@@ -385,10 +385,10 @@ export const LandingHero: React.FC = () => {
                           }}
                           className={`w-full min-h-[44px] px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-between text-left transition-all duration-150 cursor-pointer ${
                             isSelected
-                              ? 'bg-white/90 text-[#031B2A] font-black shadow-xs'
+                              ? 'bg-white/90 text-[#001741] font-black shadow-xs'
                               : isFocused
-                              ? 'bg-white/60 text-[#031B2A]'
-                              : 'text-[#031B2A] hover:bg-white/60'
+                              ? 'bg-white/60 text-[#001741]'
+                              : 'text-[#001741] hover:bg-white/60'
                           }`}
                         >
                           <span>{opt.label}</span>
@@ -421,7 +421,7 @@ export const LandingHero: React.FC = () => {
                   setTypeDropdownOpen(false);
                   setFocusedBudgetIndex(-1);
                 }}
-                className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
+                className={`w-full flex items-center justify-between gap-1.5 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left py-1 rounded-lg transition-colors ${
                   budgetDropdownOpen ? 'text-[#0F766E]' : 'hover:text-[#0F766E]'
                 }`}
                 aria-haspopup="listbox"
@@ -462,10 +462,10 @@ export const LandingHero: React.FC = () => {
                           }}
                           className={`w-full min-h-[44px] px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-between text-left transition-all duration-150 cursor-pointer ${
                             isSelected
-                              ? 'bg-white/90 text-[#031B2A] font-black shadow-xs'
+                              ? 'bg-white/90 text-[#001741] font-black shadow-xs'
                               : isFocused
-                              ? 'bg-white/60 text-[#031B2A]'
-                              : 'text-[#031B2A] hover:bg-white/60'
+                              ? 'bg-white/60 text-[#001741]'
+                              : 'text-[#001741] hover:bg-white/60'
                           }`}
                         >
                           <span>{opt.label}</span>
@@ -494,19 +494,19 @@ export const LandingHero: React.FC = () => {
           className="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 pt-2"
           style={{ position: 'relative', zIndex: 1 }}
         >
-          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs">
+          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs">
             <ShieldCheck className="w-3.5 h-3.5 text-[#0F766E]" />
             <span>Verified Listing</span>
           </div>
-          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs">
+          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs">
             <CheckCircle2 className="w-3.5 h-3.5 text-[#16A34A]" />
             <span>Verified Listings</span>
           </div>
-          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs">
+          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs">
             <MessageCircle className="w-3.5 h-3.5 text-[#4263EB]" />
             <span>Direct Connect</span>
           </div>
-          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs">
+          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs">
             <CalendarCheck className="w-3.5 h-3.5 text-[#D69E2E]" />
             <span>Easy Visits</span>
           </div>

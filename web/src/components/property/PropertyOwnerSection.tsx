@@ -71,7 +71,7 @@ export const PropertyOwnerSection: React.FC<PropertyOwnerSectionProps> = ({
         <div className="w-8 h-8 rounded-xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
           <UserCheck className="w-4 h-4" />
         </div>
-        <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
           Listed Directly by Owner
         </h2>
       </div>
@@ -79,7 +79,7 @@ export const PropertyOwnerSection: React.FC<PropertyOwnerSectionProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 p-5 rounded-[20px] bg-[#F8FAFC]/80 border border-[#E2E8F0]">
         {/* Owner Profile Identity */}
         <div className="flex items-center gap-4">
-          <div className="relative w-14 h-14 rounded-full overflow-hidden bg-[#031B2A] text-white flex items-center justify-center font-black text-lg flex-shrink-0 shadow-sm border-2 border-white">
+          <div className="relative w-14 h-14 rounded-full overflow-hidden bg-[#001741] text-white flex items-center justify-center font-black text-lg flex-shrink-0 shadow-sm border-2 border-white">
             {ownerPhoto ? (
               <RehvoImage
                 src={ownerPhoto}
@@ -99,7 +99,7 @@ export const PropertyOwnerSection: React.FC<PropertyOwnerSectionProps> = ({
 
           <div>
             <div className="flex items-center gap-1.5">
-              <h3 className="text-base font-black text-[#031B2A]">{ownerName}</h3>
+              <h3 className="text-base font-black text-[#001741]">{ownerName}</h3>
               <span className="bg-[#3C8D68]/15 text-[#3C8D68] text-[10px] font-extrabold px-2 py-0.5 rounded-full flex items-center gap-0.5">
                 <CheckCircle2 className="w-3 h-3" />
                 Verified
@@ -140,15 +140,15 @@ export const PropertyOwnerSection: React.FC<PropertyOwnerSectionProps> = ({
 
       {/* Trust & Privacy Verification Badges */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-        <div className="flex items-center gap-2 text-xs font-semibold text-[#031B2A] p-3 rounded-xl bg-white border border-[#E2E8F0]">
+        <div className="flex items-center gap-2 text-xs font-semibold text-[#001741] p-3 rounded-xl bg-white border border-[#E2E8F0]">
           <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
           <span>Government ID & Deed Verified</span>
         </div>
-        <div className="flex items-center gap-2 text-xs font-semibold text-[#031B2A] p-3 rounded-xl bg-white border border-[#E2E8F0]">
+        <div className="flex items-center gap-2 text-xs font-semibold text-[#001741] p-3 rounded-xl bg-white border border-[#E2E8F0]">
           <CheckCircle2 className="w-4 h-4 text-[#3C8D68] flex-shrink-0" />
           <span>100% Verified Marketplace Policy</span>
         </div>
-        <div className="flex items-center gap-2 text-xs font-semibold text-[#031B2A] p-3 rounded-xl bg-white border border-[#E2E8F0]">
+        <div className="flex items-center gap-2 text-xs font-semibold text-[#001741] p-3 rounded-xl bg-white border border-[#E2E8F0]">
           <Lock className="w-4 h-4 text-[#4263EB] flex-shrink-0" />
           <span>Encrypted In-App Chat & Tours</span>
         </div>

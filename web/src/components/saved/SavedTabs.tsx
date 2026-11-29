@@ -38,15 +38,15 @@ export const SavedTabs: React.FC<SavedTabsProps> = ({ activeTab, onSelectTab, co
             onClick={() => onSelectTab(tab.id)}
             className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-black transition-all shrink-0 cursor-pointer ${
               isActive
-                ? 'bg-[#031B2A] text-white shadow-md'
-                : 'rehvo-glass-card text-[#031B2A] hover:bg-white/80 border border-white/80'
+                ? 'bg-[#001741] text-white shadow-md'
+                : 'rehvo-glass-card text-[#001741] hover:bg-white/80 border border-white/80'
             }`}
           >
             <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#0F766E]' : 'text-[#64748B]'}`} />
             <span>{tab.label}</span>
             <span
               className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
-                isActive ? 'bg-white/20 text-white' : 'bg-stone-200/70 text-[#031B2A]'
+                isActive ? 'bg-white/20 text-white' : 'bg-stone-200/70 text-[#001741]'
               }`}
             >
               {tab.count}

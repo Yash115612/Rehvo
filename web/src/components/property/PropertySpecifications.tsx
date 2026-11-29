@@ -127,7 +127,7 @@ export const PropertySpecifications: React.FC<PropertySpecificationsProps> = ({ 
         <div className="w-8 h-8 rounded-xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
           <SlidersHorizontal className="w-4 h-4" />
         </div>
-        <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
           Property Details & Specifications
         </h2>
       </div>
@@ -139,7 +139,7 @@ export const PropertySpecifications: React.FC<PropertySpecificationsProps> = ({ 
             className="flex items-center justify-between py-2.5 sm:py-3 border-b border-[#E2E8F0]/70"
           >
             <span className="font-semibold text-[#64748B]">{item.label}</span>
-            <span className="font-extrabold text-[#031B2A] text-right capitalize">
+            <span className="font-extrabold text-[#001741] text-right capitalize">
               {item.value}
             </span>
           </div>

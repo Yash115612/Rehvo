@@ -68,7 +68,7 @@ export const ExploreNeighbourhoodsSection: React.FC = () => {
             <span className="text-[11px] font-black uppercase tracking-widest text-[#0F766E] block mb-1">
               EXPLORE MUMBAI
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#001741] tracking-tight">
               Explore top neighbourhoods
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-1">
@@ -78,7 +78,7 @@ export const ExploreNeighbourhoodsSection: React.FC = () => {
 
           <Link
             href="/localities"
-            className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-[#031B2A] hover:text-[#0F766E] transition-colors whitespace-nowrap self-start sm:self-auto"
+            className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-[#001741] hover:text-[#0F766E] transition-colors whitespace-nowrap self-start sm:self-auto"
           >
             <span>Explore all neighbourhoods</span>
             <ArrowRight className="w-4 h-4" />
@@ -106,7 +106,7 @@ export const ExploreNeighbourhoodsSection: React.FC = () => {
 
               {/* Text Info */}
               <div className="px-1 pb-1">
-                <h3 className="font-extrabold text-xs sm:text-sm text-[#031B2A] group-hover:text-[#0F766E] transition-colors line-clamp-1">
+                <h3 className="font-extrabold text-xs sm:text-sm text-[#001741] group-hover:text-[#0F766E] transition-colors line-clamp-1">
                   {item.name}
                 </h3>
                 <p className="text-[11px] font-medium text-[#64748B] mt-0.5">

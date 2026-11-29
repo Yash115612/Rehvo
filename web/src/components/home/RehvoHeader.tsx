@@ -59,7 +59,7 @@ const GLOBAL_NAV_ITEMS: NavItem[] = [
     label: 'About',
     href: '/about',
     matchPrefix: ['/about'],
-    accentColor: '#031B2A',
+    accentColor: '#001741',
   },
 ];
 
@@ -141,8 +141,8 @@ export const RehvoHeader: React.FC = () => {
                   active
                     ? 'rehvo-glass-capsule-active font-black'
                     : isScrolled
-                    ? 'rehvo-glass-capsule-scrolled font-bold text-[#64748B] hover:text-[#031B2A]'
-                    : 'rehvo-glass-capsule font-bold text-[#64748B] hover:text-[#031B2A]'
+                    ? 'rehvo-glass-capsule-scrolled font-bold text-[#64748B] hover:text-[#001741]'
+                    : 'rehvo-glass-capsule font-bold text-[#64748B] hover:text-[#001741]'
                 }`}
               >
                 <span>{item.label}</span>
@@ -169,11 +169,11 @@ export const RehvoHeader: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setUserDropdownOpen((prev) => !prev)}
-                className={`h-10 px-3.5 rounded-full text-xs font-bold text-[#031B2A] flex items-center gap-1.5 cursor-pointer ${
+                className={`h-10 px-3.5 rounded-full text-xs font-bold text-[#001741] flex items-center gap-1.5 cursor-pointer ${
                   isScrolled ? 'rehvo-glass-capsule-scrolled' : 'rehvo-glass-capsule'
                 }`}
               >
-                <div className="w-5 h-5 rounded-full bg-[#031B2A] text-white flex items-center justify-center text-[10px] font-bold">
+                <div className="w-5 h-5 rounded-full bg-[#001741] text-white flex items-center justify-center text-[10px] font-bold">
                   {profile?.full_name?.charAt(0) || user.email?.charAt(0).toUpperCase() || 'U'}
                 </div>
                 <span className="hidden sm:inline max-w-[80px] truncate">
@@ -185,13 +185,13 @@ export const RehvoHeader: React.FC = () => {
               {userDropdownOpen && (
                 <div className="absolute right-0 top-12 w-56 rehvo-glass-capsule-scrolled rounded-[22px] shadow-2xl p-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
                   <div className="px-3 py-2 border-b border-white/60">
-                    <p className="text-xs font-black text-[#031B2A] truncate">
+                    <p className="text-xs font-black text-[#001741] truncate">
                       {profile?.full_name || 'User'}
                     </p>
                     <p className="text-[10.5px] text-[#64748B] truncate">{user.email}</p>
                   </div>
 
-                  <div className="py-1 space-y-0.5 text-xs font-bold text-[#031B2A]">
+                  <div className="py-1 space-y-0.5 text-xs font-bold text-[#001741]">
                     <Link
                       href="/owner"
                       onClick={() => setUserDropdownOpen(false)}
@@ -259,7 +259,7 @@ export const RehvoHeader: React.FC = () => {
             type="button"
             onClick={() => setMobileOpen(true)}
             aria-label="Open mobile navigation"
-            className={`md:hidden h-10 w-10 rounded-full flex items-center justify-center text-[#031B2A] cursor-pointer ${
+            className={`md:hidden h-10 w-10 rounded-full flex items-center justify-center text-[#001741] cursor-pointer ${
               isScrolled ? 'rehvo-glass-capsule-scrolled' : 'rehvo-glass-capsule'
             }`}
           >
@@ -275,7 +275,7 @@ export const RehvoHeader: React.FC = () => {
         <div className="fixed inset-0 z-50 pointer-events-auto">
           {/* Backdrop */}
           <div
-            className="fixed inset-0 bg-[#031B2A]/40 backdrop-blur-xs transition-opacity animate-in fade-in duration-200"
+            className="fixed inset-0 bg-[#001741]/40 backdrop-blur-xs transition-opacity animate-in fade-in duration-200"
             onClick={() => setMobileOpen(false)}
           />
 
@@ -288,14 +288,14 @@ export const RehvoHeader: React.FC = () => {
                   <div className="w-7 h-7 rounded-lg bg-[#0F766E] flex items-center justify-center text-white font-black text-xs shadow-2xs">
                     R
                   </div>
-                  <span className="font-black text-lg text-[#031B2A] tracking-tight">REHVO</span>
+                  <span className="font-black text-lg text-[#001741] tracking-tight">REHVO</span>
                 </div>
 
                 <button
                   type="button"
                   onClick={() => setMobileOpen(false)}
                   aria-label="Close navigation"
-                  className="w-9 h-9 rounded-full rehvo-glass-capsule text-[#031B2A] flex items-center justify-center transition"
+                  className="w-9 h-9 rounded-full rehvo-glass-capsule text-[#001741] flex items-center justify-center transition"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -317,7 +317,7 @@ export const RehvoHeader: React.FC = () => {
                       className={`w-full py-3 px-4 rounded-2xl text-sm font-bold flex items-center justify-between transition-all duration-200 ${
                         active
                           ? 'rehvo-glass-capsule-active font-black'
-                          : 'rehvo-glass-capsule text-[#031B2A]'
+                          : 'rehvo-glass-capsule text-[#001741]'
                       }`}
                     >
                       <span className="flex items-center gap-2">

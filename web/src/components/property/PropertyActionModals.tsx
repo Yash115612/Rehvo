@@ -157,7 +157,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 setVisitSuccess(false);
                 setVisitError(null);
               }}
-              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#031B2A] hover:bg-[#F8FAFC]"
+              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#001741] hover:bg-[#F8FAFC]"
             >
               <X className="w-5 h-5" />
             </button>
@@ -167,7 +167,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 <div className="w-14 h-14 bg-[#ECFDF5] text-[#3C8D68] rounded-full flex items-center justify-center mx-auto">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-black text-[#031B2A]">Visit Requested!</h3>
+                <h3 className="text-xl font-black text-[#001741]">Visit Requested!</h3>
                 <p className="text-xs text-[#64748B] leading-relaxed max-w-sm mx-auto">
                   Your physical visit for <strong>{visitDate} at {visitTime}</strong> has been submitted. The owner will confirm your appointment in-app.
                 </p>
@@ -198,11 +198,11 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                   <span className="text-[10px] font-extrabold text-[#0F766E] uppercase tracking-wider block">
                     Physical Property Tour
                   </span>
-                  <h3 className="text-xl font-black text-[#031B2A] mt-0.5">
+                  <h3 className="text-xl font-black text-[#001741] mt-0.5">
                     Schedule a Visit
                   </h3>
                   <p className="text-xs text-[#64748B] mt-0.5 truncate">
-                    Property: <strong className="text-[#031B2A]">{property.title}</strong>
+                    Property: <strong className="text-[#001741]">{property.title}</strong>
                   </p>
                 </div>
 
@@ -214,7 +214,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-xs font-bold text-[#031B2A] mb-1">
+                    <label className="block text-xs font-bold text-[#001741] mb-1">
                       Preferred Date
                     </label>
                     <input
@@ -223,18 +223,18 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                       min={defaultVisitDate}
                       onChange={(e) => setVisitDate(e.target.value)}
                       required
-                      className="input-rehvo w-full text-xs font-semibold text-[#031B2A]"
+                      className="input-rehvo w-full text-xs font-semibold text-[#001741]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-[#031B2A] mb-1">
+                    <label className="block text-xs font-bold text-[#001741] mb-1">
                       Time Slot
                     </label>
                     <select
                       value={visitTime}
                       onChange={(e) => setVisitTime(e.target.value)}
-                      className="input-rehvo w-full text-xs font-semibold text-[#031B2A] bg-white"
+                      className="input-rehvo w-full text-xs font-semibold text-[#001741] bg-white"
                     >
                       <option value="10:00 AM">10:00 AM (Morning)</option>
                       <option value="11:30 AM">11:30 AM (Morning)</option>
@@ -246,14 +246,14 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-[#031B2A] mb-1">
+                  <label className="block text-xs font-bold text-[#001741] mb-1">
                     Notes for Owner (Optional)
                   </label>
                   <textarea
                     rows={2}
                     value={visitNotes}
                     onChange={(e) => setVisitNotes(e.target.value)}
-                    className="input-rehvo w-full text-xs text-[#031B2A] resize-none"
+                    className="input-rehvo w-full text-xs text-[#001741] resize-none"
                     placeholder="e.g. Visiting with family, will arrive by metro..."
                   />
                 </div>
@@ -287,7 +287,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 setEnquirySuccess(false);
                 setEnquiryError(null);
               }}
-              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#031B2A] hover:bg-[#F8FAFC]"
+              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#001741] hover:bg-[#F8FAFC]"
             >
               <X className="w-5 h-5" />
             </button>
@@ -297,7 +297,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 <div className="w-14 h-14 bg-[#ECFDF5] text-[#3C8D68] rounded-full flex items-center justify-center mx-auto">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-black text-[#031B2A]">Enquiry Delivered!</h3>
+                <h3 className="text-xl font-black text-[#001741]">Enquiry Delivered!</h3>
                 <p className="text-xs text-[#64748B] leading-relaxed max-w-sm mx-auto">
                   Your message has been sent directly to the owner. You can track their reply in your Enquiries inbox or continue in live chat.
                 </p>
@@ -328,11 +328,11 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                   <span className="text-[10px] font-extrabold text-[#0F766E] uppercase tracking-wider block">
                     Verified Marketplace Inquiries
                   </span>
-                  <h3 className="text-xl font-black text-[#031B2A] mt-0.5">
+                  <h3 className="text-xl font-black text-[#001741] mt-0.5">
                     Send Direct Enquiry
                   </h3>
                   <p className="text-xs text-[#64748B] mt-0.5 truncate">
-                    For: <strong className="text-[#031B2A]">{property.title}</strong>
+                    For: <strong className="text-[#001741]">{property.title}</strong>
                   </p>
                 </div>
 
@@ -343,7 +343,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 )}
 
                 <div>
-                  <label className="block text-xs font-bold text-[#031B2A] mb-1">
+                  <label className="block text-xs font-bold text-[#001741] mb-1">
                     Your Message to Owner
                   </label>
                   <textarea
@@ -351,7 +351,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                     value={enquiryMessage}
                     onChange={(e) => setEnquiryMessage(e.target.value)}
                     required
-                    className="input-rehvo w-full text-xs font-medium resize-none text-[#031B2A]"
+                    className="input-rehvo w-full text-xs font-medium resize-none text-[#001741]"
                     placeholder="Ask about move-in timing, maintenance terms, deposit..."
                   />
                 </div>
@@ -381,7 +381,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
             <button
               type="button"
               onClick={onCloseReportModal}
-              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#031B2A] hover:bg-[#F8FAFC]"
+              className="absolute top-5 right-5 p-2 rounded-full text-[#64748B] hover:text-[#001741] hover:bg-[#F8FAFC]"
             >
               <X className="w-5 h-5" />
             </button>
@@ -391,7 +391,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                 <div className="w-12 h-12 bg-[#ECFDF5] text-[#3C8D68] rounded-full flex items-center justify-center mx-auto">
                   <CheckCircle2 className="w-6 h-6" />
                 </div>
-                <h3 className="text-lg font-black text-[#031B2A]">Report Submitted</h3>
+                <h3 className="text-lg font-black text-[#001741]">Report Submitted</h3>
                 <p className="text-xs text-[#64748B] leading-relaxed">
                   Thank you for helping keep REHVO trustworthy. Our review team will inspect this listing.
                 </p>
@@ -400,7 +400,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
               <form onSubmit={handleReportSubmit} className="space-y-4">
                 <div className="flex items-center gap-2 text-rose-600">
                   <AlertTriangle className="w-5 h-5 flex-shrink-0" />
-                  <h3 className="text-lg font-black text-[#031B2A]">Report This Listing</h3>
+                  <h3 className="text-lg font-black text-[#001741]">Report This Listing</h3>
                 </div>
 
                 <p className="text-xs text-[#64748B] leading-relaxed">
@@ -419,7 +419,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                       key={reason}
                       className={`flex items-center gap-2.5 p-3 rounded-xl border text-xs font-semibold cursor-pointer transition ${
                         reportReason === reason
-                          ? 'border-[#0F766E] bg-[#CCFBF1]/40 text-[#031B2A]'
+                          ? 'border-[#0F766E] bg-[#CCFBF1]/40 text-[#001741]'
                           : 'border-[#E2E8F0] hover:bg-[#F8FAFC] text-[#64748B]'
                       }`}
                     >
@@ -444,7 +444,7 @@ export const PropertyActionModals: React.FC<PropertyActionModalsProps> = ({
                     rows={2}
                     value={reportDetails}
                     onChange={(e) => setReportDetails(e.target.value)}
-                    className="input-rehvo w-full text-xs text-[#031B2A] resize-none"
+                    className="input-rehvo w-full text-xs text-[#001741] resize-none"
                     placeholder="Provide any additional context..."
                   />
                 </div>

@@ -107,31 +107,31 @@ export default async function PropertyDetailPage({ params }: PropertyDetailPageP
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
                 <ShieldCheck size={14} />
                 <span>100% Verified Listing</span>
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5F7FA] text-[#182230] text-xs font-bold">
                 <Clock size={14} />
                 <span>Available Immediately</span>
               </span>
             </div>
-            <h1 className="text-xl sm:text-3xl font-black text-[#031B2A]">
+            <h1 className="text-xl sm:text-3xl font-black text-[#001741]">
               {property.title}
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500 flex items-center gap-1.5">
-              <MapPin size={15} className="text-[#0E8F73]" />
+            <p className="text-xs sm:text-sm text-[#5B6573] flex items-center gap-1.5">
+              <MapPin size={15} className="text-[#F97316]" />
               <span>{property.locality}, {property.city}</span>
             </p>
           </div>
 
           {/* Pricing Header */}
-          <div className="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs text-right">
-            <div className="text-2xl sm:text-3xl font-black text-[#031B2A]">
+          <div className="p-4 rounded-2xl bg-white border border-[#D9E0E8] shadow-xs text-right">
+            <div className="text-2xl sm:text-3xl font-black text-[#001741]">
               {formattedPrice}
-              <span className="text-xs font-normal text-slate-400">/month</span>
+              <span className="text-xs font-normal text-[#5B6573]">/month</span>
             </div>
-            <p className="text-xs text-[#0E8F73] font-bold">Zero Commission Guaranteed</p>
+            <p className="text-xs text-[#F97316] font-bold">Zero Commission Guaranteed</p>
           </div>
         </div>
 
@@ -176,40 +176,40 @@ export default async function PropertyDetailPage({ params }: PropertyDetailPageP
             <div className="grid grid-cols-3 sm:grid-cols-4 gap-3 bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
               <div className="text-center p-2 rounded-xl bg-slate-50">
                 <span className="text-[10px] font-bold text-slate-400 uppercase">Configuration</span>
-                <p className="text-sm font-extrabold text-[#031B2A] mt-0.5">
+                <p className="text-sm font-extrabold text-[#001741] mt-0.5">
                   {property.bedrooms ? `${property.bedrooms} BHK` : 'Studio'}
                 </p>
               </div>
               <div className="text-center p-2 rounded-xl bg-slate-50">
                 <span className="text-[10px] font-bold text-slate-400 uppercase">Bathrooms</span>
-                <p className="text-sm font-extrabold text-[#031B2A] mt-0.5">
+                <p className="text-sm font-extrabold text-[#001741] mt-0.5">
                   {property.bathrooms || 1} Bath
                 </p>
               </div>
               <div className="text-center p-2 rounded-xl bg-slate-50">
                 <span className="text-[10px] font-bold text-slate-400 uppercase">Super Area</span>
-                <p className="text-sm font-extrabold text-[#031B2A] mt-0.5">
+                <p className="text-sm font-extrabold text-[#001741] mt-0.5">
                   {property.area ? `${property.area} sq.ft` : '650 sq.ft'}
                 </p>
               </div>
-              <div className="text-center p-2 rounded-xl bg-slate-50 col-span-3 sm:col-span-1">
-                <span className="text-[10px] font-bold text-slate-400 uppercase">Security Deposit</span>
-                <p className="text-sm font-extrabold text-[#0E8F73] mt-0.5">{formattedDeposit}</p>
+              <div className="text-center p-2 rounded-xl bg-[#FFF7ED] col-span-3 sm:col-span-1">
+                <span className="text-[10px] font-bold text-[#F97316] uppercase">Security Deposit</span>
+                <p className="text-sm font-extrabold text-[#F97316] mt-0.5">{formattedDeposit}</p>
               </div>
             </div>
 
             {/* Description */}
-            <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-xs space-y-3">
-              <h2 className="text-base font-black text-[#031B2A]">Property Overview</h2>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed whitespace-pre-line">
+            <div className="bg-white p-6 rounded-2xl border border-[#D9E0E8] shadow-xs space-y-3">
+              <h2 className="text-base font-black text-[#001741]">Property Overview</h2>
+              <p className="text-xs sm:text-sm text-[#5B6573] leading-relaxed whitespace-pre-line">
                 {property.description ||
                   `Spacious and well-ventilated apartment located in ${property.locality}, ${property.city}. Featuring 24/7 water supply, gated security, high-speed elevator access, and immediate connectivity to nearby metro stations and shopping high streets.`}
               </p>
             </div>
 
             {/* Amenities Grid */}
-            <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-xs space-y-3">
-              <h2 className="text-base font-black text-[#031B2A]">Amenities & Society Features</h2>
+            <div className="bg-white p-6 rounded-2xl border border-[#D9E0E8] shadow-xs space-y-3">
+              <h2 className="text-base font-black text-[#001741]">Amenities & Society Features</h2>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                 {(property.amenities && property.amenities.length > 0
                   ? property.amenities
@@ -217,9 +217,9 @@ export default async function PropertyDetailPage({ params }: PropertyDetailPageP
                 ).map((amenity, idx) => (
                   <div
                     key={idx}
-                    className="p-2.5 rounded-xl bg-slate-50 border border-slate-100 flex items-center gap-2 text-xs font-bold text-slate-700"
+                    className="p-2.5 rounded-xl bg-[#F5F7FA] border border-[#D9E0E8] flex items-center gap-2 text-xs font-bold text-[#182230]"
                   >
-                    <CheckCircle2 size={14} className="text-[#0E8F73] shrink-0" />
+                    <CheckCircle2 size={14} className="text-[#F97316] shrink-0" />
                     <span>{amenity}</span>
                   </div>
                 ))}
@@ -239,21 +239,21 @@ export default async function PropertyDetailPage({ params }: PropertyDetailPageP
 
           {/* Right Action Drawer */}
           <div className="lg:col-span-4 space-y-4">
-            <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-xs space-y-5 sticky top-24">
+            <div className="bg-white p-6 rounded-3xl border border-[#D9E0E8] shadow-xs space-y-5 sticky top-24">
               <div className="space-y-1">
-                <span className="text-xs font-bold text-[#0E8F73] uppercase tracking-wider">Book Walkthrough</span>
-                <h3 className="text-lg font-black text-[#031B2A]">Connect with Homeowner</h3>
-                <p className="text-xs text-slate-500">
+                <span className="text-xs font-bold text-[#F97316] uppercase tracking-wider">Book Walkthrough</span>
+                <h3 className="text-lg font-black text-[#001741]">Connect with Homeowner</h3>
+                <p className="text-xs text-[#5B6573]">
                   Direct physical visit with GPS check-in and instantaneous OTP verification.
                 </p>
               </div>
 
-              <div className="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200 space-y-1 text-xs">
-                <div className="font-bold text-[#0E8F73] flex items-center gap-1.5">
+              <div className="p-3.5 rounded-2xl bg-[#FFF7ED] border border-[#F97316]/20 space-y-1 text-xs">
+                <div className="font-bold text-[#F97316] flex items-center gap-1.5">
                   <ShieldCheck size={14} />
                   <span>Title Deed Index-II Verified</span>
                 </div>
-                <p className="text-slate-600 text-[11px]">
+                <p className="text-[#5B6573] text-[11px]">
                   Government electricity bills and municipal ownership records confirmed.
                 </p>
               </div>

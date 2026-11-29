@@ -76,7 +76,7 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
   );
 
   return (
-    <div className="min-h-screen bg-[#F8FAFB] pb-16">
+    <div className="min-h-screen bg-[#F5F7FA] pb-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -97,9 +97,9 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
 
       {/* Hero */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
               <ShieldCheck size={14} />
               <span>Zero Commission Guaranteed</span>
             </span>
@@ -109,11 +109,11 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
             </span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+          <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
             {landing.heading}
           </h1>
 
-          <p className="text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
+          <p className="text-sm sm:text-base text-[#5B6573] max-w-3xl leading-relaxed">
             {landing.subheading}
           </p>
         </div>
@@ -121,16 +121,16 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
 
       {/* Properties Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="flex items-center justify-between pb-4 border-b border-slate-200">
+        <div className="flex items-center justify-between pb-4 border-b border-[#D9E0E8]">
           <div>
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+            <h2 className="text-lg sm:text-xl font-black text-[#001741]">
               Verified Listings Matching “{landing.title}”
             </h2>
-            <p className="text-xs text-slate-500 mt-0.5">
+            <p className="text-xs text-[#5B6573] mt-0.5">
               Contact homeowners directly without middleman fees
             </p>
           </div>
-          <Link href="/search" className="text-xs font-bold text-[#0E8F73] hover:underline flex items-center gap-1">
+          <Link href="/search" className="text-xs font-bold text-[#F97316] hover:underline flex items-center gap-1">
             <span>Filter all options</span>
             <ArrowRight size={12} />
           </Link>
@@ -141,10 +141,10 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
             <Link
               key={property.id}
               href={`/property/${generatePropertySlug(property)}`}
-              className="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-md hover:border-[#0E8F73] transition group flex flex-col justify-between"
+              className="bg-white border border-[#D9E0E8] rounded-2xl overflow-hidden hover:shadow-md hover:border-[#F97316] transition group flex flex-col justify-between"
             >
               <div>
-                <div className="aspect-[4/3] w-full bg-slate-100 relative overflow-hidden">
+                <div className="aspect-[4/3] w-full bg-[#F5F7FA] relative overflow-hidden">
                   {property.property_images?.[0]?.image_url ? (
                     <Image
                       src={property.property_images[0].image_url}
@@ -165,23 +165,23 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
                 </div>
 
                 <div className="p-4 space-y-1.5">
-                  <div className="text-base font-black text-[#031B2A]">
+                  <div className="text-base font-black text-[#001741]">
                     ₹{property.price?.toLocaleString('en-IN')}
-                    <span className="text-xs font-normal text-slate-500">/mo</span>
+                    <span className="text-xs font-normal text-[#5B6573]">/mo</span>
                   </div>
-                  <h3 className="font-bold text-xs text-[#031B2A] line-clamp-1 group-hover:text-[#0E8F73] transition">
+                  <h3 className="font-bold text-xs text-[#001741] line-clamp-1 group-hover:text-[#F97316] transition">
                     {property.title}
                   </h3>
-                  <p className="text-[11px] text-slate-500 flex items-center gap-1">
-                    <MapPin size={11} className="text-[#0E8F73]" />
+                  <p className="text-[11px] text-[#5B6573] flex items-center gap-1">
+                    <MapPin size={11} className="text-[#F97316]" />
                     <span>{property.locality}, Mumbai</span>
                   </p>
                 </div>
               </div>
 
-              <div className="px-4 pb-4 pt-1 flex items-center justify-between text-[11px] font-bold text-slate-600 border-t border-slate-100">
+              <div className="px-4 pb-4 pt-1 flex items-center justify-between text-[11px] font-bold text-[#5B6573] border-t border-[#D9E0E8]">
                 <span>{property.bedrooms ? `${property.bedrooms} BHK` : 'Studio'}</span>
-                <span className="text-[#0E8F73]">Zero Commission</span>
+                <span className="text-[#F97316]">Zero Commission</span>
               </div>
             </Link>
           ))}
@@ -190,13 +190,13 @@ export default async function SearchLandingPage({ params }: { params: { slug: st
 
       {/* FAQs */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
-          <h2 className="text-lg font-black text-[#031B2A]">Frequently Asked Questions</h2>
-          <div className="space-y-3 divide-y divide-slate-100">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
+          <h2 className="text-lg font-black text-[#001741]">Frequently Asked Questions</h2>
+          <div className="space-y-3 divide-y divide-[#D9E0E8]">
             {landing.faqs.map((faq, idx) => (
               <div key={idx} className="pt-3 first:pt-0 space-y-1">
-                <h3 className="text-xs font-bold text-[#031B2A]">{faq.question}</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">{faq.answer}</p>
+                <h3 className="text-xs font-bold text-[#001741]">{faq.question}</h3>
+                <p className="text-xs text-[#5B6573] leading-relaxed">{faq.answer}</p>
               </div>
             ))}
           </div>

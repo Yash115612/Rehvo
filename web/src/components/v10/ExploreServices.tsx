@@ -155,7 +155,7 @@ export const ExploreServices: React.FC = () => {
               </span>
               <span className="text-[11px] font-bold text-[#64748B]">TENANT &amp; OWNER ESSENTIALS</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
               Explore Services
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-0.5">
@@ -168,7 +168,7 @@ export const ExploreServices: React.FC = () => {
               type="button"
               onClick={() => scroll('left')}
               aria-label="Previous services"
-              className="w-8 sm:w-9 h-8 sm:h-9 rounded-full bg-white hover:bg-slate-50 border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] shadow-2xs transition cursor-pointer"
+              className="w-8 sm:w-9 h-8 sm:h-9 rounded-full bg-white hover:bg-slate-50 border border-[#E2E8F0] flex items-center justify-center text-[#001741] shadow-2xs transition cursor-pointer"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -176,7 +176,7 @@ export const ExploreServices: React.FC = () => {
               type="button"
               onClick={() => scroll('right')}
               aria-label="Next services"
-              className="w-8 sm:w-9 h-8 sm:h-9 rounded-full bg-white hover:bg-slate-50 border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] shadow-2xs transition cursor-pointer"
+              className="w-8 sm:w-9 h-8 sm:h-9 rounded-full bg-white hover:bg-slate-50 border border-[#E2E8F0] flex items-center justify-center text-[#001741] shadow-2xs transition cursor-pointer"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -224,7 +224,7 @@ export const ExploreServices: React.FC = () => {
                   </div>
 
                   {/* Body Text */}
-                  <h3 className="text-base sm:text-lg font-black text-[#031B2A] group-hover:text-[#0F766E] transition mb-1 leading-snug">
+                  <h3 className="text-base sm:text-lg font-black text-[#001741] group-hover:text-[#0F766E] transition mb-1 leading-snug">
                     {srv.title}
                   </h3>
                   <p className="text-xs text-[#64748B] font-medium leading-relaxed line-clamp-2">

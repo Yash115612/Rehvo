@@ -14,7 +14,7 @@ export const RentErrorState: React.FC<RentErrorStateProps> = ({ onRetry }) => {
         <AlertCircle className="w-6 h-6" />
       </div>
 
-      <h3 className="font-black text-xl text-[#031B2A] tracking-tight">
+      <h3 className="font-black text-xl text-[#001741] tracking-tight">
         Couldn't load rental properties
       </h3>
       <p className="text-xs sm:text-sm text-[#64748B] font-medium mt-1 max-w-sm mx-auto">
@@ -24,7 +24,7 @@ export const RentErrorState: React.FC<RentErrorStateProps> = ({ onRetry }) => {
       <button
         type="button"
         onClick={onRetry}
-        className="mt-5 inline-flex items-center gap-2 rehvo-glass-card text-[#031B2A] font-extrabold text-xs px-6 py-2.5 rounded-full shadow-sm transition active:scale-98 cursor-pointer hover:bg-white/80"
+        className="mt-5 inline-flex items-center gap-2 rehvo-glass-card text-[#001741] font-extrabold text-xs px-6 py-2.5 rounded-full shadow-sm transition active:scale-98 cursor-pointer hover:bg-white/80"
       >
         <RefreshCw className="w-3.5 h-3.5 text-[#0F766E]" />
         <span>Try Again</span>

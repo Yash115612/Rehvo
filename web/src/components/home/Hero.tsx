@@ -17,7 +17,7 @@ export const Hero: React.FC<HeroProps> = ({ primaryProperty }) => {
   const propertyImage = getSafeImageUrl(primaryProperty?.property_images?.[0]?.image_url, 0);
 
   return (
-    <section className="relative bg-[#031B2A] text-white pt-24 pb-20 sm:pt-32 sm:pb-28 overflow-hidden border-b border-stone-800/80">
+    <section className="relative bg-[#001741] text-white pt-24 pb-20 sm:pt-32 sm:pb-28 overflow-hidden border-b border-stone-800/80">
       {/* Ambient Lighting Accents */}
       <div className="absolute top-0 left-1/4 w-[650px] h-[650px] bg-purple-900/20 rounded-full blur-[150px] pointer-events-none" />
       <div className="absolute bottom-0 right-10 w-[550px] h-[550px] bg-indigo-900/15 rounded-full blur-[140px] pointer-events-none" />

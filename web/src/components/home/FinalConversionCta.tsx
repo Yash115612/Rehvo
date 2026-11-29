@@ -12,7 +12,7 @@ export const FinalConversionCta: React.FC = () => {
         <div className="rehvo-glass-card rounded-[28px] sm:rounded-[36px] overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
           {/* Left Content */}
           <div className="md:col-span-6 p-8 sm:p-12 lg:p-16 flex flex-col justify-center space-y-4">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight leading-[1.15]">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight leading-[1.15]">
               Ready to find <br />
               your next place?
             </h2>

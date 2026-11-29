@@ -128,7 +128,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
             </div>
 
             <div className="flex items-baseline gap-1.5 pt-1">
-              <span className="text-3xl font-black text-[#031B2A] tracking-tight">
+              <span className="text-3xl font-black text-[#001741] tracking-tight">
                 {formattedPrice}
               </span>
               <span className="text-xs text-[#64748B] font-semibold">/month</span>
@@ -172,7 +172,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
             <button
               type="button"
               onClick={onOpenEnquiryModal}
-              className="w-full bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#031B2A] font-extrabold text-xs py-3 px-4 rounded-2xl border border-[#E2E8F0] transition flex items-center justify-center gap-2 active:scale-98"
+              className="w-full bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#001741] font-extrabold text-xs py-3 px-4 rounded-2xl border border-[#E2E8F0] transition flex items-center justify-center gap-2 active:scale-98"
             >
               <Send className="w-3.5 h-3.5 text-[#64748B]" />
               <span>Send Written Enquiry</span>
@@ -185,7 +185,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
                 onClick={handleSave}
                 disabled={isSaving}
                 className={`rehvo-glass-subtle py-2.5 px-3 rounded-2xl border text-xs font-bold transition flex items-center justify-center gap-1.5 ${
-                  saved ? 'text-[#0F766E] border-[#0F766E]/40' : 'text-[#031B2A]'
+                  saved ? 'text-[#0F766E] border-[#0F766E]/40' : 'text-[#001741]'
                 }`}
               >
                 <Heart
@@ -197,7 +197,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
               <button
                 type="button"
                 onClick={handleShare}
-                className="rehvo-glass-subtle py-2.5 px-3 rounded-2xl border border-[#E2E8F0] text-[#031B2A] text-xs font-bold transition flex items-center justify-center gap-1.5"
+                className="rehvo-glass-subtle py-2.5 px-3 rounded-2xl border border-[#E2E8F0] text-[#001741] text-xs font-bold transition flex items-center justify-center gap-1.5"
               >
                 {copiedShare ? (
                   <>
@@ -235,7 +235,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
             <button
               type="button"
               onClick={onOpenReportModal}
-              className="text-[11px] text-[#64748B] hover:text-[#031B2A] inline-flex items-center gap-1 transition"
+              className="text-[11px] text-[#64748B] hover:text-[#001741] inline-flex items-center gap-1 transition"
             >
               <Flag className="w-3 h-3" />
               <span>Report this listing</span>
@@ -256,7 +256,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
               className={`w-11 h-11 rounded-2xl border flex items-center justify-center transition active:scale-95 flex-shrink-0 ${
                 saved
                   ? 'bg-rose-50 border-rose-200 text-[#0F766E]'
-                  : 'bg-[#F8FAFC] border-[#E2E8F0] text-[#031B2A]'
+                  : 'bg-[#F8FAFC] border-[#E2E8F0] text-[#001741]'
               }`}
               aria-label={saved ? 'Unsave listing' : 'Save listing'}
             >
@@ -269,7 +269,7 @@ export const PropertyStickyActionPanel: React.FC<PropertyStickyActionPanelProps>
               <span className="text-xs text-[#64748B] font-semibold block leading-none">
                 Rent
               </span>
-              <span className="text-lg font-black text-[#031B2A] tracking-tight">
+              <span className="text-lg font-black text-[#001741] tracking-tight">
                 {formattedPrice}
               </span>
             </div>

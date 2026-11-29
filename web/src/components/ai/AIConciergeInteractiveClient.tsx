@@ -179,7 +179,7 @@ export function AIConciergeInteractiveClient() {
           <button
             onClick={() => handleLanguageChange('en')}
             className={`px-3 py-1 rounded-lg text-xs font-bold transition ${
-              lang === 'en' ? 'bg-[#0E8F73] text-white shadow-sm' : 'text-slate-400 hover:text-white'
+              lang === 'en' ? 'bg-[#F97316] text-white shadow-sm' : 'text-slate-400 hover:text-white'
             }`}
           >
             English
@@ -187,7 +187,7 @@ export function AIConciergeInteractiveClient() {
           <button
             onClick={() => handleLanguageChange('hi')}
             className={`px-3 py-1 rounded-lg text-xs font-bold transition ${
-              lang === 'hi' ? 'bg-[#0E8F73] text-white shadow-sm' : 'text-slate-400 hover:text-white'
+              lang === 'hi' ? 'bg-[#F97316] text-white shadow-sm' : 'text-slate-400 hover:text-white'
             }`}
           >
             हिंदी
@@ -213,7 +213,7 @@ export function AIConciergeInteractiveClient() {
             <div
               className={`max-w-[85%] rounded-2xl p-4 text-sm leading-relaxed ${
                 msg.sender === 'user'
-                  ? 'bg-[#031B2A] text-white font-medium shadow-sm'
+                  ? 'bg-[#001741] text-white font-medium shadow-sm'
                   : 'bg-white text-slate-800 border border-slate-200/80 shadow-xs space-y-3'
               }`}
             >
@@ -239,7 +239,7 @@ export function AIConciergeInteractiveClient() {
                       <Sparkles size={12} />
                       <span>{msg.recommendation.matchScore}</span>
                     </div>
-                    <h4 className="text-xs font-black text-[#031B2A]">
+                    <h4 className="text-xs font-black text-[#001741]">
                       {msg.recommendation.title}
                     </h4>
                     <p className="text-[11px] text-slate-500">
@@ -248,7 +248,7 @@ export function AIConciergeInteractiveClient() {
                   </div>
                   <Link
                     href={`/property/${msg.recommendation.slug}`}
-                    className="p-2 rounded-xl bg-[#0E8F73] text-white hover:bg-[#0b735c] transition shrink-0"
+                    className="p-2 rounded-xl bg-[#F97316] text-white hover:bg-[#EA580C] transition shrink-0"
                     title="View Property"
                   >
                     <ArrowRight size={14} />
@@ -287,7 +287,7 @@ export function AIConciergeInteractiveClient() {
           <button
             key={idx}
             onClick={() => handleSend(prompt)}
-            className="text-xs font-semibold px-3 py-1 rounded-full bg-white border border-slate-200/80 hover:border-emerald-500 text-slate-700 hover:text-[#0E8F73] whitespace-nowrap transition shadow-xs"
+            className="text-xs font-semibold px-3 py-1 rounded-full bg-white border border-slate-200/80 hover:border-emerald-500 text-slate-700 hover:text-[#F97316] whitespace-nowrap transition shadow-xs"
           >
             {prompt}
           </button>
@@ -312,12 +312,12 @@ export function AIConciergeInteractiveClient() {
                 ? 'Type in plain English (e.g., 2 BHK in Powai under 50k near metro)...'
                 : 'यहाँ हिंदी या हिंग्लिश में लिखें (उदा. पवई में 2 BHK 50k के अंदर)...'
             }
-            className="flex-1 bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm text-[#031B2A] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0E8F73] focus:border-transparent transition"
+            className="flex-1 bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm text-[#001741] placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#F97316] focus:border-transparent transition"
           />
           <button
             type="submit"
             disabled={!inputValue.trim() || isTyping}
-            className="px-5 py-3 rounded-2xl bg-[#0E8F73] hover:bg-[#0b735c] disabled:opacity-50 text-white font-bold text-sm transition flex items-center gap-2 shadow-sm"
+            className="px-5 py-3 rounded-2xl bg-[#F97316] hover:bg-[#EA580C] disabled:opacity-50 text-white font-bold text-sm transition flex items-center gap-2 shadow-sm"
           >
             <span>Send</span>
             <Send size={15} />

@@ -68,12 +68,12 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
       >
         <div className="flex items-center justify-between pb-4 border-b border-stone-200/80">
           <div>
-            <h3 className="text-lg font-black text-[#031B2A]">Advanced Flatmate Filters</h3>
+            <h3 className="text-lg font-black text-[#001741]">Advanced Flatmate Filters</h3>
             <p className="text-xs text-[#64748B] font-semibold">Tailor your roommate preferences</p>
           </div>
           <button
             onClick={onClose}
-            className="w-8 h-8 rounded-full rehvo-glass-subtle flex items-center justify-center text-[#64748B] hover:text-[#031B2A] transition cursor-pointer"
+            className="w-8 h-8 rounded-full rehvo-glass-subtle flex items-center justify-center text-[#64748B] hover:text-[#001741] transition cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -81,7 +81,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
 
         <div className="flex-1 py-5 space-y-6">
           <div>
-            <label className="block text-xs font-black text-[#031B2A] uppercase tracking-wider mb-2">
+            <label className="block text-xs font-black text-[#001741] uppercase tracking-wider mb-2">
               Room Preference
             </label>
             <div className="grid grid-cols-3 gap-2">
@@ -94,7 +94,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
                   key={opt.label}
                   type="button"
                   onClick={() => onFilterChange({ ...filters, roomPreference: opt.value })}
-                  className={'h-10 px-2 rounded-xl text-xs font-bold transition flex items-center justify-center text-center cursor-pointer ' + (filters.roomPreference === opt.value ? 'bg-[#031B2A] text-white font-black' : 'rehvo-glass-subtle text-[#031B2A] hover:bg-white')}
+                  className={'h-10 px-2 rounded-xl text-xs font-bold transition flex items-center justify-center text-center cursor-pointer ' + (filters.roomPreference === opt.value ? 'bg-[#001741] text-white font-black' : 'rehvo-glass-subtle text-[#001741] hover:bg-white')}
                 >
                   {opt.label}
                 </button>
@@ -103,13 +103,13 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-black text-[#031B2A] uppercase tracking-wider mb-2">
+            <label className="block text-xs font-black text-[#001741] uppercase tracking-wider mb-2">
               Preferred Locality
             </label>
             <select
               value={filters.locality}
               onChange={(e) => onFilterChange({ ...filters, locality: e.target.value })}
-              className="w-full h-11 px-3.5 rounded-xl rehvo-glass-subtle text-xs font-bold text-[#031B2A] focus:outline-none border border-white/80 cursor-pointer"
+              className="w-full h-11 px-3.5 rounded-xl rehvo-glass-subtle text-xs font-bold text-[#001741] focus:outline-none border border-white/80 cursor-pointer"
             >
               {LOCALITIES.map((loc) => (
                 <option key={loc} value={loc === 'All Localities' ? '' : loc}>
@@ -121,7 +121,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
 
           <div>
             <div className="flex items-center justify-between mb-2">
-              <label className="block text-xs font-black text-[#031B2A] uppercase tracking-wider">
+              <label className="block text-xs font-black text-[#001741] uppercase tracking-wider">
                 Max Monthly Budget
               </label>
               <span className="text-xs font-black text-[#3C8D68]">
@@ -145,7 +145,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-black text-[#031B2A] uppercase tracking-wider mb-2">
+            <label className="block text-xs font-black text-[#001741] uppercase tracking-wider mb-2">
               Move-in Timing
             </label>
             <div className="grid grid-cols-3 gap-2">
@@ -158,7 +158,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
                   key={opt.label}
                   type="button"
                   onClick={() => onFilterChange({ ...filters, moveInTiming: opt.value })}
-                  className={'h-10 px-2 rounded-xl text-xs font-bold transition flex items-center justify-center text-center cursor-pointer ' + (filters.moveInTiming === opt.value ? 'bg-[#031B2A] text-white font-black' : 'rehvo-glass-subtle text-[#031B2A] hover:bg-white')}
+                  className={'h-10 px-2 rounded-xl text-xs font-bold transition flex items-center justify-center text-center cursor-pointer ' + (filters.moveInTiming === opt.value ? 'bg-[#001741] text-white font-black' : 'rehvo-glass-subtle text-[#001741] hover:bg-white')}
                 >
                   {opt.label}
                 </button>
@@ -167,7 +167,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
           </div>
 
           <div>
-            <label className="block text-xs font-black text-[#031B2A] uppercase tracking-wider mb-2">
+            <label className="block text-xs font-black text-[#001741] uppercase tracking-wider mb-2">
               Lifestyle & Habits
             </label>
             <div className="flex flex-wrap gap-1.5">
@@ -178,7 +178,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
                     key={tag}
                     type="button"
                     onClick={() => toggleLifestyle(tag)}
-                    className={'h-8 px-3 rounded-lg text-xs font-bold transition flex items-center gap-1 cursor-pointer ' + (isSelected ? 'bg-[#EBF5F0] text-[#3C8D68] border border-[#3C8D68]/40 font-black' : 'rehvo-glass-subtle text-[#64748B] hover:text-[#031B2A]')}
+                    className={'h-8 px-3 rounded-lg text-xs font-bold transition flex items-center gap-1 cursor-pointer ' + (isSelected ? 'bg-[#EBF5F0] text-[#3C8D68] border border-[#3C8D68]/40 font-black' : 'rehvo-glass-subtle text-[#64748B] hover:text-[#001741]')}
                   >
                     <span>{tag}</span>
                     {isSelected && <Check className="w-3 h-3 text-[#3C8D68]" />}
@@ -193,7 +193,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
           <button
             type="button"
             onClick={onReset}
-            className="flex-1 h-11 rounded-full rehvo-glass-subtle text-xs font-bold text-[#64748B] hover:text-[#031B2A] flex items-center justify-center gap-1.5 transition cursor-pointer"
+            className="flex-1 h-11 rounded-full rehvo-glass-subtle text-xs font-bold text-[#64748B] hover:text-[#001741] flex items-center justify-center gap-1.5 transition cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             <span>Reset</span>
@@ -201,7 +201,7 @@ export const FlatmatesFilterDrawer: React.FC<FlatmatesFilterDrawerProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="flex-2 h-11 rounded-full bg-[#031B2A] text-white hover:bg-black text-xs font-black flex items-center justify-center transition shadow-md cursor-pointer"
+            className="flex-2 h-11 rounded-full bg-[#001741] text-white hover:bg-black text-xs font-black flex items-center justify-center transition shadow-md cursor-pointer"
           >
             Apply Filters
           </button>

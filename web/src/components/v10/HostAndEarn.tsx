@@ -88,7 +88,7 @@ export const HostAndEarn: React.FC = () => {
               </span>
               <span className="text-[11px] font-bold text-[#64748B]">LANDLORD ECOSYSTEM</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
               Host and Earn
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-0.5">
@@ -117,7 +117,7 @@ export const HostAndEarn: React.FC = () => {
               <span className="text-[10px] font-black text-[#0F766E] uppercase tracking-wider">
                 STEP 01
               </span>
-              <h3 className="text-xl sm:text-2xl font-black text-[#031B2A] group-hover:text-[#0F766E] transition mt-1 leading-snug">
+              <h3 className="text-xl sm:text-2xl font-black text-[#001741] group-hover:text-[#0F766E] transition mt-1 leading-snug">
                 Earn from your<br />Property
               </h3>
               <p className="text-xs text-[#475569] font-medium mt-1">
@@ -151,7 +151,7 @@ export const HostAndEarn: React.FC = () => {
               <span className="text-[10px] font-black text-[#10B981] uppercase tracking-wider">
                 STEP 02
               </span>
-              <h3 className="text-xl sm:text-2xl font-black text-[#031B2A] group-hover:text-[#10B981] transition mt-1 leading-snug">
+              <h3 className="text-xl sm:text-2xl font-black text-[#001741] group-hover:text-[#10B981] transition mt-1 leading-snug">
                 Hassle-free<br />tenant lease
               </h3>
               <p className="text-xs text-[#475569] font-medium mt-1">
@@ -179,7 +179,7 @@ export const HostAndEarn: React.FC = () => {
               <span className="text-[10px] font-black text-[#D97706] uppercase tracking-wider">
                 STEP 03
               </span>
-              <h3 className="text-xl sm:text-2xl font-black text-[#031B2A] group-hover:text-[#D97706] transition mt-1 leading-snug">
+              <h3 className="text-xl sm:text-2xl font-black text-[#001741] group-hover:text-[#D97706] transition mt-1 leading-snug">
                 Calculate your<br />future yield
               </h3>
               <p className="text-xs text-[#475569] font-medium mt-1">
@@ -212,7 +212,7 @@ export const HostAndEarn: React.FC = () => {
               </div>
 
               <div>
-                <h3 className="text-xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+                <h3 className="text-xl sm:text-3xl font-black text-[#001741] tracking-tight">
                   Estimate Your Monthly Rental Income
                 </h3>
                 <p className="text-xs sm:text-sm text-[#64748B] font-medium mt-1 max-w-xl">
@@ -234,7 +234,7 @@ export const HostAndEarn: React.FC = () => {
                       className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs font-black transition cursor-pointer ${
                         selectedBhk === bhk
                           ? 'bg-[#0F766E] text-white shadow-xs'
-                          : 'bg-white text-[#031B2A] border border-[#E2E8F0] hover:border-[#0F766E]'
+                          : 'bg-white text-[#001741] border border-[#E2E8F0] hover:border-[#0F766E]'
                       }`}
                     >
                       {bhk}
@@ -280,7 +280,7 @@ export const HostAndEarn: React.FC = () => {
                       className={`px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
                         selectedLocality === loc
                           ? 'bg-[#CCFBF1] text-[#064E3B] font-black border border-[#0F766E]'
-                          : 'bg-white text-[#64748B] border border-[#E2E8F0] hover:text-[#031B2A]'
+                          : 'bg-white text-[#64748B] border border-[#E2E8F0] hover:text-[#001741]'
                       }`}
                     >
                       {loc}
@@ -295,7 +295,7 @@ export const HostAndEarn: React.FC = () => {
               <div className="flex items-center justify-between pb-3 sm:pb-4 border-b border-[#F1F5F9]">
                 <div className="flex items-center gap-2">
                   <Calculator className="w-4 h-4 sm:w-5 sm:h-5 text-[#0F766E]" />
-                  <span className="text-[11px] sm:text-xs font-black text-[#031B2A] uppercase tracking-wider">
+                  <span className="text-[11px] sm:text-xs font-black text-[#001741] uppercase tracking-wider">
                     Calculated Result
                   </span>
                 </div>
@@ -319,7 +319,7 @@ export const HostAndEarn: React.FC = () => {
               <div className="grid grid-cols-2 gap-3 sm:gap-3 p-3.5 sm:p-3.5 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0]">
                 <div>
                   <div className="text-[9px] sm:text-[10px] font-black uppercase text-[#64748B]">Annual Cashflow</div>
-                  <div className="text-sm sm:text-base font-black text-[#031B2A] mt-0.5">{formattedAnnualCashflow}</div>
+                  <div className="text-sm sm:text-base font-black text-[#001741] mt-0.5">{formattedAnnualCashflow}</div>
                 </div>
                 <div>
                   <div className="text-[9px] sm:text-[10px] font-black uppercase text-[#0F766E]">Commission Saved</div>
@@ -327,11 +327,11 @@ export const HostAndEarn: React.FC = () => {
                 </div>
                 <div>
                   <div className="text-[9px] sm:text-[10px] font-black uppercase text-[#64748B]">Projected Gross Yield</div>
-                  <div className="text-sm sm:text-base font-black text-[#031B2A] mt-0.5">{locData.yieldPct}</div>
+                  <div className="text-sm sm:text-base font-black text-[#001741] mt-0.5">{locData.yieldPct}</div>
                 </div>
                 <div>
                   <div className="text-[9px] sm:text-[10px] font-black uppercase text-[#64748B]">Est. Security Deposit</div>
-                  <div className="text-sm sm:text-base font-black text-[#031B2A] mt-0.5">{formattedDeposit}</div>
+                  <div className="text-sm sm:text-base font-black text-[#001741] mt-0.5">{formattedDeposit}</div>
                 </div>
               </div>
 

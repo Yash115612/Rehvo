@@ -150,74 +150,73 @@ export default function ListPropertyPage() {
 
         {/* Hero Section */}
         <div className="text-center max-w-3xl mx-auto my-8 sm:my-12 space-y-4">
-          <div className="inline-flex items-center gap-2 bg-[#CCFBF1] text-[#064E3B] px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider max-w-full truncate">
-            <Building2 className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-[#0F766E] shrink-0" />
+          <div className="inline-flex items-center gap-2 bg-[#FFF7ED] text-[#F97316] border border-[#FED7AA] px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider max-w-full truncate">
+            <Building2 className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-[#F97316] shrink-0" />
             <span className="truncate">FOR PROPERTY OWNERS &amp; LANDLORDS</span>
           </div>
 
-          <h1 className="text-2xl xs:text-3xl sm:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h1 className="text-2xl xs:text-3xl sm:text-5xl font-black text-[#182230] tracking-tight leading-tight">
             Rent your property faster. <br />
             With 100% verified marketplace.
           </h1>
 
-          <p className="text-xs sm:text-base text-[#64748B] max-w-xl mx-auto font-medium">
+          <p className="text-xs sm:text-base text-[#5B6573] max-w-xl mx-auto font-medium">
             Connect directly with verified working professionals and families in Mumbai. Free physical verification, free photography, and transparent pricing.
           </p>
         </div>
 
         {/* Benefits Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-10 sm:mb-12">
-          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#E2E8F0] shadow-card space-y-3">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
+          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#D9E0E8] shadow-sm space-y-3">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFF7ED] text-[#F97316] flex items-center justify-center">
               <Coins className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
-            <h3 className="text-base font-black text-[#031B2A]">100% Transparent</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
-              No hidden Commission Fees or side commissions. You keep your full rental value.
+            <h3 className="text-base font-black text-[#182230]">100% Transparent</h3>
+            <p className="text-xs text-[#5B6573] leading-relaxed">
+              No hidden commission fees or side deductions. You keep your full rental value.
             </p>
           </div>
 
-          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#E2E8F0] shadow-card space-y-3">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#EEF2FF] text-[#4F46E5] flex items-center justify-center">
+          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#D9E0E8] shadow-sm space-y-3">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center">
               <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
-            <h3 className="text-base font-black text-[#031B2A]">Verified Tenants Only</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <h3 className="text-base font-black text-[#182230]">Verified Tenants Only</h3>
+            <p className="text-xs text-[#5B6573] leading-relaxed">
               All tenants complete identity verification before scheduling doorstep walkthroughs.
             </p>
           </div>
 
-          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#E2E8F0] shadow-card space-y-3">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FEF3C7] text-[#D97706] flex items-center justify-center">
+          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#D9E0E8] shadow-sm space-y-3">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center">
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
-            <h3 className="text-base font-black text-[#031B2A]">Free High-Res Photos</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <h3 className="text-base font-black text-[#182230]">Free High-Res Photos</h3>
+            <p className="text-xs text-[#5B6573] leading-relaxed">
               Our Mumbai field agents visit your property for professional wide-angle photography.
             </p>
           </div>
 
-          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#E2E8F0] shadow-card space-y-3">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#F0FDF4] text-[#16A34A] flex items-center justify-center">
+          <div className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 border border-[#D9E0E8] shadow-sm space-y-3">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
               <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
-            <h3 className="text-base font-black text-[#031B2A]">Digital Lease &amp; NOC</h3>
-            <p className="text-xs text-[#64748B] leading-relaxed">
+            <h3 className="text-base font-black text-[#182230]">Digital Lease &amp; NOC</h3>
+            <p className="text-xs text-[#5B6573] leading-relaxed">
               Model Tenancy Act 2026 compliant rental agreements with biometric Aadhaar e-signing.
             </p>
           </div>
         </div>
 
         {/* Form Container */}
-        <div className="max-w-2xl mx-auto bg-white rounded-[24px] sm:rounded-[32px] p-5 xs:p-6 sm:p-12 border border-[#E2E8F0] shadow-card-hover mb-12 sm:mb-16 relative overflow-hidden">
+        <div className="max-w-2xl mx-auto bg-white rounded-[24px] sm:rounded-[32px] p-5 xs:p-6 sm:p-12 border border-[#D9E0E8] shadow-sm mb-12 sm:mb-16 relative overflow-hidden">
           
           <div className="text-center space-y-1.5 mb-6 sm:mb-8">
-            <h2 className="text-xl sm:text-2xl font-black text-[#031B2A]">List Your Property in 2 Minutes</h2>
-            <p className="text-xs text-[#64748B]">
+            <h2 className="text-xl sm:text-2xl font-black text-[#182230]">List Your Property in 2 Minutes</h2>
+            <p className="text-xs text-[#5B6573]">
               Fill in basic details — your listing goes live instantly on REHVO.
             </p>
           </div>
-
 
           {errorMessage && (
             <div className="mb-6 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium flex items-center gap-2">
@@ -228,24 +227,30 @@ export default function ListPropertyPage() {
 
           {submitted ? (
             <div className="text-center py-10 space-y-5 animate-in fade-in">
-              <div className="w-16 h-16 rounded-full bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center mx-auto shadow-md">
+              <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto shadow-sm">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
               <div className="space-y-1">
-                <h3 className="text-xl font-black text-[#031B2A]">Property Listed Successfully!</h3>
-                <p className="text-xs text-[#64748B] max-w-sm mx-auto">
+                <h3 className="text-xl font-black text-[#182230]">Property Listed Successfully!</h3>
+                <p className="text-xs text-[#5B6573] max-w-sm mx-auto">
                   Thank you, {formData.fullName || 'Landlord'}. Your property in{' '}
-                  <span className="font-bold text-[#031B2A]">{formData.locality}</span> is now recorded in our database.
+                  <span className="font-bold text-[#182230]">{formData.locality}</span> is now recorded in our database.
                 </p>
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                 <Link
+                  href="/owner"
+                  className="h-11 px-6 rounded-xl bg-[#001741] hover:bg-[#0B1F3A] text-white text-xs font-black flex items-center gap-2 shadow-md transition"
+                >
+                  <span>Manage in Owner Hub</span>
+                  <ArrowRight className="w-4 h-4 text-[#F97316]" />
+                </Link>
+                <Link
                   href="/profile"
-                  className="h-11 px-6 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs font-black flex items-center gap-2 shadow-md transition"
+                  className="h-11 px-6 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#182230] text-xs font-bold flex items-center gap-2 transition"
                 >
                   <span>View in My Profile</span>
-                  <ArrowRight className="w-4 h-4" />
                 </Link>
                 <button
                   type="button"
@@ -263,7 +268,7 @@ export default function ListPropertyPage() {
                       furnishing: 'semi_furnished',
                     });
                   }}
-                  className="h-11 px-6 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#031B2A] border border-[#E2E8F0] text-xs font-bold transition cursor-pointer"
+                  className="h-11 px-6 rounded-full bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#001741] border border-[#E2E8F0] text-xs font-bold transition cursor-pointer"
                 >
                   List Another Property
                 </button>
@@ -282,7 +287,7 @@ export default function ListPropertyPage() {
                     value={formData.fullName}
                     onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                     placeholder="e.g. Vikram Malhotra"
-                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
 
@@ -296,7 +301,7 @@ export default function ListPropertyPage() {
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                     placeholder="e.g. 98200 12345"
-                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
               </div>
@@ -309,7 +314,7 @@ export default function ListPropertyPage() {
                   <select
                     value={formData.propertyType}
                     onChange={(e) => setFormData({ ...formData, propertyType: e.target.value })}
-                    className="w-full h-11 px-3 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none cursor-pointer"
+                    className="w-full h-11 px-3 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none cursor-pointer"
                   >
                     <option value="flat">Apartment / Flat</option>
                     <option value="pg">PG / Co-Living</option>
@@ -324,7 +329,7 @@ export default function ListPropertyPage() {
                   <select
                     value={formData.bedrooms}
                     onChange={(e) => setFormData({ ...formData, bedrooms: e.target.value })}
-                    className="w-full h-11 px-3 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none cursor-pointer"
+                    className="w-full h-11 px-3 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none cursor-pointer"
                   >
                     <option value="1">1 BHK</option>
                     <option value="2">2 BHK</option>
@@ -343,7 +348,7 @@ export default function ListPropertyPage() {
                     value={formData.expectedRent}
                     onChange={(e) => setFormData({ ...formData, expectedRent: e.target.value })}
                     placeholder="e.g. 45000"
-                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
               </div>
@@ -358,7 +363,7 @@ export default function ListPropertyPage() {
                   value={formData.locality}
                   onChange={(e) => setFormData({ ...formData, locality: e.target.value })}
                   placeholder="e.g. Bandra West, Pali Hill or Powai"
-                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                 />
               </div>
 
@@ -371,7 +376,7 @@ export default function ListPropertyPage() {
                   value={formData.address}
                   onChange={(e) => setFormData({ ...formData, address: e.target.value })}
                   placeholder="e.g. Flat 402, Raheja Towers, Hill Road"
-                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#031B2A] focus:outline-none focus:border-[#0F766E]"
+                  className="w-full h-11 px-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs font-bold text-[#001741] focus:outline-none focus:border-[#0F766E]"
                 />
               </div>
 
@@ -379,7 +384,7 @@ export default function ListPropertyPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full h-12 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs font-black flex items-center justify-center gap-2 shadow-md transition disabled:opacity-50 cursor-pointer"
+                  className="w-full h-12 rounded-xl bg-[#F97316] hover:bg-[#EA580C] text-white text-xs font-black flex items-center justify-center gap-2 shadow-md shadow-orange-950/20 transition disabled:opacity-50 cursor-pointer active:scale-95"
                 >
                   {isSubmitting ? (
                     <Loader2 className="w-4 h-4 animate-spin" />

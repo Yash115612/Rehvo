@@ -58,7 +58,7 @@ export const TrustAndRateUs: React.FC = () => {
            =================================================================== */}
         <div className="bg-gradient-to-r from-[#E6FFFA] via-[#F0FDFA] to-[#F5F3FF] rounded-[22px] sm:rounded-[32px] p-6 sm:p-8 border border-[#99F6E4]/50 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-6 sm:gap-6">
           <div className="space-y-3 text-center sm:text-left">
-            <h3 className="text-lg sm:text-2xl font-black text-[#031B2A] tracking-tight">
+            <h3 className="text-lg sm:text-2xl font-black text-[#001741] tracking-tight">
               Loving the REHVO App experience?
             </h3>
             <p className="text-xs sm:text-sm font-medium text-[#64748B]">
@@ -111,7 +111,7 @@ export const TrustAndRateUs: React.FC = () => {
                     )}
                   </div>
                   <div className="min-w-0">
-                    <h4 className="text-xs sm:text-sm font-black text-[#031B2A] leading-snug">
+                    <h4 className="text-xs sm:text-sm font-black text-[#001741] leading-snug">
                       {pillar.title}
                     </h4>
                     <p className="text-[11px] sm:text-xs text-[#64748B] font-semibold mt-0.5">

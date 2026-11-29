@@ -160,7 +160,7 @@ export const FlatmatesSection: React.FC = () => {
               </span>
               <span className="text-[11px] font-bold text-[#64748B]">ROOMMATE FINDER</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
               Find Your Ideal Flatmate
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-0.5">
@@ -175,7 +175,7 @@ export const FlatmatesSection: React.FC = () => {
                 type="button"
                 onClick={() => scroll('left')}
                 aria-label="Scroll left"
-                className="w-9 h-9 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] transition shadow-2xs cursor-pointer"
+                className="w-9 h-9 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#001741] transition shadow-2xs cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -183,7 +183,7 @@ export const FlatmatesSection: React.FC = () => {
                 type="button"
                 onClick={() => scroll('right')}
                 aria-label="Scroll right"
-                className="w-9 h-9 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#031B2A] transition shadow-2xs cursor-pointer"
+                className="w-9 h-9 rounded-full bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center text-[#001741] transition shadow-2xs cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
@@ -226,7 +226,7 @@ export const FlatmatesSection: React.FC = () => {
                     />
 
                     {/* Gradient Scrim */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/90 via-[#031B2A]/30 to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/90 via-[#001741]/30 to-transparent pointer-events-none" />
 
                     {/* Top Badges */}
                     <div className="absolute left-2.5 top-2.5 flex items-center gap-1.5">
@@ -247,7 +247,7 @@ export const FlatmatesSection: React.FC = () => {
                       type="button"
                       onClick={(e) => toggleSave(fm.id, e)}
                       aria-label={isSaved ? 'Unsave flatmate' : 'Save flatmate'}
-                      className="absolute right-2.5 top-2.5 w-7.5 h-7.5 rounded-full bg-white/90 backdrop-blur-md hover:bg-white flex items-center justify-center text-[#031B2A] transition active:scale-90 shadow-2xs cursor-pointer"
+                      className="absolute right-2.5 top-2.5 w-7.5 h-7.5 rounded-full bg-white/90 backdrop-blur-md hover:bg-white flex items-center justify-center text-[#001741] transition active:scale-90 shadow-2xs cursor-pointer"
                     >
                       <Heart
                         className={`w-3.5 h-3.5 transition-colors ${
@@ -284,7 +284,7 @@ export const FlatmatesSection: React.FC = () => {
                       <span className="block text-[9.5px] font-black text-[#64748B] uppercase tracking-wider">
                         Max Budget
                       </span>
-                      <span className="text-xs sm:text-sm font-black text-[#031B2A]">
+                      <span className="text-xs sm:text-sm font-black text-[#001741]">
                         {fm.budgetRange}
                       </span>
                     </div>
@@ -293,7 +293,7 @@ export const FlatmatesSection: React.FC = () => {
                       <span className="block text-[9.5px] font-black text-[#64748B] uppercase tracking-wider">
                         Preference
                       </span>
-                      <span className="text-xs sm:text-sm font-bold text-[#031B2A] truncate block">
+                      <span className="text-xs sm:text-sm font-bold text-[#001741] truncate block">
                         {fm.roomPreference}
                       </span>
                     </div>

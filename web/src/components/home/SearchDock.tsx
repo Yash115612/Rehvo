@@ -228,7 +228,7 @@ export const SearchDock: React.FC = () => {
                     )}
                   </div>
                   <div>
-                    <div className="text-xs font-black text-[#031B2A] flex items-center gap-1">
+                    <div className="text-xs font-black text-[#001741] flex items-center gap-1">
                       <span>Use Current Location</span>
                       <span className="text-[8px] font-black uppercase px-1 py-0.2 bg-[#CCFBF1] text-[#0F766E] rounded">
                         GPS

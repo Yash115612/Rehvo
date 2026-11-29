@@ -54,7 +54,7 @@ export const SocietyServicesPreview: React.FC = () => {
             <div className="text-[11px] font-black tracking-widest text-[#0F766E] uppercase">
               SMART GATED LIVING
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Society Services Preview
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1 font-medium max-w-xl">
@@ -87,12 +87,12 @@ export const SocietyServicesPreview: React.FC = () => {
                     >
                       <Icon className="w-6 h-6" style={{ color: item.color }} />
                     </div>
-                    <span className="text-[10px] font-extrabold bg-white px-2.5 py-1 rounded-full border border-[#E2E8F0] text-[#031B2A]">
+                    <span className="text-[10px] font-extrabold bg-white px-2.5 py-1 rounded-full border border-[#E2E8F0] text-[#001741]">
                       {item.tag}
                     </span>
                   </div>
 
-                  <h3 className="text-base font-black text-[#031B2A] mb-1.5">{item.title}</h3>
+                  <h3 className="text-base font-black text-[#001741] mb-1.5">{item.title}</h3>
                   <p className="text-xs text-[#64748B] leading-relaxed font-medium">
                     {item.desc}
                   </p>

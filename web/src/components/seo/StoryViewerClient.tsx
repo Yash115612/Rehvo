@@ -40,7 +40,7 @@ export const StoryViewerClient: React.FC<StoryViewerClientProps> = ({ story }) =
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#031B2A] flex items-center justify-center p-0 sm:p-4 select-none">
+    <div className="fixed inset-0 z-50 bg-[#001741] flex items-center justify-center p-0 sm:p-4 select-none">
       {/* Container simulating vertical 9:16 mobile story canvas */}
       <div className="relative w-full h-full sm:h-[90vh] sm:max-w-[420px] sm:rounded-3xl overflow-hidden bg-black flex flex-col justify-between shadow-2xl border border-white/10">
         {/* Background Image with smooth fade */}
@@ -66,7 +66,7 @@ export const StoryViewerClient: React.FC<StoryViewerClientProps> = ({ story }) =
           {/* Story Bar Controls */}
           <div className="flex items-center justify-between text-white">
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#0E8F73] animate-ping" />
+              <span className="w-2 h-2 rounded-full bg-[#F97316] animate-ping" />
               <span className="text-xs font-black tracking-wider uppercase">{story.category}</span>
             </div>
             <Link
@@ -96,7 +96,7 @@ export const StoryViewerClient: React.FC<StoryViewerClientProps> = ({ story }) =
         {/* Story Bottom Slide Content */}
         <div className="relative z-20 p-6 space-y-4 text-white">
           {currentSlide.stat && (
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0E8F73] text-white text-xs font-black">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F97316] text-white text-xs font-black">
               <Sparkles className="w-3 h-3" />
               <span>{currentSlide.stat}</span>
             </div>
@@ -114,7 +114,7 @@ export const StoryViewerClient: React.FC<StoryViewerClientProps> = ({ story }) =
             <div className="pt-2">
               <Link
                 href={currentSlide.ctaLink}
-                className="w-full h-12 rounded-full bg-white text-[#031B2A] hover:bg-[#5EEAD4] text-xs font-black flex items-center justify-center gap-2 transition shadow-lg active:scale-95"
+                className="w-full h-12 rounded-full bg-white text-[#001741] hover:bg-[#5EEAD4] text-xs font-black flex items-center justify-center gap-2 transition shadow-lg active:scale-95"
               >
                 <span>{currentSlide.ctaText}</span>
                 <ArrowRight className="w-4 h-4" />

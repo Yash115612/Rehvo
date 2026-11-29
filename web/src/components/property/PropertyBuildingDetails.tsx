@@ -22,7 +22,7 @@ export const PropertyBuildingDetails: React.FC<PropertyBuildingDetailsProps> = (
         <div className="w-8 h-8 rounded-xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
           <Building className="w-4 h-4" />
         </div>
-        <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
           Building & Society Information
         </h2>
       </div>
@@ -31,7 +31,7 @@ export const PropertyBuildingDetails: React.FC<PropertyBuildingDetailsProps> = (
         {property.total_floors && (
           <div className="p-3.5 rounded-[18px] bg-[#F8FAFC] border border-[#E2E8F0]">
             <span className="text-[11px] font-bold text-[#64748B] block">Total Floors</span>
-            <span className="text-sm font-extrabold text-[#031B2A] mt-0.5 block">
+            <span className="text-sm font-extrabold text-[#001741] mt-0.5 block">
               {property.total_floors} Floors
             </span>
           </div>
@@ -39,21 +39,21 @@ export const PropertyBuildingDetails: React.FC<PropertyBuildingDetailsProps> = (
 
         <div className="p-3.5 rounded-[18px] bg-[#F8FAFC] border border-[#E2E8F0]">
           <span className="text-[11px] font-bold text-[#64748B] block">Elevators / Lift</span>
-          <span className="text-sm font-extrabold text-[#031B2A] mt-0.5 block">
+          <span className="text-sm font-extrabold text-[#001741] mt-0.5 block">
             {property.lift !== false ? 'Available' : 'No Lift'}
           </span>
         </div>
 
         <div className="p-3.5 rounded-[18px] bg-[#F8FAFC] border border-[#E2E8F0]">
           <span className="text-[11px] font-bold text-[#64748B] block">Power Backup</span>
-          <span className="text-sm font-extrabold text-[#031B2A] mt-0.5 block">
+          <span className="text-sm font-extrabold text-[#001741] mt-0.5 block">
             {property.power_backup ? '100% DG Backup' : 'Standard'}
           </span>
         </div>
 
         <div className="p-3.5 rounded-[18px] bg-[#F8FAFC] border border-[#E2E8F0]">
           <span className="text-[11px] font-bold text-[#64748B] block">Parking</span>
-          <span className="text-sm font-extrabold text-[#031B2A] mt-0.5 block">
+          <span className="text-sm font-extrabold text-[#001741] mt-0.5 block">
             {property.parking_spaces || property.parking || 'Available'}
           </span>
         </div>

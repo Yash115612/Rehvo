@@ -53,7 +53,7 @@ export const SavedEmptyState: React.FC<SavedEmptyStateProps> = ({ category }) =>
       </div>
 
       <div className="space-y-1.5">
-        <h2 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight">
           {meta.title}
         </h2>
         <p className="text-xs sm:text-sm text-[#64748B] font-semibold max-w-md mx-auto leading-relaxed">
@@ -72,7 +72,7 @@ export const SavedEmptyState: React.FC<SavedEmptyStateProps> = ({ category }) =>
 
         <Link
           href={meta.secondaryBtn.href}
-          className="w-full sm:w-auto h-11 px-6 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] hover:bg-white/80 transition flex items-center justify-center gap-2 cursor-pointer"
+          className="w-full sm:w-auto h-11 px-6 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] hover:bg-white/80 transition flex items-center justify-center gap-2 cursor-pointer"
         >
           <SecondaryIcon className="w-4 h-4" />
           <span>{meta.secondaryBtn.label}</span>

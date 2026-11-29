@@ -77,7 +77,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
           </div>
 
           {/* Compact Headline (42-50px desktop, 28-36px mobile) */}
-          <h1 className="text-2xl sm:text-4xl lg:text-[44px] font-black text-[#031B2A] tracking-tight leading-[1.12]">
+          <h1 className="text-2xl sm:text-4xl lg:text-[44px] font-black text-[#001741] tracking-tight leading-[1.12]">
             Find someone you’ll <br className="hidden sm:block" />
             actually enjoy living with.
           </h1>
@@ -89,15 +89,15 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
 
           {/* Trust Chips Row */}
           <div className="flex flex-wrap items-center gap-2 pt-1">
-            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#031B2A] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
+            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#001741] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
               <ShieldCheck className="w-3 h-3 text-[#3C8D68]" />
               <span>Verified Profiles</span>
             </span>
-            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#031B2A] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
+            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#001741] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
               <MessageCircle className="w-3 h-3 text-[#0F766E]" />
               <span>Direct Chat</span>
             </span>
-            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#031B2A] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
+            <span className="inline-flex items-center gap-1 text-[10.5px] font-bold text-[#001741] bg-white/70 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/80 shadow-2xs">
               <Zap className="w-3 h-3 text-amber-500" />
               <span>Instant Wave</span>
             </span>
@@ -119,7 +119,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
             
             {/* Floating Live Badge */}
-            <div className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[#031B2A] text-[11px] font-bold shadow-sm border border-white/80">
+            <div className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[#001741] text-[11px] font-bold shadow-sm border border-white/80">
               <span className="w-2 h-2 rounded-full bg-[#0F766E] animate-pulse" />
               <span>Verified Roommates in Mumbai</span>
             </div>
@@ -141,14 +141,14 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="Search locality, area or flatmate..."
-              className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] placeholder:text-[#64748B] focus:outline-none truncate"
+              className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#001741] placeholder:text-[#64748B] focus:outline-none truncate"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={onClearSearch}
                 aria-label="Clear search"
-                className="p-1 text-[#64748B] hover:text-[#031B2A] cursor-pointer"
+                className="p-1 text-[#64748B] hover:text-[#001741] cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -171,7 +171,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
                 setRoomOpen((prev) => !prev);
                 setBudgetOpen(false);
               }}
-              className="w-full flex items-center justify-between gap-1 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left"
+              className="w-full flex items-center justify-between gap-1 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left"
               aria-label="Select room preference"
             >
               <span className="truncate">{currentRoomLabel}</span>
@@ -191,7 +191,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
                         setRoomOpen(false);
                       }}
                       className={'w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition text-left cursor-pointer ' +
-                        (isSelected ? 'bg-[#3C8D68]/15 text-[#3C8D68]' : 'text-[#031B2A] hover:bg-stone-100/80')
+                        (isSelected ? 'bg-[#3C8D68]/15 text-[#3C8D68]' : 'text-[#001741] hover:bg-stone-100/80')
                       }
                     >
                       <span>{opt.label}</span>
@@ -219,7 +219,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
                 setBudgetOpen((prev) => !prev);
                 setRoomOpen(false);
               }}
-              className="w-full flex items-center justify-between gap-1 bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] focus:outline-none cursor-pointer text-left"
+              className="w-full flex items-center justify-between gap-1 bg-transparent text-xs sm:text-sm font-bold text-[#001741] focus:outline-none cursor-pointer text-left"
               aria-label="Select max budget"
             >
               <span className="truncate">{currentBudgetLabel}</span>
@@ -239,7 +239,7 @@ export const FlatmatesHero: React.FC<FlatmatesHeroProps> = ({
                         setBudgetOpen(false);
                       }}
                       className={'w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition text-left cursor-pointer ' +
-                        (isSelected ? 'bg-[#3C8D68]/15 text-[#3C8D68]' : 'text-[#031B2A] hover:bg-stone-100/80')
+                        (isSelected ? 'bg-[#3C8D68]/15 text-[#3C8D68]' : 'text-[#001741] hover:bg-stone-100/80')
                       }
                     >
                       <span>{opt.label}</span>

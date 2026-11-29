@@ -176,7 +176,7 @@ const VideoCard: React.FC<VideoCardProps> = ({ clip, isActive, onFocus }) => {
       />
 
       {/* Cinematic gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/85 via-[#031B2A]/20 to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/85 via-[#001741]/20 to-transparent pointer-events-none" />
 
       {/* Top tag badge */}
       <div className="absolute top-3 left-3 z-10">
@@ -290,7 +290,7 @@ const SpotlightViewer: React.FC<{
           type="button"
           onClick={onPrev}
           aria-label="Previous reel"
-          className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#E2E8F0] shadow-sm flex items-center justify-center text-[#031B2A] hover:text-[#0F766E] hover:border-[#0F766E]/40 transition-all cursor-pointer active:scale-95 shrink-0"
+          className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#E2E8F0] shadow-sm flex items-center justify-center text-[#001741] hover:text-[#0F766E] hover:border-[#0F766E]/40 transition-all cursor-pointer active:scale-95 shrink-0"
         >
           <ChevronLeft className="w-4 h-4" />
         </button>
@@ -303,7 +303,7 @@ const SpotlightViewer: React.FC<{
           type="button"
           onClick={onNext}
           aria-label="Next reel"
-          className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#E2E8F0] shadow-sm flex items-center justify-center text-[#031B2A] hover:text-[#0F766E] hover:border-[#0F766E]/40 transition-all cursor-pointer active:scale-95 shrink-0"
+          className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#E2E8F0] shadow-sm flex items-center justify-center text-[#001741] hover:text-[#0F766E] hover:border-[#0F766E]/40 transition-all cursor-pointer active:scale-95 shrink-0"
         >
           <ChevronRight className="w-4 h-4" />
         </button>
@@ -370,7 +370,7 @@ export const ShowreelSection: React.FC = () => {
               <Sparkles className="w-3 h-3" />
               <span>REHVO IN ACTION</span>
             </div>
-            <h2 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight leading-tight mt-1">
+            <h2 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight leading-tight mt-1">
               See Every Feature,{' '}
               <span className="text-[#0F766E]">Live.</span>
             </h2>
@@ -410,7 +410,7 @@ export const ShowreelSection: React.FC = () => {
         </div>
 
         {/* Bottom CTA strip */}
-        <div className="mt-10 sm:mt-12 bg-gradient-to-r from-[#031B2A] via-[#064E3B] to-[#0F766E] rounded-[22px] sm:rounded-[28px] px-6 sm:px-10 py-5 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4 relative overflow-hidden">
+        <div className="mt-10 sm:mt-12 bg-gradient-to-r from-[#001741] via-[#064E3B] to-[#0F766E] rounded-[22px] sm:rounded-[28px] px-6 sm:px-10 py-5 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4 relative overflow-hidden">
           <div className="absolute right-0 top-0 w-[300px] h-[200px] bg-[#CCFBF1]/10 rounded-full blur-[80px] pointer-events-none" />
 
           <div className="text-center sm:text-left z-10">
@@ -425,7 +425,7 @@ export const ShowreelSection: React.FC = () => {
           <div className="flex items-center gap-3 z-10 shrink-0">
             <Link
               href="/download"
-              className="h-10 sm:h-11 px-5 sm:px-7 rounded-full bg-white text-[#031B2A] text-xs font-black flex items-center gap-2 shadow-md hover:bg-[#CCFBF1] hover:text-[#0F766E] transition-all active:scale-95 cursor-pointer"
+              className="h-10 sm:h-11 px-5 sm:px-7 rounded-full bg-white text-[#001741] text-xs font-black flex items-center gap-2 shadow-md hover:bg-[#CCFBF1] hover:text-[#0F766E] transition-all active:scale-95 cursor-pointer"
             >
               <span>Get the App</span>
               <ArrowRight className="w-3.5 h-3.5" />

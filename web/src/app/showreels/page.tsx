@@ -124,17 +124,17 @@ export default function ShowReelsHubPage() {
 
       {/* Hero Header */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
             <Video size={14} />
             <span>4K Verified Video Walkthroughs</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+          <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
             REHVO ShowReels — Live Property Video Experience
           </h1>
 
-          <p className="text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
+          <p className="text-sm sm:text-base text-[#5B6573] max-w-3xl leading-relaxed">
             Experience unedited room-by-room walkthroughs of verified flats, PGs, and penthouses. Inspect layout flow, natural sunlight, and neighborhood streetscapes before booking in-person visits.
           </p>
         </div>

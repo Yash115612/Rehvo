@@ -101,59 +101,56 @@ const OPEN_ROLES = [
 
 export default function CareersPage() {
   return (
-    <div className="min-h-screen bg-[#F8FAFC]">
+    <div className="min-h-screen bg-[#F5F7FA] text-[#182230] pb-20">
       {/* Top Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#064E3B] to-[#031B2A] text-white pt-16 pb-20 px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-b from-[#001741] to-[#0B1F3A] text-white pt-10 pb-16 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto mb-6">
           <Breadcrumb items={[{ name: 'Careers', url: '/careers' }]} />
         </div>
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#CCFBF1_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
         
-        <div className="max-w-5xl mx-auto text-center relative z-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#CCFBF1]/15 text-[#CCFBF1] text-xs font-bold uppercase tracking-wider mb-6 border border-[#CCFBF1]/20">
-            <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
+        <div className="max-w-5xl mx-auto text-center relative z-10 space-y-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-amber-300 text-xs font-bold uppercase tracking-wider border border-white/10 backdrop-blur-md">
+            <Sparkles className="w-3.5 h-3.5 text-[#F97316]" />
             We Are Hiring in Mumbai
           </div>
 
-          <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight text-white">
             Build the Future of <br className="hidden sm:block" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-mint">
-              Urban Living
-            </span>
+            <span className="text-[#F97316]">Urban Rental Living</span>
           </h1>
 
-          <p className="mt-6 text-base sm:text-lg text-emerald-100/80 max-w-2xl mx-auto leading-relaxed">
+          <p className="mt-4 text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
             We are ending agent harassment, opaque pricing, and wasted deposits. Join an obsessive crew of builders reimagining how Mumbai rents, lives, and thrives.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <a
               href="#open-roles"
-              className="inline-flex items-center gap-2 bg-[#0F766E] hover:bg-emerald-600 text-white font-bold px-7 py-3.5 rounded-full text-sm transition shadow-lg shadow-emerald-950/40"
+              className="inline-flex items-center gap-2 bg-[#F97316] hover:bg-[#EA580C] text-white font-bold px-7 py-3 rounded-xl text-xs transition shadow-md shadow-orange-950/30"
             >
               <Briefcase className="w-4 h-4" />
               <span>Explore Open Roles ({OPEN_ROLES.length})</span>
             </a>
             <a
               href="#culture"
-              className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 rounded-full text-sm transition backdrop-blur-sm border border-white/15"
+              className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-3 rounded-xl text-xs transition backdrop-blur-sm border border-white/20"
             >
-              <span>Our Culture & Perks</span>
+              <span>Our Culture &amp; Perks</span>
             </a>
           </div>
         </div>
       </section>
 
       {/* Perks & Culture Grid */}
-      <section id="culture" className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="text-xs font-bold text-[#0F766E] uppercase tracking-wider bg-[#CCFBF1] px-3 py-1 rounded-full">
+      <section id="culture" className="py-14 px-4 sm:px-6 max-w-[1280px] mx-auto">
+        <div className="text-center max-w-2xl mx-auto mb-10">
+          <span className="text-[11px] font-black uppercase text-[#F97316] tracking-wider bg-[#FFF7ED] px-3 py-1 rounded-full border border-[#FED7AA]">
             Life at REHVO
           </span>
-          <h2 className="text-3xl sm:text-4xl font-black text-[#031B2A] tracking-tight mt-3">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#182230] tracking-tight mt-3">
             Crafted for High Performers
           </h2>
-          <p className="text-sm sm:text-base text-[#64748B] mt-2">
+          <p className="text-xs sm:text-sm text-[#5B6573] mt-2">
             We treat our team the way we treat our customers: with radical transparency, high trust, and unmatched care.
           </p>
         </div>
@@ -170,7 +167,7 @@ export default function CareersPage() {
                   <div className="w-12 h-12 rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center mb-4">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#031B2A]">{perk.title}</h3>
+                  <h3 className="text-lg font-bold text-[#001741]">{perk.title}</h3>
                   <p className="text-xs text-[#64748B] mt-2 leading-relaxed">{perk.desc}</p>
                 </div>
               </div>
@@ -186,7 +183,7 @@ export default function CareersPage() {
             <span className="text-xs font-bold text-[#0F766E] uppercase tracking-wider bg-[#CCFBF1] px-3 py-1 rounded-full">
               Opportunities
             </span>
-            <h2 className="text-3xl font-black text-[#031B2A] tracking-tight mt-2">
+            <h2 className="text-3xl font-black text-[#001741] tracking-tight mt-2">
               Current Openings
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1">
@@ -194,7 +191,7 @@ export default function CareersPage() {
             </p>
           </div>
           <div className="text-xs text-[#64748B]">
-            Showing <span className="font-bold text-[#031B2A]">{OPEN_ROLES.length} positions</span> in Mumbai
+            Showing <span className="font-bold text-[#001741]">{OPEN_ROLES.length} positions</span> in Mumbai
           </div>
         </div>
 
@@ -215,7 +212,7 @@ export default function CareersPage() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-black text-[#031B2A]">{role.title}</h3>
+                  <h3 className="text-xl font-black text-[#001741]">{role.title}</h3>
                   <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed max-w-3xl">
                     {role.desc}
                   </p>
@@ -258,7 +255,7 @@ export default function CareersPage() {
         </div>
 
         {/* General Application Callout */}
-        <div className="mt-12 bg-gradient-to-r from-emerald-900 to-[#031B2A] rounded-[28px] p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
+        <div className="mt-12 bg-gradient-to-r from-emerald-900 to-[#001741] rounded-[28px] p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#CCFBF1] bg-white/10 px-3 py-1 rounded-full uppercase tracking-wider mb-3">
               <Send className="w-3.5 h-3.5" />

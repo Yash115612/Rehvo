@@ -48,7 +48,7 @@ export function Breadcrumbs({ items, className = '', variant = 'light' }: Breadc
                   <span
                     aria-current="page"
                     className={`font-bold truncate max-w-[200px] sm:max-w-xs ${
-                      isDark ? 'text-white' : 'text-[#031B2A]'
+                      isDark ? 'text-white' : 'text-[#001741]'
                     }`}
                   >
                     {item.name}
@@ -59,7 +59,7 @@ export function Breadcrumbs({ items, className = '', variant = 'light' }: Breadc
                     className={`transition flex items-center gap-1 ${
                       isDark
                         ? 'text-white/75 hover:text-white'
-                        : 'text-slate-600 hover:text-[#0E8F73]'
+                        : 'text-slate-600 hover:text-[#F97316]'
                     }`}
                   >
                     {index === 0 && (

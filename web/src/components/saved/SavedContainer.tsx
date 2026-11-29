@@ -229,7 +229,7 @@ export const SavedContainer: React.FC<SavedContainerProps> = ({ seedFlatmates = 
           {filteredProperties.length > 0 && (
             <div className="space-y-4">
               {activeTab === 'all' && filteredFlatmates.length > 0 && (
-                <div className="flex items-center gap-2 text-sm font-black text-[#031B2A] pt-2">
+                <div className="flex items-center gap-2 text-sm font-black text-[#001741] pt-2">
                   <span>Saved Properties ({filteredProperties.length})</span>
                 </div>
               )}
@@ -244,7 +244,7 @@ export const SavedContainer: React.FC<SavedContainerProps> = ({ seedFlatmates = 
           {filteredFlatmates.length > 0 && (
             <div className="space-y-4">
               {activeTab === 'all' && filteredProperties.length > 0 && (
-                <div className="flex items-center gap-2 text-sm font-black text-[#031B2A] pt-4 border-t border-stone-200/80">
+                <div className="flex items-center gap-2 text-sm font-black text-[#001741] pt-4 border-t border-stone-200/80">
                   <span>Saved Flatmates ({filteredFlatmates.length})</span>
                 </div>
               )}

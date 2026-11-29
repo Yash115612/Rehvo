@@ -87,7 +87,7 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
           <button
             type="button"
             onClick={handleToggleSave}
-            className="absolute right-3 top-3 w-8 h-8 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-[#031B2A] hover:text-[#0F766E] transition active:scale-90 shadow-sm cursor-pointer"
+            className="absolute right-3 top-3 w-8 h-8 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center text-[#001741] hover:text-[#0F766E] transition active:scale-90 shadow-sm cursor-pointer"
             aria-label={isSaved ? 'Unsave flatmate' : 'Save flatmate'}
           >
             <Heart
@@ -115,7 +115,7 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
             <span className="block text-[9.5px] font-black text-[#64748B] uppercase tracking-wider">
               Budget
             </span>
-            <span className="text-xs sm:text-sm font-black text-[#031B2A]">
+            <span className="text-xs sm:text-sm font-black text-[#001741]">
               ₹{flatmate.budget_max ? flatmate.budget_max.toLocaleString('en-IN') : '20,000'}/mo
             </span>
           </div>
@@ -124,7 +124,7 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
             <span className="block text-[9.5px] font-black text-[#64748B] uppercase tracking-wider">
               Room Type
             </span>
-            <span className="text-xs sm:text-sm font-bold text-[#031B2A] truncate block">
+            <span className="text-xs sm:text-sm font-bold text-[#001741] truncate block">
               {roomLabel}
             </span>
           </div>
@@ -156,7 +156,7 @@ export const FlatmateProfileCard: React.FC<FlatmateProfileCardProps> = ({
       <div className="flex items-center gap-2 pt-2 border-t border-white/60">
         <Link
           href={'/flatmates/' + flatmate.id}
-          className="flex-1 h-9 px-3 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] hover:bg-white/80 transition flex items-center justify-center gap-1 cursor-pointer active:scale-95 text-center truncate"
+          className="flex-1 h-9 px-3 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] hover:bg-white/80 transition flex items-center justify-center gap-1 cursor-pointer active:scale-95 text-center truncate"
         >
           <span>View Profile</span>
           <ArrowRight className="w-3 h-3 shrink-0" />

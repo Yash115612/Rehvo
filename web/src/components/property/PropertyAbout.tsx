@@ -37,12 +37,12 @@ export const PropertyAbout: React.FC<PropertyAboutProps> = ({ property }) => {
         <div className="w-8 h-8 rounded-xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
           <FileText className="w-4 h-4" />
         </div>
-        <h2 className="text-lg sm:text-xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-lg sm:text-xl font-black text-[#001741] tracking-tight">
           About this property
         </h2>
       </div>
 
-      <div className="text-sm text-[#031B2A]/80 leading-relaxed whitespace-pre-line font-normal">
+      <div className="text-sm text-[#001741]/80 leading-relaxed whitespace-pre-line font-normal">
         {isLongText && !expanded ? (
           <p>
             {descriptionText.slice(0, 260).trim()}...

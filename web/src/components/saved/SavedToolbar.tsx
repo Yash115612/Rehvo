@@ -30,7 +30,7 @@ export const SavedToolbar: React.FC<SavedToolbarProps> = ({
           <select
             value={sortBy}
             onChange={(e) => onSortChange(e.target.value)}
-            className="bg-transparent text-xs font-bold text-[#031B2A] focus:outline-none cursor-pointer pr-1"
+            className="bg-transparent text-xs font-bold text-[#001741] focus:outline-none cursor-pointer pr-1"
             aria-label="Sort saved items"
           >
             <option value="recent">Recently Saved</option>

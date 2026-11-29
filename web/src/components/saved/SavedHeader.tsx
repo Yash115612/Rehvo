@@ -18,7 +18,7 @@ export const SavedHeader: React.FC<SavedHeaderProps> = ({ totalCount }) => {
             <span>SAVED COLLECTION • VERIFIED LISTING</span>
           </div>
 
-          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+          <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
             Your Saved Spaces & Roommates
           </h1>
 
@@ -32,14 +32,14 @@ export const SavedHeader: React.FC<SavedHeaderProps> = ({ totalCount }) => {
             <span className="block text-[10px] font-black text-[#64748B] uppercase tracking-wider">
               Total Saved
             </span>
-            <span className="text-lg font-black text-[#031B2A]">
+            <span className="text-lg font-black text-[#001741]">
               {totalCount} {totalCount === 1 ? 'Item' : 'Items'}
             </span>
           </div>
 
           <Link
             href="/rent"
-            className="h-11 px-5 rounded-full bg-[#031B2A] hover:bg-black text-white text-xs font-bold transition flex items-center gap-2 shadow-sm cursor-pointer"
+            className="h-11 px-5 rounded-full bg-[#001741] hover:bg-black text-white text-xs font-bold transition flex items-center gap-2 shadow-sm cursor-pointer"
           >
             <Compass className="w-4 h-4 text-[#0F766E]" />
             <span>Explore More</span>

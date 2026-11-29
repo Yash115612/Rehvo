@@ -25,7 +25,7 @@ export async function GET(req: NextRequest) {
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'space-between',
-            backgroundColor: '#031B2A', // Deep navy brand canvas
+            backgroundColor: '#001741', // Deep navy brand canvas
             padding: '60px 70px',
             fontFamily: 'sans-serif',
             position: 'relative',
@@ -121,7 +121,7 @@ export async function GET(req: NextRequest) {
                 gap: '12px',
                 fontSize: '18px',
                 fontWeight: 700,
-                color: '#0E8F73',
+                color: '#F97316',
                 textTransform: 'uppercase',
                 letterSpacing: '0.08em',
               }}
@@ -177,14 +177,14 @@ export async function GET(req: NextRequest) {
               }}
             >
               <span>{locality}</span>
-              <span style={{ color: '#0E8F73' }}>•</span>
+              <span style={{ color: '#F97316' }}>•</span>
               <span>Zero Commission</span>
-              <span style={{ color: '#0E8F73' }}>•</span>
+              <span style={{ color: '#F97316' }}>•</span>
               <span>Government Deed Verified</span>
               {metric1 && (
                 <>
-                  <span style={{ color: '#0E8F73' }}>•</span>
-                  <span style={{ color: '#34D399' }}>{metric1}</span>
+                  <span style={{ color: '#F97316' }}>•</span>
+                  <span style={{ color: '#F97316' }}>{metric1}</span>
                 </>
               )}
             </div>

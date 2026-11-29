@@ -104,8 +104,8 @@ export const OtpInput: React.FC<OtpInputProps> = ({
             autoFocus={idx === 0}
             className={`w-11 sm:w-12 h-13 sm:h-14 text-center text-lg sm:text-xl font-black rounded-2xl bg-[#F8FAFC] border transition-all duration-200 focus:outline-none focus:bg-white focus:ring-4 focus:ring-[#0F766E]/15 ${
               digit
-                ? 'border-[#031B2A] text-[#031B2A]'
-                : 'border-[#E2E8F0] text-[#031B2A] focus:border-[#0F766E]'
+                ? 'border-[#001741] text-[#001741]'
+                : 'border-[#E2E8F0] text-[#001741] focus:border-[#0F766E]'
             } disabled:opacity-50`}
           />
         );

@@ -24,7 +24,7 @@ export default function NotFound() {
           404 &bull; Page Not Found
         </div>
 
-        <h1 className="text-3xl sm:text-5xl font-black text-[#031B2A] tracking-tight leading-tight mb-3">
+        <h1 className="text-3xl sm:text-5xl font-black text-[#001741] tracking-tight leading-tight mb-3">
           Looking for a home in the wrong place?
         </h1>
 

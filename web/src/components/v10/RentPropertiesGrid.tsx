@@ -37,7 +37,7 @@ export const RentPropertiesGrid: React.FC = () => {
               </span>
               <span className="text-[11px] font-bold text-[#64748B]">OWNERS &amp; MIDDLEMEN</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight">
               Rent Properties
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-0.5">
@@ -88,7 +88,7 @@ export const RentPropertiesGrid: React.FC = () => {
               {/* Title & Subtitle */}
               <h3
                 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mt-3 mb-1.5 transition-colors duration-700 ease-in-out"
-                style={{ color: tallCard.titleColor || '#031B2A' }}
+                style={{ color: tallCard.titleColor || '#001741' }}
               >
                 Property<br />for Rent
               </h3>
@@ -160,7 +160,7 @@ export const RentPropertiesGrid: React.FC = () => {
                 </div>
                 <h3
                   className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight leading-tight transition-colors duration-700 ease-in-out"
-                  style={{ color: pgCard.titleColor || '#031B2A' }}
+                  style={{ color: pgCard.titleColor || '#001741' }}
                 >
                   PG &amp;<br />Hostel
                 </h3>
@@ -212,7 +212,7 @@ export const RentPropertiesGrid: React.FC = () => {
                 </div>
                 <h3
                   className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight leading-tight transition-colors duration-700 ease-in-out"
-                  style={{ color: commercialCard.titleColor || '#031B2A' }}
+                  style={{ color: commercialCard.titleColor || '#001741' }}
                 >
                   Commercial<br />&amp; Office
                 </h3>
@@ -251,7 +251,7 @@ export const RentPropertiesGrid: React.FC = () => {
               <Link
                 key={chip.id}
                 href={chip.href}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#F8FAFC] hover:bg-white border border-[#E2E8F0] hover:border-[#0F766E]/40 hover:shadow-xs transition text-xs font-bold text-[#031B2A] shrink-0"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#F8FAFC] hover:bg-white border border-[#E2E8F0] hover:border-[#0F766E]/40 hover:shadow-xs transition text-xs font-bold text-[#001741] shrink-0"
               >
                 <div
                   className="w-6 h-6 rounded-full flex items-center justify-center"

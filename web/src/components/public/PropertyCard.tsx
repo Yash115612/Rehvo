@@ -102,7 +102,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
 
           {/* Badges Overlay */}
           <div className="absolute top-3 left-3 flex flex-wrap gap-1.5 pointer-events-none">
-            <span className="rehvo-glass-subtle text-[#031B2A] text-[10.5px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs">
+            <span className="rehvo-glass-subtle text-[#001741] text-[10.5px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs">
               Verified Listing
             </span>
             {property.verification_status === 'verified' && (
@@ -120,7 +120,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
             className={`absolute top-3 right-3 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 cursor-pointer shadow-2xs ${
               saved
                 ? 'rehvo-glass-coral text-white scale-105'
-                : 'rehvo-glass-subtle text-[#031B2A] hover:text-[#0F766E] hover:scale-105'
+                : 'rehvo-glass-subtle text-[#001741] hover:text-[#0F766E] hover:scale-105'
             }`}
             aria-label={saved ? 'Remove from saved' : 'Save property'}
           >
@@ -129,7 +129,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
 
           {/* Furnishing Tag */}
           <div className="absolute bottom-3 right-3 flex items-center gap-1.5 pointer-events-none">
-            <span className="rehvo-glass-subtle text-[#031B2A] text-[10.5px] font-bold px-2.5 py-0.5 rounded-md shadow-2xs">
+            <span className="rehvo-glass-subtle text-[#001741] text-[10.5px] font-bold px-2.5 py-0.5 rounded-md shadow-2xs">
               {furnishingLabel}
             </span>
           </div>
@@ -141,7 +141,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
             {/* Price Row */}
             <div className="flex items-baseline justify-between mb-1">
               <div className="flex items-baseline gap-1">
-                <span className="text-2xl font-black text-[#031B2A] tracking-tight">
+                <span className="text-2xl font-black text-[#001741] tracking-tight">
                   {formattedPrice}
                 </span>
                 <span className="text-xs text-[#64748B] font-medium">/month</span>
@@ -159,7 +159,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
             </div>
 
             {/* Title */}
-            <h3 className="font-bold text-base text-[#031B2A] group-hover:text-[#0F766E] transition line-clamp-1">
+            <h3 className="font-bold text-base text-[#001741] group-hover:text-[#0F766E] transition line-clamp-1">
               <Link href={`/property/${slug}`}>{property.title}</Link>
             </h3>
 
@@ -173,7 +173,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({ property, priority =
           </div>
 
           {/* Specs Bar */}
-          <div className="grid grid-cols-3 gap-2 py-2 px-3 rehvo-glass-subtle rounded-xl text-xs text-[#031B2A]">
+          <div className="grid grid-cols-3 gap-2 py-2 px-3 rehvo-glass-subtle rounded-xl text-xs text-[#001741]">
             {isCommercial ? (
               <>
                 <div className="flex items-center gap-1.5 truncate">

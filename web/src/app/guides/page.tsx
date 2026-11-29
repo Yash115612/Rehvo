@@ -168,7 +168,7 @@ export default function GuidesHubPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAFB] pb-16">
+    <div className="min-h-screen bg-[#F5F7FA] pb-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
@@ -189,29 +189,29 @@ export default function GuidesHubPage() {
 
       {/* Hero Header */}
       <header className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-12 shadow-xs space-y-6">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-12 shadow-xs space-y-6">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold">
             <BookOpen size={14} />
             <span>REHVO Knowledge Base & Editorial Advisory</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-black text-[#001741] tracking-tight leading-tight">
             Mumbai Rental Guides & Legal Tenant Advisory
           </h1>
 
-          <p className="text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
+          <p className="text-sm sm:text-base text-[#5B6573] max-w-3xl leading-relaxed">
             Everything you need to rent transparently in Mumbai. Unbiased advice on Maharashtra Index-II title verification, MahaRERA lease agreements, security deposits, flatmates, and society bye-laws.
           </p>
 
-          <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-600">
-            <span className="flex items-center gap-1.5 text-[#0E8F73]">
+          <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[#D9E0E8] text-xs font-semibold text-[#5B6573]">
+            <span className="flex items-center gap-1.5 text-[#F97316]">
               <ShieldCheck size={16} />
               MahaRERA & Legal Fact-Checked
             </span>
             <span className="text-slate-300">•</span>
             <Link
               href="/authors/rehvo-editorial"
-              className="hover:text-[#0E8F73] underline transition"
+              className="hover:text-[#F97316] underline transition"
             >
               Curated by REHVO Editorial Desk
             </Link>
@@ -223,13 +223,13 @@ export default function GuidesHubPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-12">
         {GUIDE_CATEGORIES.map((cat) => (
           <div key={cat.id} className="space-y-4">
-            <div className="flex items-center gap-3 border-b border-slate-200 pb-3">
-              <div className="w-10 h-10 rounded-xl bg-emerald-50 text-[#0E8F73] flex items-center justify-center">
+            <div className="flex items-center gap-3 border-b border-[#D9E0E8] pb-3">
+              <div className="w-10 h-10 rounded-xl bg-[#FFF7ED] text-[#F97316] flex items-center justify-center">
                 <cat.icon size={20} />
               </div>
               <div>
-                <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">{cat.title}</h2>
-                <p className="text-xs text-slate-500">{cat.description}</p>
+                <h2 className="text-lg sm:text-xl font-black text-[#001741]">{cat.title}</h2>
+                <p className="text-xs text-[#5B6573]">{cat.description}</p>
               </div>
             </div>
 
@@ -238,26 +238,26 @@ export default function GuidesHubPage() {
                 <Link
                   key={idx}
                   href={guide.href}
-                  className="p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#0E8F73] hover:shadow-sm transition group block space-y-2.5"
+                  className="p-5 rounded-2xl bg-white border border-[#D9E0E8] hover:border-[#F97316] hover:shadow-sm transition group block space-y-2.5"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 uppercase">
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#F5F7FA] text-[#182230] uppercase">
                       {guide.tag}
                     </span>
-                    <span className="text-[11px] font-semibold text-slate-400">
+                    <span className="text-[11px] font-semibold text-[#5B6573]">
                       {guide.readTime}
                     </span>
                   </div>
 
-                  <h3 className="text-sm sm:text-base font-black text-[#031B2A] group-hover:text-[#0E8F73] transition line-clamp-1">
+                  <h3 className="text-sm sm:text-base font-black text-[#001741] group-hover:text-[#F97316] transition line-clamp-1">
                     {guide.title}
                   </h3>
 
-                  <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
+                  <p className="text-xs text-[#5B6573] leading-relaxed line-clamp-2">
                     {guide.summary}
                   </p>
 
-                  <div className="pt-2 text-xs font-bold text-[#0E8F73] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                  <div className="pt-2 text-xs font-bold text-[#F97316] flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                     <span>Read complete guide</span>
                     <ArrowRight size={13} />
                   </div>
@@ -270,19 +270,19 @@ export default function GuidesHubPage() {
 
       {/* Frequently Asked Questions */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
           <div className="flex items-center gap-2">
-            <HelpCircle size={20} className="text-[#0E8F73]" />
-            <h2 className="text-lg sm:text-xl font-black text-[#031B2A]">
+            <HelpCircle size={20} className="text-[#F97316]" />
+            <h2 className="text-lg sm:text-xl font-black text-[#001741]">
               Frequently Asked Questions About Renting in Mumbai
             </h2>
           </div>
 
-          <div className="space-y-4 divide-y divide-slate-100">
+          <div className="space-y-4 divide-y divide-[#D9E0E8]">
             {GUIDES_FAQS.map((faq, idx) => (
               <div key={idx} className="pt-4 first:pt-0 space-y-1.5">
-                <h3 className="text-sm font-bold text-[#031B2A]">{faq.question}</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">{faq.answer}</p>
+                <h3 className="text-sm font-bold text-[#001741]">{faq.question}</h3>
+                <p className="text-xs text-[#5B6573] leading-relaxed">{faq.answer}</p>
               </div>
             ))}
           </div>

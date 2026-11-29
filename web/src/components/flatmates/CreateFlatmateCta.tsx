@@ -16,7 +16,7 @@ export const CreateFlatmateCta: React.FC = () => {
             <span>Join 15,000+ Roommate Seekers</span>
           </div>
 
-          <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight leading-tight">
             Looking for the right flatmate?
           </h3>
 
@@ -24,7 +24,7 @@ export const CreateFlatmateCta: React.FC = () => {
             Create your profile in 2 minutes and get discovered by compatible roommates in Mumbai. 100% free with verified marketplace.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-xs font-bold text-[#031B2A]">
+          <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-xs font-bold text-[#001741]">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#3C8D68]" />
               Direct Chat

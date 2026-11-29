@@ -80,7 +80,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
   const faqSchema = generateFaqSchema(post.faqs);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFB] pb-16">
+    <div className="min-h-screen bg-[#F5F7FA] pb-16">
       {/* Schema.org Injections */}
       <script
         type="application/ld+json"
@@ -100,24 +100,24 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
       {/* Article Header */}
       <article className="max-w-4xl mx-auto px-4 sm:px-6 py-6 space-y-8">
-        <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-6">
           <div className="flex items-center gap-2">
-            <span className="px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-200 text-xs font-bold uppercase">
+            <span className="px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20 text-xs font-bold uppercase">
               {post.category}
             </span>
             <span className="text-xs text-slate-400">•</span>
-            <span className="text-xs text-slate-500 font-semibold flex items-center gap-1">
+            <span className="text-xs text-[#5B6573] font-semibold flex items-center gap-1">
               <Clock size={12} />
               {post.readTime}
             </span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight leading-tight">
             {post.title}
           </h1>
 
           {/* Author Badge */}
-          <div className="flex items-center justify-between pt-2 border-t border-slate-100">
+          <div className="flex items-center justify-between pt-2 border-t border-[#D9E0E8]">
             <Link
               href="/authors/rehvo-editorial"
               className="flex items-center gap-3 hover:opacity-80 transition group"
@@ -128,24 +128,24 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 alt={post.author.name}
                 width={40}
                 height={40}
-                className="w-10 h-10 rounded-full object-cover border border-slate-200"
+                className="w-10 h-10 rounded-full object-cover border border-[#D9E0E8]"
               />
               <div>
-                <div className="text-xs font-bold text-[#031B2A] group-hover:text-[#0E8F73] transition flex items-center gap-1">
+                <div className="text-xs font-bold text-[#001741] group-hover:text-[#F97316] transition flex items-center gap-1">
                   <span>{post.author.name}</span>
-                  <span className="text-[10px] text-emerald-600 bg-emerald-50 px-1.5 py-0.2 rounded-full font-bold">Verified</span>
+                  <span className="text-[10px] text-[#F97316] bg-[#FFF7ED] px-1.5 py-0.2 rounded-full font-bold">Verified</span>
                 </div>
-                <div className="text-[11px] text-slate-400">{post.author.role}</div>
+                <div className="text-[11px] text-[#5B6573]">{post.author.role}</div>
               </div>
             </Link>
 
-            <div className="text-right text-[11px] text-slate-400">
+            <div className="text-right text-[11px] text-[#5B6573]">
               <span>Published: {new Date(post.publishDate).toLocaleDateString('en-IN', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
             </div>
           </div>
 
           {/* Featured Image */}
-          <div className="aspect-[16/9] w-full bg-slate-100 rounded-2xl overflow-hidden relative">
+          <div className="aspect-[16/9] w-full bg-[#F5F7FA] rounded-2xl overflow-hidden relative">
             <Image
               src={post.coverImage}
               alt={post.title}
@@ -157,7 +157,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
 
           {/* Article Body */}
-          <div className="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed pt-4 border-t border-slate-100">
+          <div className="space-y-4 text-[#182230] text-sm sm:text-base leading-relaxed pt-4 border-t border-[#D9E0E8]">
             {post.content.map((paragraph, idx) => (
               <p key={idx} className="leading-relaxed">
                 {paragraph}
@@ -167,8 +167,8 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
           {/* Related Locality Chips */}
           {post.relatedLocalities.length > 0 && (
-            <div className="pt-6 border-t border-slate-100 space-y-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
+            <div className="pt-6 border-t border-[#D9E0E8] space-y-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#5B6573]">
                 Related Mumbai Localities:
               </span>
               <div className="flex flex-wrap gap-2">
@@ -176,7 +176,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   <Link
                     key={slug}
                     href={`/mumbai/${slug}`}
-                    className="px-3 py-1 rounded-xl bg-slate-50 hover:bg-emerald-50 hover:text-[#0E8F73] border border-slate-200 text-xs font-bold text-slate-700 transition"
+                    className="px-3 py-1 rounded-xl bg-[#F5F7FA] hover:bg-[#FFF7ED] hover:text-[#F97316] border border-[#D9E0E8] text-xs font-bold text-[#182230] transition"
                   >
                     View flats in {slug.replace('-', ' ')} →
                   </Link>
@@ -188,18 +188,18 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
         {/* FAQs */}
         {post.faqs.length > 0 && (
-          <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
+          <section className="bg-white border border-[#D9E0E8] rounded-3xl p-6 sm:p-10 shadow-xs space-y-4">
             <div className="flex items-center gap-2">
-              <HelpCircle size={18} className="text-[#0E8F73]" />
-              <h2 className="text-lg font-black text-[#031B2A]">
+              <HelpCircle size={18} className="text-[#F97316]" />
+              <h2 className="text-lg font-black text-[#001741]">
                 Frequently Asked Questions
               </h2>
             </div>
-            <div className="space-y-3 divide-y divide-slate-100">
+            <div className="space-y-3 divide-y divide-[#D9E0E8]">
               {post.faqs.map((faq, idx) => (
                 <div key={idx} className="pt-3 first:pt-0 space-y-1">
-                  <h3 className="text-xs font-bold text-[#031B2A]">{faq.question}</h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">{faq.answer}</p>
+                  <h3 className="text-xs font-bold text-[#001741]">{faq.question}</h3>
+                  <p className="text-xs text-[#5B6573] leading-relaxed">{faq.answer}</p>
                 </div>
               ))}
             </div>

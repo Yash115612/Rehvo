@@ -44,10 +44,10 @@ function LoginForm() {
       <div className="max-w-md w-full mx-auto space-y-6">
         {/* Header */}
         <div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#031B2A] tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#182230] tracking-tight">
             Welcome to REHVO
           </h1>
-          <p className="mt-2 text-xs sm:text-sm text-slate-500 font-medium">
+          <p className="mt-2 text-xs sm:text-sm text-[#5B6573] font-medium">
             Sign in to manage your listings, chat with verified owners, and access your profile.
           </p>
         </div>
@@ -67,18 +67,26 @@ function LoginForm() {
           actionText="Continue with Google"
         />
 
+        {/* Don't have an account */}
+        <div className="text-center text-xs text-[#5B6573]">
+          Don&apos;t have an account?{' '}
+          <Link href="/signup" className="font-bold text-[#F97316] hover:underline">
+            Sign Up →
+          </Link>
+        </div>
+
         {/* Mobile App Download Card */}
-        <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-left space-y-2">
-          <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+        <div className="p-4 rounded-2xl bg-[#F5F7FA] border border-[#D9E0E8] text-left space-y-2">
+          <div className="flex items-center gap-2 text-xs font-bold text-[#182230]">
             <Smartphone className="w-4 h-4 text-[#F97316]" />
             <span>Prefer the mobile experience?</span>
           </div>
-          <p className="text-[12px] text-slate-500 leading-normal">
+          <p className="text-[12px] text-[#5B6573] leading-normal">
             Download the REHVO mobile app for iOS and Android to explore verified rentals, schedule visits, and chat directly.
           </p>
           <Link
             href="/download"
-            className="inline-flex text-xs font-bold text-[#0F766E] hover:underline pt-1"
+            className="inline-flex text-xs font-bold text-[#F97316] hover:underline pt-1"
           >
             Get REHVO Mobile App →
           </Link>

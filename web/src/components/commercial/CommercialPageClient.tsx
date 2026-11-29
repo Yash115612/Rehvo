@@ -146,7 +146,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <span className="truncate">Verified Listing &bull; Direct Corporate Landlords</span>
             </div>
 
-            <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+            <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight leading-tight">
               Grade-A Commercial Offices &amp; Retail in Mumbai
             </h1>
 
@@ -164,13 +164,13 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search business district (BKC, Lower Parel, MIDC)..."
-                className="w-full bg-transparent px-2.5 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#031B2A] placeholder:text-[#94A3B8] focus:outline-none truncate"
+                className="w-full bg-transparent px-2.5 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#001741] placeholder:text-[#94A3B8] focus:outline-none truncate"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="p-1.5 text-xs text-[#64748B] hover:text-[#031B2A] mr-1 cursor-pointer shrink-0"
+                  className="p-1.5 text-xs text-[#64748B] hover:text-[#001741] mr-1 cursor-pointer shrink-0"
                 >
                   Clear
                 </button>
@@ -189,8 +189,8 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                   onClick={() => setSelectedCategory(tab.id)}
                   className={`inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-bold transition-all cursor-pointer ${
                     selectedCategory === tab.id
-                      ? 'bg-[#031B2A] text-white shadow-sm'
-                      : 'bg-white text-[#031B2A] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
+                      ? 'bg-[#001741] text-white shadow-sm'
+                      : 'bg-white text-[#001741] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                   }`}
                 >
                   <Icon className="w-3.5 h-3.5" />
@@ -211,7 +211,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.4]" />
               </div>
               <div className="min-w-0">
-                <div className="text-[11px] sm:text-xs font-black text-[#031B2A] truncate">Verified Marketplace</div>
+                <div className="text-[11px] sm:text-xs font-black text-[#001741] truncate">Verified Marketplace</div>
                 <div className="text-[9px] sm:text-[10px] text-[#64748B] font-semibold truncate">Save lease commission</div>
               </div>
             </div>
@@ -221,7 +221,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 <Building2 className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">Grade-A Towers</div>
+                <div className="text-xs font-black text-[#001741]">Grade-A Towers</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">100% DG backup &amp; OC verified</div>
               </div>
             </div>
@@ -231,7 +231,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 <Clock className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">Fit-Out Period</div>
+                <div className="text-xs font-black text-[#001741]">Fit-Out Period</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">Rent-free customization days</div>
               </div>
             </div>
@@ -241,7 +241,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 <CheckCircle2 className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">Direct Landlords</div>
+                <div className="text-xs font-black text-[#001741]">Direct Landlords</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">Transparent RERA contracts</div>
               </div>
             </div>
@@ -263,7 +263,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
                 className={`text-xs font-bold px-3 py-1.5 rounded-full shrink-0 transition cursor-pointer ${
                   selectedHub === hub
                     ? 'bg-[#2563EB] text-white shadow-2xs'
-                    : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#031B2A] border border-[#E2E8F0]'
+                    : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#001741] border border-[#E2E8F0]'
                 }`}
               >
                 {hub}
@@ -306,7 +306,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
             </div>
 
             <div className="text-xs font-bold text-[#64748B]">
-              Showing <span className="text-[#031B2A] font-black">{filteredProperties.length}</span> Verified Commercial Spaces
+              Showing <span className="text-[#001741] font-black">{filteredProperties.length}</span> Verified Commercial Spaces
             </div>
           </div>
         </div>
@@ -325,7 +325,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
             <div className="w-14 h-14 rounded-2xl bg-[#EEF2FF] text-[#2563EB] flex items-center justify-center mx-auto">
               <Building2 className="w-7 h-7" />
             </div>
-            <h3 className="text-lg font-black text-[#031B2A]">No commercial properties matched these filters</h3>
+            <h3 className="text-lg font-black text-[#001741]">No commercial properties matched these filters</h3>
             <p className="text-xs text-[#64748B]">
               Try selecting all business hubs or changing your carpet area requirements to explore more spaces.
             </p>
@@ -350,7 +350,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
       <section className="bg-white border-t border-[#E2E8F0] py-12 sm:py-16">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Mumbai&apos;s Premier Commercial Business Districts
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B]">
@@ -367,7 +367,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <p className="text-xs text-[#64748B] leading-relaxed">
                 India’s marquee financial district. Home to Fortune 500 HQs, consulates, five-star hotels, and Metro Line 3 connectivity.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Rent: ₹180 - ₹350 / sq.ft</div>
+              <div className="text-[11px] font-bold text-[#001741]">Rent: ₹180 - ₹350 / sq.ft</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -378,7 +378,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <p className="text-xs text-[#64748B] leading-relaxed">
                 The thriving central business and media district. Modern office skyscrapers alongside luxury retail and lifestyle clubs.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Rent: ₹140 - ₹280 / sq.ft</div>
+              <div className="text-[11px] font-bold text-[#001741]">Rent: ₹140 - ₹280 / sq.ft</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -389,7 +389,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Mumbai’s major IT and logistics core. Seamless connectivity to Chhatrapati Shivaji Airport, Western &amp; Eastern Express Highways.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Rent: ₹85 - ₹160 / sq.ft</div>
+              <div className="text-[11px] font-bold text-[#001741]">Rent: ₹85 - ₹160 / sq.ft</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -400,7 +400,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Hiranandani Business Park tech towers, high density of venture-backed startups, and scenic lakeside corporate residences.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Rent: ₹95 - ₹175 / sq.ft</div>
+              <div className="text-[11px] font-bold text-[#001741]">Rent: ₹95 - ₹175 / sq.ft</div>
             </div>
           </div>
         </div>
@@ -409,7 +409,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
       {/* 06: COMMERCIAL LEASING FAQS */}
       <section className="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-6">
         <div className="text-center space-y-2">
-          <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
             Commercial Leasing FAQs
           </h2>
           <p className="text-xs sm:text-sm text-[#64748B]">
@@ -426,7 +426,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
               <button
                 type="button"
                 onClick={() => setExpandedFaq(expandedFaq === index ? null : index)}
-                className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#031B2A] cursor-pointer"
+                className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#001741] cursor-pointer"
               >
                 <span>{faq.q}</span>
                 <ChevronDown
@@ -446,7 +446,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
       </section>
 
       {/* 07: COMMERCIAL LEASING ADVISORY CTA */}
-      <section className="bg-gradient-to-r from-[#031B2A] via-[#0F766E] to-[#064E3B] text-white py-12 px-4 sm:px-6">
+      <section className="bg-gradient-to-r from-[#001741] via-[#0F766E] to-[#064E3B] text-white py-12 px-4 sm:px-6">
         <div className="max-w-[1100px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="space-y-2 max-w-xl">
             <div className="text-xs font-black text-[#99F6E4] uppercase tracking-wider">
@@ -463,7 +463,7 @@ export const CommercialPageClient: React.FC<CommercialPageClientProps> = ({ init
           <button
             type="button"
             onClick={() => setDownloadModalOpen(true)}
-            className="px-6 py-3.5 rounded-full bg-white text-[#031B2A] hover:bg-[#CCFBF1] font-black text-xs sm:text-sm shadow-md transition hover:scale-105 cursor-pointer shrink-0"
+            className="px-6 py-3.5 rounded-full bg-white text-[#001741] hover:bg-[#CCFBF1] font-black text-xs sm:text-sm shadow-md transition hover:scale-105 cursor-pointer shrink-0"
           >
             Open Lease Desk in App ↗
           </button>

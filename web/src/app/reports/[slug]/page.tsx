@@ -100,41 +100,41 @@ export default function ReportDetailPage({ params }: Props) {
       />
 
       {/* Top Breadcrumb Header */}
-      <div className="bg-white border-b border-slate-200/80">
+      <div className="bg-white border-b border-[#D9E0E8]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-6">
           <Breadcrumbs items={breadcrumbs} className="mb-3" />
           <Link
             href="/reports"
-            className="inline-flex items-center gap-2 text-xs font-bold text-slate-500 hover:text-[#0E8F73] transition-colors mb-4"
+            className="inline-flex items-center gap-2 text-xs font-bold text-[#5B6573] hover:text-[#F97316] transition-colors mb-4"
           >
             <ArrowLeft className="w-4 h-4" />
             Back to all research reports
           </Link>
 
           <div className="flex items-center gap-2">
-            <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-50 text-[#0E8F73] border border-emerald-100">
+            <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#FFF7ED] text-[#F97316] border border-[#F97316]/20">
               {report.category}
             </span>
             <span className="text-xs text-slate-400">•</span>
-            <span className="text-xs text-slate-500 inline-flex items-center gap-1">
+            <span className="text-xs text-[#5B6573] inline-flex items-center gap-1">
               <Calendar className="w-3.5 h-3.5" />
               {report.publishDate}
             </span>
             <span className="text-xs text-slate-400">•</span>
-            <span className="text-xs text-slate-500 inline-flex items-center gap-1">
+            <span className="text-xs text-[#5B6573] inline-flex items-center gap-1">
               <Clock className="w-3.5 h-3.5" />
               {report.readTime}
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight mt-4 mb-4 leading-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight mt-4 mb-4 leading-tight">
             {report.title}
           </h1>
-          <p className="text-lg text-slate-600 leading-relaxed font-normal">
+          <p className="text-lg text-[#5B6573] leading-relaxed font-normal">
             {report.subtitle}
           </p>
 
-          <div className="mt-6 pt-6 border-t border-slate-100 flex items-center justify-between">
+          <div className="mt-6 pt-6 border-t border-[#D9E0E8] flex items-center justify-between">
             <Link
               href="/authors/rehvo-editorial"
               className="flex items-center gap-3 hover:opacity-85 transition group"
@@ -145,14 +145,14 @@ export default function ReportDetailPage({ params }: Props) {
                 alt={report.author.name}
                 width={44}
                 height={44}
-                className="w-11 h-11 rounded-full object-cover border border-slate-200"
+                className="w-11 h-11 rounded-full object-cover border border-[#D9E0E8]"
               />
               <div>
-                <p className="text-sm font-bold text-[#031B2A] group-hover:text-[#0E8F73] transition flex items-center gap-1.5">
+                <p className="text-sm font-bold text-[#001741] group-hover:text-[#F97316] transition flex items-center gap-1.5">
                   <span>{report.author.name}</span>
-                  <span className="text-[10px] text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full font-bold">Verified</span>
+                  <span className="text-[10px] text-[#F97316] bg-[#FFF7ED] px-2 py-0.5 rounded-full font-bold">Verified</span>
                 </p>
-                <p className="text-xs text-slate-500">{report.author.role}</p>
+                <p className="text-xs text-[#5B6573]">{report.author.role}</p>
               </div>
             </Link>
           </div>
@@ -169,7 +169,7 @@ export default function ReportDetailPage({ params }: Props) {
               className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm"
             >
               <span className="text-xs text-slate-500 font-semibold block mb-1">{m.label}</span>
-              <span className="text-2xl font-black text-[#031B2A] tracking-tight block">
+              <span className="text-2xl font-black text-[#001741] tracking-tight block">
                 {m.value}
               </span>
               <span className="text-[11px] font-bold text-emerald-600 inline-flex items-center gap-1 mt-1">
@@ -194,7 +194,7 @@ export default function ReportDetailPage({ params }: Props) {
         <div className="space-y-10 mb-12">
           {report.contentSections.map((sec, idx) => (
             <section key={idx} className="space-y-4">
-              <h2 className="text-2xl font-black text-[#031B2A] tracking-tight">
+              <h2 className="text-2xl font-black text-[#001741] tracking-tight">
                 {sec.heading}
               </h2>
               <p className="text-base text-slate-700 leading-relaxed">
@@ -212,7 +212,7 @@ export default function ReportDetailPage({ params }: Props) {
         {/* Data Table */}
         {report.tableData && (
           <div className="mb-12">
-            <h3 className="text-xl font-black text-[#031B2A] mb-4">
+            <h3 className="text-xl font-black text-[#001741] mb-4">
               Micromarket Rental Benchmark Matrix
             </h3>
             <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -243,15 +243,15 @@ export default function ReportDetailPage({ params }: Props) {
         )}
 
         {/* Key Takeaways */}
-        <div className="bg-white border border-slate-200 p-8 rounded-3xl mb-12 shadow-sm">
-          <h3 className="text-lg font-black text-[#031B2A] mb-4 flex items-center gap-2">
-            <CheckCircle2 className="w-5 h-5 text-[#0E8F73]" />
+        <div className="bg-white border border-[#D9E0E8] p-8 rounded-3xl mb-12 shadow-sm">
+          <h3 className="text-lg font-black text-[#001741] mb-4 flex items-center gap-2">
+            <CheckCircle2 className="w-5 h-5 text-[#F97316]" />
             Key Research Takeaways
           </h3>
           <ul className="space-y-3">
             {report.keyTakeaways.map((takeaway, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-sm text-slate-700">
-                <span className="w-2 h-2 rounded-full bg-[#0E8F73] mt-2 shrink-0" />
+              <li key={idx} className="flex items-start gap-3 text-sm text-[#182230]">
+                <span className="w-2 h-2 rounded-full bg-[#F97316] mt-2 shrink-0" />
                 <span>{takeaway}</span>
               </li>
             ))}
@@ -260,8 +260,8 @@ export default function ReportDetailPage({ params }: Props) {
 
         {/* Related Localities */}
         {report.relatedLocalities.length > 0 && (
-          <div className="pt-8 border-t border-slate-200">
-            <h3 className="text-lg font-black text-[#031B2A] mb-4">
+          <div className="pt-8 border-t border-[#D9E0E8]">
+            <h3 className="text-lg font-black text-[#001741] mb-4">
               Explore Verified Properties in These Micromarkets
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
@@ -272,15 +272,15 @@ export default function ReportDetailPage({ params }: Props) {
                   <Link
                     key={locSlug}
                     href={`/${loc.citySlug}/${loc.slug}`}
-                    className="p-4 rounded-2xl bg-white border border-slate-200/80 hover:border-emerald-500 hover:shadow-md transition-all group flex items-center justify-between"
+                    className="p-4 rounded-2xl bg-white border border-[#D9E0E8] hover:border-[#F97316] hover:shadow-md transition-all group flex items-center justify-between"
                   >
                     <div>
-                      <h4 className="text-sm font-black text-[#031B2A] group-hover:text-[#0E8F73] transition-colors">
+                      <h4 className="text-sm font-black text-[#001741] group-hover:text-[#F97316] transition-colors">
                         {loc.name}
                       </h4>
-                      <p className="text-xs text-slate-500">Avg 2BHK: ₹{loc.avgRent2BHK.toLocaleString('en-IN')}</p>
+                      <p className="text-xs text-[#5B6573]">Avg 2BHK: ₹{loc.avgRent2BHK.toLocaleString('en-IN')}</p>
                     </div>
-                    <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-[#0E8F73] transition-colors" />
+                    <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-[#F97316] transition-colors" />
                   </Link>
                 );
               })}

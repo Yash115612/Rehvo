@@ -25,7 +25,7 @@ export const FeaturedListingsSection: React.FC<FeaturedListingsSectionProps> = (
             <span className="text-[11px] font-black uppercase tracking-widest text-[#0F766E] block mb-1">
               FEATURED LISTINGS
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#001741] tracking-tight">
               Handpicked properties for you
             </h2>
             <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-1">
@@ -35,7 +35,7 @@ export const FeaturedListingsSection: React.FC<FeaturedListingsSectionProps> = (
 
           <Link
             href="/rent"
-            className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-[#031B2A] hover:text-[#0F766E] transition-colors whitespace-nowrap self-start sm:self-auto"
+            className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-[#001741] hover:text-[#0F766E] transition-colors whitespace-nowrap self-start sm:self-auto"
           >
             <span>View all listings</span>
             <ArrowRight className="w-4 h-4" />
@@ -54,7 +54,7 @@ export const FeaturedListingsSection: React.FC<FeaturedListingsSectionProps> = (
             <div className="w-14 h-14 rounded-2xl bg-[#CCFBF1] flex items-center justify-center text-[#0F766E] mx-auto mb-4">
               <ShieldCheck className="w-7 h-7" />
             </div>
-            <h3 className="text-lg sm:text-xl font-extrabold text-[#031B2A]">
+            <h3 className="text-lg sm:text-xl font-extrabold text-[#001741]">
               Verified Marketplace Direct Listings in Mumbai
             </h3>
             <p className="text-xs sm:text-sm text-[#64748B] max-w-md mx-auto mt-2 leading-relaxed font-medium">
@@ -69,7 +69,7 @@ export const FeaturedListingsSection: React.FC<FeaturedListingsSectionProps> = (
               </Link>
               <Link
                 href="/rent"
-                className="bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#031B2A] text-xs font-bold px-6 py-3 rounded-xl transition"
+                className="bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#001741] text-xs font-bold px-6 py-3 rounded-xl transition"
               >
                 Browse All Areas
               </Link>

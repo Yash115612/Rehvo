@@ -16,7 +16,7 @@ export const CitiesLiveSection: React.FC = () => {
               <MapPin className="w-3.5 h-3.5" />
               <span>DESTINATION DISCOVERY</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight">
               Explore popular locations
             </h2>
             <p className="text-sm sm:text-base font-medium text-[#64748B] mt-2 max-w-xl">
@@ -26,7 +26,7 @@ export const CitiesLiveSection: React.FC = () => {
 
           <Link
             href="/localities"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#4C7A86] hover:text-[#031B2A] group"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-[#4C7A86] hover:text-[#001741] group"
           >
             <span>Explore all neighbourhoods</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -38,7 +38,7 @@ export const CitiesLiveSection: React.FC = () => {
           {/* 1. Large Spotlight Location: Mumbai */}
           <Link
             href="/localities"
-            className="lg:col-span-7 group relative min-h-[420px] rounded-[28px] overflow-hidden bg-[#031B2A] shadow-md hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-6 sm:p-8 border border-[#E2E8F0]"
+            className="lg:col-span-7 group relative min-h-[420px] rounded-[28px] overflow-hidden bg-[#001741] shadow-md hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-6 sm:p-8 border border-[#E2E8F0]"
           >
             <RehvoImage
               src="https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop&q=80"
@@ -48,7 +48,7 @@ export const CitiesLiveSection: React.FC = () => {
               className="object-cover group-hover:scale-105 transition-transform duration-700 opacity-75"
               sizes="(max-width: 1024px) 100vw, 60vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/95 via-[#031B2A]/40 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/95 via-[#001741]/40 to-transparent pointer-events-none" />
 
             {/* Top Status */}
             <div className="relative z-10 flex items-center justify-between">
@@ -106,7 +106,7 @@ export const CitiesLiveSection: React.FC = () => {
             {/* 2. Thane */}
             <Link
               href="/mumbai/thane-west"
-              className="group relative rounded-[24px] overflow-hidden bg-[#031B2A] shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-5 sm:p-6 border border-[#E2E8F0] flex-1 min-h-[190px]"
+              className="group relative rounded-[24px] overflow-hidden bg-[#001741] shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-5 sm:p-6 border border-[#E2E8F0] flex-1 min-h-[190px]"
             >
               <RehvoImage
                 src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&auto=format&fit=crop&q=80"
@@ -116,7 +116,7 @@ export const CitiesLiveSection: React.FC = () => {
                 className="object-cover group-hover:scale-105 transition-transform duration-700 opacity-70"
                 sizes="(max-width: 1024px) 100vw, 40vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/90 via-[#031B2A]/30 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/90 via-[#001741]/30 to-transparent pointer-events-none" />
 
               <div className="relative z-10 flex items-center justify-between">
                 <span className="bg-white/20 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">
@@ -141,7 +141,7 @@ export const CitiesLiveSection: React.FC = () => {
             {/* 3. Navi Mumbai */}
             <Link
               href="/mumbai/vashi"
-              className="group relative rounded-[24px] overflow-hidden bg-[#031B2A] shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-5 sm:p-6 border border-[#E2E8F0] flex-1 min-h-[190px]"
+              className="group relative rounded-[24px] overflow-hidden bg-[#001741] shadow-sm hover:shadow-card-hover transition-all duration-300 flex flex-col justify-between p-5 sm:p-6 border border-[#E2E8F0] flex-1 min-h-[190px]"
             >
               <RehvoImage
                 src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&auto=format&fit=crop&q=80"
@@ -151,7 +151,7 @@ export const CitiesLiveSection: React.FC = () => {
                 className="object-cover group-hover:scale-105 transition-transform duration-700 opacity-70"
                 sizes="(max-width: 1024px) 100vw, 40vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/90 via-[#031B2A]/30 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/90 via-[#001741]/30 to-transparent pointer-events-none" />
 
               <div className="relative z-10 flex items-center justify-between">
                 <span className="bg-white/20 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">

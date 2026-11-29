@@ -101,7 +101,7 @@ export default function SocietyServicesPage() {
   const faqSchema = generateFAQSchema(SOCIETY_FAQS);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] py-8 sm:py-12">
+    <div className="min-h-screen bg-[#F5F7FA] text-[#182230] py-8 sm:py-12">
       <JsonLd data={orgSchema} />
       <JsonLd data={breadcrumbSchema} />
       <JsonLd data={faqSchema} />
@@ -111,27 +111,27 @@ export default function SocietyServicesPage() {
 
         {/* Hero Section */}
         <div className="text-center max-w-3xl mx-auto my-8 sm:my-12 space-y-4">
-          <div className="inline-flex items-center gap-2 bg-[#CCFBF1] text-[#064E3B] px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider max-w-full truncate">
-            <Building2 className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-[#0F766E] shrink-0" />
+          <div className="inline-flex items-center gap-2 bg-[#FFF7ED] text-[#F97316] border border-[#FED7AA] px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider max-w-full truncate">
+            <Building2 className="w-3.5 sm:w-4 h-3.5 sm:h-4 text-[#F97316] shrink-0" />
             <span className="truncate">GATED COMMUNITY &amp; RWA OPERATING SYSTEM</span>
           </div>
 
-          <h1 className="text-2xl xs:text-3xl sm:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h1 className="text-2xl xs:text-3xl sm:text-5xl font-black text-[#182230] tracking-tight leading-tight">
             Smart Society Management <br className="hidden sm:inline" />
             for Apartments &amp; RWAs
           </h1>
 
-          <p className="text-xs sm:text-base text-[#64748B] max-w-2xl mx-auto font-medium leading-relaxed">
+          <p className="text-xs sm:text-base text-[#5B6573] max-w-2xl mx-auto font-medium leading-relaxed">
             REHVO Society replaces outdated gate registers and unorganized WhatsApp groups with an integrated operating system for residents, security guards, and managing committees across Mumbai.
           </p>
 
           <div className="pt-2 sm:pt-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
             <Link
               href="/contact?subject=society_demo"
-              className="h-11 sm:h-12 px-6 sm:px-8 rounded-full bg-[#0F766E] hover:bg-[#064E3B] text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2 shadow-xs transition"
+              className="h-11 sm:h-12 px-6 sm:px-8 rounded-xl bg-[#001741] hover:bg-[#0B1F3A] text-white text-xs sm:text-sm font-black flex items-center justify-center gap-2 shadow-sm transition"
             >
               <span>Book a Free Society Demo</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 text-[#F97316]" />
             </Link>
           </div>
         </div>
@@ -143,20 +143,20 @@ export default function SocietyServicesPage() {
             return (
               <div
                 key={idx}
-                className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-7 border border-[#E2E8F0] shadow-card hover:shadow-card-hover hover:border-[#0F766E]/30 transition-all duration-300 flex flex-col justify-between space-y-4"
+                className="bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-7 border border-[#D9E0E8] shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between space-y-4"
               >
                 <div className="space-y-3">
-                  <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center">
+                  <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFF7ED] text-[#F97316] flex items-center justify-center">
                     <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                   </div>
-                  <h3 className="text-sm sm:text-base font-black text-[#031B2A]">{feat.title}</h3>
-                  <p className="text-xs text-[#64748B] leading-relaxed font-medium">{feat.desc}</p>
+                  <h3 className="text-sm sm:text-base font-black text-[#182230]">{feat.title}</h3>
+                  <p className="text-xs text-[#5B6573] leading-relaxed font-medium">{feat.desc}</p>
                 </div>
 
-                <div className="pt-2 border-t border-slate-100 space-y-1.5">
+                <div className="pt-2 border-t border-[#D9E0E8] space-y-1.5">
                   {feat.points.map((pt, pIdx) => (
-                    <div key={pIdx} className="flex items-center gap-2 text-[11px] text-slate-600 font-semibold">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#10B981] shrink-0" />
+                    <div key={pIdx} className="flex items-center gap-2 text-[11px] text-[#5B6573] font-semibold">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                       <span>{pt}</span>
                     </div>
                   ))}
@@ -192,7 +192,7 @@ export default function SocietyServicesPage() {
 
         {/* Society FAQs */}
         <div className="mb-14 sm:mb-16 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200">
-          <h2 className="text-xl sm:text-2xl font-black text-[#031B2A] mb-6">
+          <h2 className="text-xl sm:text-2xl font-black text-[#001741] mb-6">
             Frequently Asked Questions about REHVO Society
           </h2>
           <div className="space-y-4">

@@ -198,7 +198,7 @@ export const ExploreRehvo: React.FC = () => {
               <Sparkles className="w-3.5 h-3.5" />
               <span>EXPLORE REHVO</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight">
               Find the right experience for you.
             </h2>
             <p className="text-sm sm:text-base font-medium text-[#64748B] mt-2 max-w-xl">
@@ -212,7 +212,7 @@ export const ExploreRehvo: React.FC = () => {
               type="button"
               onClick={() => handleScroll('left')}
               aria-label="Previous Category"
-              className="w-10 h-10 rounded-full bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-[#F1F5F9] text-[#031B2A] flex items-center justify-center transition shadow-2xs active:scale-95"
+              className="w-10 h-10 rounded-full bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-[#F1F5F9] text-[#001741] flex items-center justify-center transition shadow-2xs active:scale-95"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -220,7 +220,7 @@ export const ExploreRehvo: React.FC = () => {
               type="button"
               onClick={() => handleScroll('right')}
               aria-label="Next Category"
-              className="w-10 h-10 rounded-full bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-[#F1F5F9] text-[#031B2A] flex items-center justify-center transition shadow-2xs active:scale-95"
+              className="w-10 h-10 rounded-full bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-[#F1F5F9] text-[#001741] flex items-center justify-center transition shadow-2xs active:scale-95"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -265,7 +265,7 @@ export const ExploreRehvo: React.FC = () => {
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 640px) 290px, 380px"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/40 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/40 via-transparent to-transparent pointer-events-none" />
 
                   {/* Category Pill Tag */}
                   <div className="absolute top-3.5 left-3.5 z-10">
@@ -279,7 +279,7 @@ export const ExploreRehvo: React.FC = () => {
                 {/* Card Bottom: Content & CTA */}
                 <div className="p-5 sm:p-6 flex flex-col justify-between flex-1">
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight group-hover:text-[#0F766E] transition-colors line-clamp-1">
+                    <h3 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight group-hover:text-[#0F766E] transition-colors line-clamp-1">
                       {cat.title}
                     </h3>
                     <p className="text-xs sm:text-sm text-[#64748B] font-medium leading-relaxed mt-1.5 line-clamp-2">
@@ -288,7 +288,7 @@ export const ExploreRehvo: React.FC = () => {
                   </div>
 
                   {/* Action Link Row */}
-                  <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-black text-[#031B2A] group-hover:text-[#0F766E] transition-colors">
+                  <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-black text-[#001741] group-hover:text-[#0F766E] transition-colors">
                     <span>{cat.cta}</span>
                     <div
                       className="w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 group-hover:translate-x-1"

@@ -342,7 +342,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mt-2">
             <div>
               <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
-                <h1 className="text-xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+                <h1 className="text-xl sm:text-3xl font-black text-[#001741] tracking-tight">
                   {searchQuery ? `Verified Rentals in ${searchQuery}` : 'All Verified Rentals in Mumbai'}
                 </h1>
                 <span className="bg-[#CCFBF1] text-[#064E3B] text-[10px] sm:text-xs font-black px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full shadow-2xs">
@@ -371,7 +371,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder='Search locality or landmark (e.g. Bandra West, BKC)...'
-              className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#031B2A] placeholder:text-[#64748B] focus:outline-none truncate py-1"
+              className="w-full bg-transparent text-xs sm:text-sm font-bold text-[#001741] placeholder:text-[#64748B] focus:outline-none truncate py-1"
             />
 
             {searchQuery && (
@@ -404,7 +404,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               type="button"
               onClick={() => setVoiceModalOpen(true)}
               title="Voice AI Search"
-              className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#F1F5F9] hover:bg-[#CCFBF1] text-[#031B2A] hover:text-[#0F766E] flex items-center justify-center transition shrink-0 cursor-pointer shadow-2xs"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#F1F5F9] hover:bg-[#CCFBF1] text-[#001741] hover:text-[#0F766E] flex items-center justify-center transition shrink-0 cursor-pointer shadow-2xs"
             >
               <Mic className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
             </button>
@@ -444,7 +444,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                   className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border ${
                     active
                       ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                      : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0] hover:bg-slate-50'
+                      : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0] hover:bg-slate-50'
                   }`}
                 >
                   {bhk}
@@ -459,7 +459,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 selectedPriceIdx !== 0
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0] hover:bg-slate-50'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0] hover:bg-slate-50'
               }`}
             >
               <span>{BUDGET_RANGES[selectedPriceIdx].label}</span>
@@ -477,7 +477,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border ${
                 selectedCategory === 'residential'
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0] hover:bg-slate-50'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0] hover:bg-slate-50'
               }`}
             >
               Residential
@@ -493,7 +493,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border ${
                 selectedCategory === 'commercial'
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0] hover:bg-slate-50'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0] hover:bg-slate-50'
               }`}
             >
               Commercial
@@ -506,7 +506,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 nearMetroOnly
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0] hover:bg-slate-50'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0] hover:bg-slate-50'
               }`}
             >
               <span>🚆 Near Metro</span>
@@ -520,7 +520,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 verifiedOnly
                   ? 'bg-[#CCFBF1] text-[#064E3B] border-[#0F766E]/40 font-extrabold'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
               }`}
             >
               <span>✨ Verified Listing</span>
@@ -534,7 +534,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 zeroDepositOnly
                   ? 'bg-[#FEF3C7] text-[#92400E] border-[#D97706]/40 font-extrabold'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
               }`}
             >
               <span>⚡ 0 Deposit</span>
@@ -548,7 +548,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 petFriendlyOnly
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
               }`}
             >
               <span>🐾 Pet Friendly</span>
@@ -562,7 +562,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition shadow-2xs cursor-pointer border flex items-center gap-1.5 ${
                 highAiMatchOnly
                   ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                  : 'bg-white text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                  : 'bg-white text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
               }`}
             >
               <span>⚡ AI Match 95%+</span>
@@ -573,7 +573,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
             <button
               type="button"
               onClick={() => setMobileDrawerOpen(true)}
-              className="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-2xs cursor-pointer border bg-white hover:bg-slate-50 text-[#031B2A] border-[#E2E8F0] flex items-center gap-1.5"
+              className="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-black transition shadow-2xs cursor-pointer border bg-white hover:bg-slate-50 text-[#001741] border-[#E2E8F0] flex items-center gap-1.5"
             >
               <SlidersHorizontal className="w-3.5 h-3.5 text-[#0F766E]" />
               <span>More Filters</span>
@@ -611,7 +611,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
            ===================================================================== */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3 mb-4 sm:mb-6 pt-2 border-t border-[#E2E8F0]">
           <div className="flex items-center justify-between sm:justify-start gap-2">
-            <span className="text-xs sm:text-sm font-black text-[#031B2A]">
+            <span className="text-xs sm:text-sm font-black text-[#001741]">
               Showing {filteredProperties.length} Properties
             </span>
             {activeFiltersCount > 0 && (
@@ -635,7 +635,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                 className={`inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs transition cursor-pointer ${
                   viewMode === 'list'
                     ? 'bg-white text-[#0F766E] font-black shadow-xs'
-                    : 'text-[#64748B] hover:text-[#031B2A] font-bold'
+                    : 'text-[#64748B] hover:text-[#001741] font-bold'
                 }`}
               >
                 <Grid className="w-3.5 h-3.5" />
@@ -648,7 +648,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                 className={`inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs transition cursor-pointer ${
                   viewMode === 'map'
                     ? 'bg-white text-[#0F766E] font-black shadow-xs'
-                    : 'text-[#64748B] hover:text-[#031B2A] font-bold'
+                    : 'text-[#64748B] hover:text-[#001741] font-bold'
                 }`}
               >
                 <MapIcon className="w-3.5 h-3.5" />
@@ -661,7 +661,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="h-8 sm:h-9 pl-2.5 sm:pl-3 pr-7 sm:pr-8 rounded-full bg-white border border-[#E2E8F0] text-[11px] sm:text-xs font-bold text-[#031B2A] shadow-2xs focus:outline-none focus:border-[#0F766E] cursor-pointer appearance-none"
+                className="h-8 sm:h-9 pl-2.5 sm:pl-3 pr-7 sm:pr-8 rounded-full bg-white border border-[#E2E8F0] text-[11px] sm:text-xs font-bold text-[#001741] shadow-2xs focus:outline-none focus:border-[#0F766E] cursor-pointer appearance-none"
               >
                 <option value="newest">Newest Listed</option>
                 <option value="price_asc">Price: Low to High</option>
@@ -686,7 +686,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               <div className="flex items-center justify-between pb-3 border-b border-[#E2E8F0]">
                 <div className="flex items-center gap-2">
                   <SlidersHorizontal className="w-4 h-4 text-[#0F766E]" />
-                  <span className="text-sm font-black text-[#031B2A]">Filters</span>
+                  <span className="text-sm font-black text-[#001741]">Filters</span>
                 </div>
                 {activeFiltersCount > 0 && (
                   <button
@@ -702,7 +702,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               {/* 1. Budget Range Slider */}
               <div className="space-y-2">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="font-extrabold text-[#031B2A]">Max Monthly Rent</span>
+                  <span className="font-extrabold text-[#001741]">Max Monthly Rent</span>
                   <span className="font-black text-[#0F766E]">
                     {priceRange >= 150000 ? '₹1,50,000+' : `₹${priceRange.toLocaleString('en-IN')}`}
                   </span>
@@ -728,7 +728,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* 2. BHK Configuration */}
               <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
-                <span className="text-xs font-extrabold text-[#031B2A] block">BHK Layout</span>
+                <span className="text-xs font-extrabold text-[#001741] block">BHK Layout</span>
                 <div className="grid grid-cols-3 gap-1.5">
                   {BHK_OPTIONS.map((bhk) => (
                     <button
@@ -738,7 +738,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                       className={`py-1.5 px-2 rounded-xl text-xs font-bold text-center transition cursor-pointer border ${
                         selectedBhk === bhk
                           ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
                       }`}
                     >
                       {bhk}
@@ -749,7 +749,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* 3. Security Deposit Filter */}
               <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
-                <span className="text-xs font-extrabold text-[#031B2A] block">Security Deposit</span>
+                <span className="text-xs font-extrabold text-[#001741] block">Security Deposit</span>
                 <div className="space-y-1.5 text-xs font-medium">
                   <label className="flex items-center gap-2 cursor-pointer">
                     <input
@@ -776,7 +776,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* 4. Furnishing Status */}
               <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
-                <span className="text-xs font-extrabold text-[#031B2A] block">Furnishing</span>
+                <span className="text-xs font-extrabold text-[#001741] block">Furnishing</span>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
                     { id: 'all', label: 'All' },
@@ -791,7 +791,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                       className={`py-1.5 px-2 rounded-xl text-xs font-bold text-center transition cursor-pointer border ${
                         selectedFurnishing === f.id
                           ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
                       }`}
                     >
                       {f.label}
@@ -802,7 +802,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* 5. Key Amenities Checklist */}
               <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
-                <span className="text-xs font-extrabold text-[#031B2A] block">Amenities</span>
+                <span className="text-xs font-extrabold text-[#001741] block">Amenities</span>
                 <div className="space-y-1.5">
                   {AMENITY_OPTIONS.map((amenity) => {
                     const checked = selectedAmenities.includes(amenity.id);
@@ -828,7 +828,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* 6. Tenant Preference */}
               <div className="space-y-2 pt-2 border-t border-[#E2E8F0]">
-                <span className="text-xs font-extrabold text-[#031B2A] block">Tenant Preference</span>
+                <span className="text-xs font-extrabold text-[#001741] block">Tenant Preference</span>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
                     { id: 'all', label: 'Any' },
@@ -843,7 +843,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                       className={`py-1.5 px-2 rounded-xl text-xs font-bold text-center transition cursor-pointer border ${
                         selectedTenantPref === t.id
                           ? 'bg-[#0F766E] text-white border-[#0F766E]'
-                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#031B2A] border-[#E2E8F0]'
+                          : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#001741] border-[#E2E8F0]'
                       }`}
                     >
                       {t.label}
@@ -876,7 +876,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                       <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]" />
 
                       {/* Mumbai Region Label */}
-                      <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-black text-[#031B2A] shadow-sm">
+                      <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-black text-[#001741] shadow-sm">
                         📍 Mumbai Coastal &amp; Western Suburbs
                       </div>
 
@@ -924,7 +924,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                               <span className="text-[10px] font-black uppercase text-[#0F766E] bg-[#CCFBF1] px-2 py-0.5 rounded-md">
                                 {activeMapProperty.locality}
                               </span>
-                              <h4 className="text-xs font-black text-[#031B2A] truncate mt-0.5">
+                              <h4 className="text-xs font-black text-[#001741] truncate mt-0.5">
                                 {activeMapProperty.title}
                               </h4>
                               <div className="text-xs font-extrabold text-[#0F766E]">
@@ -959,7 +959,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                 </div>
                 
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-black text-[#031B2A]">
+                  <h3 className="text-xl sm:text-2xl font-black text-[#001741]">
                     No homes found matching your exact filters
                   </h3>
                   <p className="text-xs sm:text-sm text-[#64748B] mt-1.5 max-w-md mx-auto">
@@ -980,7 +980,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                           resetFilters();
                           setSearchQuery(loc);
                         }}
-                        className="px-3 py-1.5 rounded-full bg-[#F1F5F9] hover:bg-[#CCFBF1] text-xs font-bold text-[#031B2A] hover:text-[#064E3B] transition cursor-pointer"
+                        className="px-3 py-1.5 rounded-full bg-[#F1F5F9] hover:bg-[#CCFBF1] text-xs font-bold text-[#001741] hover:text-[#064E3B] transition cursor-pointer"
                       >
                         {loc}
                       </button>
@@ -1022,7 +1022,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
             <div className="p-5 border-b border-[#E2E8F0] flex items-center justify-between sticky top-0 bg-white z-20">
               <div className="flex items-center gap-2">
                 <SlidersHorizontal className="w-4 h-4 text-[#0F766E]" />
-                <span className="text-base font-black text-[#031B2A]">All Filters</span>
+                <span className="text-base font-black text-[#001741]">All Filters</span>
               </div>
               <button
                 type="button"
@@ -1054,7 +1054,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* BHK */}
               <div className="space-y-2">
-                <span className="text-xs font-black text-[#031B2A] block">BHK Layout</span>
+                <span className="text-xs font-black text-[#001741] block">BHK Layout</span>
                 <div className="grid grid-cols-3 gap-2">
                   {BHK_OPTIONS.map((bhk) => (
                     <button
@@ -1075,7 +1075,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
 
               {/* Amenities */}
               <div className="space-y-2">
-                <span className="text-xs font-black text-[#031B2A] block">Amenities</span>
+                <span className="text-xs font-black text-[#001741] block">Amenities</span>
                 <div className="space-y-2">
                   {AMENITY_OPTIONS.map((a) => (
                     <label key={a.id} className="flex items-center gap-2 text-xs font-semibold text-[#334155]">
@@ -1097,7 +1097,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
               <button
                 type="button"
                 onClick={resetFilters}
-                className="py-3 px-4 rounded-xl text-xs font-black text-[#64748B] hover:text-[#031B2A] bg-slate-100 flex-1 text-center"
+                className="py-3 px-4 rounded-xl text-xs font-black text-[#64748B] hover:text-[#001741] bg-slate-100 flex-1 text-center"
               >
                 Reset All
               </button>
@@ -1119,7 +1119,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
       {voiceModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
           <div
-            className="fixed inset-0 bg-[#031B2A]/60 backdrop-blur-xs transition-opacity"
+            className="fixed inset-0 bg-[#001741]/60 backdrop-blur-xs transition-opacity"
             onClick={() => setVoiceModalOpen(false)}
           />
 
@@ -1139,7 +1139,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
             </div>
 
             <div>
-              <h3 className="text-xl font-black text-[#031B2A]">
+              <h3 className="text-xl font-black text-[#001741]">
                 Listening for your requirements...
               </h3>
               <p className="text-xs text-[#64748B] mt-1">
@@ -1163,7 +1163,7 @@ export const SearchPageClient: React.FC<SearchPageClientProps> = ({
                       setSearchQuery(prompt.split(' in ')[1]?.split(' under ')[0] || prompt);
                       setVoiceModalOpen(false);
                     }}
-                    className="w-full text-left p-2.5 rounded-xl bg-[#F8FAFC] hover:bg-[#CCFBF1] text-xs font-bold text-[#031B2A] border border-[#E2E8F0] transition"
+                    className="w-full text-left p-2.5 rounded-xl bg-[#F8FAFC] hover:bg-[#CCFBF1] text-xs font-bold text-[#001741] border border-[#E2E8F0] transition"
                   >
                     "{prompt}"
                   </button>

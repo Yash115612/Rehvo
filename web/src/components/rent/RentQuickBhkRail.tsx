@@ -35,8 +35,8 @@ export const RentQuickBhkRail: React.FC<RentQuickBhkRailProps> = ({
             onClick={() => onSelectBhk(opt.value)}
             className={`h-9 px-4 sm:px-5 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 cursor-pointer active:scale-95 flex items-center gap-1.5 ${
               isActive
-                ? 'rehvo-glass-card text-[#031B2A] shadow-xs font-extrabold -translate-y-0.5 border-white/90'
-                : 'rehvo-glass-subtle text-[#64748B] hover:text-[#031B2A] hover:bg-white/50'
+                ? 'rehvo-glass-card text-[#001741] shadow-xs font-extrabold -translate-y-0.5 border-white/90'
+                : 'rehvo-glass-subtle text-[#64748B] hover:text-[#001741] hover:bg-white/50'
             }`}
           >
             {isActive && opt.value !== '' && (

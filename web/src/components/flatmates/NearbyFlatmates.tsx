@@ -20,7 +20,7 @@ export const NearbyFlatmates: React.FC<NearbyFlatmatesProps> = ({ flatmates, onS
           <MapPin className="w-3.5 h-3.5" />
           <span>Local Area Discovery</span>
         </div>
-        <h2 className="text-xl sm:text-2xl font-black text-[#031B2A] tracking-tight">
+        <h2 className="text-xl sm:text-2xl font-black text-[#001741] tracking-tight">
           Flatmates near you
         </h2>
         <p className="text-xs text-[#64748B] font-semibold mt-0.5">

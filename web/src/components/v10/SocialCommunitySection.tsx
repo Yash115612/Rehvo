@@ -72,7 +72,7 @@ export const SocialCommunitySection: React.FC = () => {
             <span>Official Instagram Community</span>
           </div>
 
-          <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight leading-tight">
             Join India&apos;s Fastest Growing Rental Community
           </h2>
 
@@ -86,7 +86,7 @@ export const SocialCommunitySection: React.FC = () => {
           
           {/* Left Column (5 cols): Main Instagram CTA Card */}
           <div className="lg:col-span-5 flex flex-col">
-            <div className="bg-gradient-to-br from-[#031B2A] via-[#0F2938] to-[#1E293B] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 text-white border border-[#E2E8F0]/20 shadow-card flex flex-col justify-between h-full relative overflow-hidden group">
+            <div className="bg-gradient-to-br from-[#001741] via-[#0F2938] to-[#1E293B] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 text-white border border-[#E2E8F0]/20 shadow-card flex flex-col justify-between h-full relative overflow-hidden group">
               
               {/* Card ambient orange glow */}
               <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-[#F97316]/20 via-[#FB7185]/20 to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -96,7 +96,7 @@ export const SocialCommunitySection: React.FC = () => {
                 {/* Header Row: IG Icon + Badge */}
                 <div className="flex items-center justify-between gap-3">
                   <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-[#FF543E] via-[#FF0077] to-[#833AB4] p-0.5 shadow-lg shadow-pink-900/30 flex items-center justify-center shrink-0">
-                    <div className="w-full h-full bg-[#031B2A]/20 backdrop-blur-xs rounded-[14px] flex items-center justify-center">
+                    <div className="w-full h-full bg-[#001741]/20 backdrop-blur-xs rounded-[14px] flex items-center justify-center">
                       <Instagram className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
                     </div>
                   </div>
@@ -156,7 +156,7 @@ export const SocialCommunitySection: React.FC = () => {
                   rel="noopener noreferrer"
                   aria-label="Follow REHVO on Instagram"
                   title="Follow REHVO on Instagram"
-                  className="w-full h-12 rounded-2xl bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#E11D48] hover:from-[#FB923C] hover:to-[#BE123C] text-white font-black text-sm flex items-center justify-center gap-2.5 transition-all duration-200 shadow-lg shadow-orange-950/40 hover:shadow-orange-700/50 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-[#F97316] focus:ring-offset-2 focus:ring-offset-[#031B2A]"
+                  className="w-full h-12 rounded-2xl bg-gradient-to-r from-[#F97316] via-[#EA580C] to-[#E11D48] hover:from-[#FB923C] hover:to-[#BE123C] text-white font-black text-sm flex items-center justify-center gap-2.5 transition-all duration-200 shadow-lg shadow-orange-950/40 hover:shadow-orange-700/50 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-[#F97316] focus:ring-offset-2 focus:ring-offset-[#001741]"
                 >
                   <Instagram className="w-4 h-4" />
                   <span>Follow on Instagram</span>
@@ -185,7 +185,7 @@ export const SocialCommunitySection: React.FC = () => {
                       <span className="w-2 h-2 rounded-full bg-[#EA580C]/40 group-hover:bg-[#EA580C] transition-colors" />
                     </div>
 
-                    <h3 className="text-base sm:text-lg font-black text-[#031B2A] tracking-tight group-hover:text-[#EA580C] transition-colors">
+                    <h3 className="text-base sm:text-lg font-black text-[#001741] tracking-tight group-hover:text-[#EA580C] transition-colors">
                       {item.title}
                     </h3>
 

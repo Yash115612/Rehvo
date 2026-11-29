@@ -29,7 +29,7 @@ export default function StoriesIndexPage() {
             <Sparkles className="w-3.5 h-3.5 text-[#0F766E]" />
             <span>DISCOVER-READY VISUAL STORIES</span>
           </div>
-          <h1 className="text-3xl sm:text-5xl font-black text-[#031B2A] tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-black text-[#001741] tracking-tight">
             Explore Mumbai in Web Stories
           </h1>
           <p className="text-sm sm:text-base text-[#64748B] max-w-2xl mx-auto font-medium">

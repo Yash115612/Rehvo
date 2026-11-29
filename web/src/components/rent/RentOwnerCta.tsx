@@ -11,12 +11,12 @@ export const RentOwnerCta: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         {/* Left Info */}
         <div className="lg:col-span-7 space-y-4">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full rehvo-glass-subtle text-[#031B2A] text-[11px] font-bold uppercase tracking-wider shadow-2xs">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full rehvo-glass-subtle text-[#001741] text-[11px] font-bold uppercase tracking-wider shadow-2xs">
             <KeyRound className="w-3.5 h-3.5 text-[#0F766E]" />
             <span>FOR PROPERTY OWNERS & LANDLORDS</span>
           </div>
 
-          <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#031B2A] tracking-tight leading-tight">
+          <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#001741] tracking-tight leading-tight">
             Have a residential flat or house to rent?
           </h3>
 
@@ -25,15 +25,15 @@ export const RentOwnerCta: React.FC = () => {
           </p>
 
           <div className="flex flex-wrap gap-2.5 pt-1">
-            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs border border-white/70">
+            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs border border-white/70">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#16A34A]" />
               <span>Verified Listing Charged</span>
             </div>
-            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs border border-white/70">
+            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs border border-white/70">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#16A34A]" />
               <span>Verified Working Tenants</span>
             </div>
-            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#031B2A] shadow-2xs border border-white/70">
+            <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full rehvo-glass-subtle text-xs font-bold text-[#001741] shadow-2xs border border-white/70">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#16A34A]" />
               <span>Direct In-App Chat</span>
             </div>

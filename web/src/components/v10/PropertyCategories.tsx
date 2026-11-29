@@ -106,7 +106,7 @@ export const PropertyCategories: React.FC = () => {
             <div className="text-[11px] font-black tracking-widest text-[#0F766E] uppercase">
               Explore by Space
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Property Categories
             </h2>
           </div>
@@ -139,7 +139,7 @@ export const PropertyCategories: React.FC = () => {
                 </div>
 
                 <div className="space-y-0.5">
-                  <h3 className="text-xs font-extrabold text-[#031B2A] group-hover:text-[#0F766E] transition leading-tight">
+                  <h3 className="text-xs font-extrabold text-[#001741] group-hover:text-[#0F766E] transition leading-tight">
                     {cat.title}
                   </h3>
                   <p className="text-[10px] text-[#64748B] line-clamp-1 font-medium">

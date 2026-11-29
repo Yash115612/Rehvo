@@ -13,7 +13,7 @@ export const PropertyNotFoundView: React.FC = () => {
         <span className="text-xs font-extrabold text-[#0F766E] uppercase tracking-wider">
           Listing Unavailable
         </span>
-        <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight">
           Property not found or expired
         </h1>
         <p className="text-sm text-[#64748B] max-w-md mx-auto leading-relaxed">

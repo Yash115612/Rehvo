@@ -28,7 +28,7 @@ export default function GlobalError({
           <AlertTriangle className="w-7 h-7" />
         </div>
 
-        <h1 className="text-2xl sm:text-4xl font-black text-[#031B2A] tracking-tight mb-3">
+        <h1 className="text-2xl sm:text-4xl font-black text-[#001741] tracking-tight mb-3">
           Something went wrong
         </h1>
 

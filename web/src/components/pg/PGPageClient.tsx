@@ -157,7 +157,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <span className="truncate">Verified Listing &bull; Direct Wardens &amp; Owners</span>
             </div>
 
-            <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight leading-tight">
+            <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight leading-tight">
               Verified PGs &amp; Student Hostels in Mumbai
             </h1>
 
@@ -175,13 +175,13 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search college, locality or landmark..."
-                className="w-full bg-transparent px-2.5 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#031B2A] placeholder:text-[#94A3B8] focus:outline-none truncate"
+                className="w-full bg-transparent px-2.5 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#001741] placeholder:text-[#94A3B8] focus:outline-none truncate"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="p-1.5 text-xs text-[#64748B] hover:text-[#031B2A] mr-1 shrink-0"
+                  className="p-1.5 text-xs text-[#64748B] hover:text-[#001741] mr-1 shrink-0"
                 >
                   Clear
                 </button>
@@ -199,7 +199,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-bold transition-all cursor-pointer ${
                   selectedGender === tab.id
                     ? 'bg-[#0F766E] text-white shadow-sm'
-                    : 'bg-white text-[#031B2A] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
+                    : 'bg-white text-[#001741] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                 }`}
               >
                 {tab.label}
@@ -218,7 +218,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.4]" />
               </div>
               <div className="min-w-0">
-                <div className="text-[11px] sm:text-xs font-black text-[#031B2A] truncate">Verified Listing</div>
+                <div className="text-[11px] sm:text-xs font-black text-[#001741] truncate">Verified Listing</div>
                 <div className="text-[9px] sm:text-[10px] text-[#64748B] font-semibold truncate">Direct with owner</div>
               </div>
             </div>
@@ -228,7 +228,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 <Utensils className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">Fresh Meals Daily</div>
+                <div className="text-xs font-black text-[#001741]">Fresh Meals Daily</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">Breakfast, lunch &amp; dinner</div>
               </div>
             </div>
@@ -238,7 +238,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 <Wifi className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">300 Mbps WiFi</div>
+                <div className="text-xs font-black text-[#001741]">300 Mbps WiFi</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">High-speed study &amp; work</div>
               </div>
             </div>
@@ -248,7 +248,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 <Lock className="w-5 h-5 stroke-[2.4]" />
               </div>
               <div>
-                <div className="text-xs font-black text-[#031B2A]">Biometric &amp; CCTV</div>
+                <div className="text-xs font-black text-[#001741]">Biometric &amp; CCTV</div>
                 <div className="text-[10px] text-[#64748B] font-semibold">Safe for women &amp; students</div>
               </div>
             </div>
@@ -269,8 +269,8 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
                 onClick={() => setSelectedLocality(loc)}
                 className={`text-xs font-bold px-3 py-1.5 rounded-full shrink-0 transition cursor-pointer ${
                   selectedLocality === loc
-                    ? 'bg-[#031B2A] text-white shadow-2xs'
-                    : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#031B2A] border border-[#E2E8F0]'
+                    ? 'bg-[#001741] text-white shadow-2xs'
+                    : 'bg-[#F8FAFC] text-[#64748B] hover:text-[#001741] border border-[#E2E8F0]'
                 }`}
               >
                 {loc}
@@ -327,7 +327,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
             </div>
 
             <div className="text-xs font-bold text-[#64748B]">
-              Showing <span className="text-[#031B2A] font-black">{filteredProperties.length}</span> Verified PGs
+              Showing <span className="text-[#001741] font-black">{filteredProperties.length}</span> Verified PGs
             </div>
           </div>
         </div>
@@ -346,7 +346,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
             <div className="w-14 h-14 rounded-2xl bg-[#CCFBF1] text-[#0F766E] flex items-center justify-center mx-auto">
               <BedDouble className="w-7 h-7" />
             </div>
-            <h3 className="text-lg font-black text-[#031B2A]">No PGs matched these specific filters</h3>
+            <h3 className="text-lg font-black text-[#001741]">No PGs matched these specific filters</h3>
             <p className="text-xs text-[#64748B]">
               Try clearing filters or changing your budget to explore more verified Mumbai PGs and hostels.
             </p>
@@ -372,7 +372,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
       <section className="bg-white border-t border-[#E2E8F0] py-12 sm:py-16">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Top Student &amp; IT PG Hotspots in Mumbai
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B]">
@@ -389,7 +389,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Ideal for students of NMIMS, Mithibai, DJ Sanghvi, and NM College. Walking distance to SV Road and Vile Parle Station.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Avg. Rent: ₹14k - ₹22k / bed</div>
+              <div className="text-[11px] font-bold text-[#001741]">Avg. Rent: ₹14k - ₹22k / bed</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -400,7 +400,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Preferred by IIT Bombay students, coders, and startup interns. Peaceful lake views with green campus surroundings.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Avg. Rent: ₹11k - ₹18k / bed</div>
+              <div className="text-[11px] font-bold text-[#001741]">Avg. Rent: ₹11k - ₹18k / bed</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -411,7 +411,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Mumbai’s most connected transit hub. High concentration of media agencies, SEEPZ, and direct Metro Line 1 &amp; 2A access.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Avg. Rent: ₹12k - ₹19k / bed</div>
+              <div className="text-[11px] font-bold text-[#001741]">Avg. Rent: ₹12k - ₹19k / bed</div>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
@@ -422,7 +422,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <p className="text-xs text-[#64748B] leading-relaxed">
                 Walking distance to the Bharat Diamond Bourse, ICICI, and multinational corporate HQs with zero commute friction.
               </p>
-              <div className="text-[11px] font-bold text-[#031B2A]">Avg. Rent: ₹13k - ₹24k / bed</div>
+              <div className="text-[11px] font-bold text-[#001741]">Avg. Rent: ₹13k - ₹24k / bed</div>
             </div>
           </div>
         </div>
@@ -431,7 +431,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
       {/* 06: PG & HOSTEL FAQS */}
       <section className="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-6">
         <div className="text-center space-y-2">
-          <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
             Frequently Asked Questions
           </h2>
           <p className="text-xs sm:text-sm text-[#64748B]">
@@ -448,7 +448,7 @@ export const PGPageClient: React.FC<PGPageClientProps> = ({ initialProperties })
               <button
                 type="button"
                 onClick={() => setExpandedFaq(expandedFaq === index ? null : index)}
-                className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#031B2A] cursor-pointer"
+                className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#001741] cursor-pointer"
               >
                 <span>{faq.q}</span>
                 <ChevronDown

@@ -11,7 +11,7 @@ export const HostCTA: React.FC = () => {
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-[#FFFFFF] rounded-[28px] sm:rounded-[36px] p-6 sm:p-10 border border-[#E2E8F0] shadow-sm">
           {/* Left Visual Architectural Interior (5 Cols) */}
-          <div className="lg:col-span-5 relative h-[280px] sm:h-[360px] rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#031B2A] shadow-inner">
+          <div className="lg:col-span-5 relative h-[280px] sm:h-[360px] rounded-2xl sm:rounded-[28px] overflow-hidden bg-[#001741] shadow-inner">
             <RehvoImage
               src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&auto=format&fit=crop&q=80"
               alt="Architectural luxury interior"
@@ -20,10 +20,10 @@ export const HostCTA: React.FC = () => {
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#031B2A]/85 via-transparent to-transparent z-10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#001741]/85 via-transparent to-transparent z-10 pointer-events-none" />
 
             <div className="absolute bottom-5 left-5 right-5 text-white z-20 space-y-1">
-              <span className="bg-[#031B2A]/90 backdrop-blur-xs text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 shadow-xs">
+              <span className="bg-[#001741]/90 backdrop-blur-xs text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-full inline-flex items-center gap-1.5 shadow-xs">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#16A34A]" />
                 <span>DIRECT LANDLORD PLATFORM</span>
               </span>
@@ -40,7 +40,7 @@ export const HostCTA: React.FC = () => {
                 FOR PROPERTY OWNERS & HOSTS
               </span>
 
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#031B2A] tracking-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#001741] tracking-tight">
                 Have a property to rent?
               </h2>
 
@@ -49,19 +49,19 @@ export const HostCTA: React.FC = () => {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-6">
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#16A34A] flex-shrink-0" />
                   <span>Flats, Apartments, PGs & Stays</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#16A34A] flex-shrink-0" />
                   <span>Offices, Shops & Showrooms</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#16A34A] flex-shrink-0" />
                   <span>Direct In-App Landlord Chat</span>
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-[#031B2A]">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#001741]">
                   <CheckCircle2 className="w-4 h-4 text-[#16A34A] flex-shrink-0" />
                   <span>100% Free Listing Submission</span>
                 </div>
@@ -80,7 +80,7 @@ export const HostCTA: React.FC = () => {
 
               <Link
                 href="/list-property?category=commercial"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#031B2A] text-xs font-bold px-6 py-3.5 rounded-full border border-[#E2E8F0] transition"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#001741] text-xs font-bold px-6 py-3.5 rounded-full border border-[#E2E8F0] transition"
               >
                 <Building className="w-4 h-4 text-[#4263EB]" />
                 <span>List Commercial Space</span>

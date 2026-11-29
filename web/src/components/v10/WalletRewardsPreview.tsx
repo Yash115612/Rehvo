@@ -56,7 +56,7 @@ export const WalletRewardsPreview: React.FC = () => {
               <Sparkles className="w-3 h-3 text-[#0F766E]" />
               <span>LOYALTY & REWARDS</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-[#031B2A] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#001741] tracking-tight">
               Wallet Rewards Preview
             </h2>
             <p className="text-xs sm:text-sm text-[#64748B] mt-1 font-medium max-w-xl">
@@ -94,7 +94,7 @@ export const WalletRewardsPreview: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="text-base font-black text-[#031B2A] mb-1.5">{item.title}</h3>
+                  <h3 className="text-base font-black text-[#001741] mb-1.5">{item.title}</h3>
                   <p className="text-xs text-[#64748B] leading-relaxed font-medium">
                     {item.desc}
                   </p>

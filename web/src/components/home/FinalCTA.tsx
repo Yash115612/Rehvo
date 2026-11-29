@@ -8,7 +8,7 @@ export const FinalCTA: React.FC = () => {
   return (
     <section className="py-14 sm:py-20 bg-[#F8FAFC]">
       <div className="max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#031B2A] rounded-[36px] p-8 sm:p-14 text-center text-white relative overflow-hidden shadow-2xl border border-stone-800">
+        <div className="bg-[#001741] rounded-[36px] p-8 sm:p-14 text-center text-white relative overflow-hidden shadow-2xl border border-stone-800">
           {/* Ambient light effect */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-[#CCFBF1]0/15 rounded-full blur-[100px] pointer-events-none" />
 
