@@ -263,8 +263,8 @@ export default function RentalDashboardPage() {
                   </div>
 
                   <div className="absolute bottom-4 left-4 right-4 text-white">
-                    <h2 className="text-xl sm:text-2xl font-black">{INITIAL_PROPERTY.name}</h2>
-                    <p className="text-xs sm:text-sm text-slate-200 mt-0.5">{INITIAL_PROPERTY.locality}</p>
+                    <h2 className="text-xl sm:text-2xl font-black text-white drop-shadow-sm">{INITIAL_PROPERTY.name}</h2>
+                    <p className="text-xs sm:text-sm text-white/90 mt-0.5 font-medium drop-shadow-xs">{INITIAL_PROPERTY.locality}</p>
                   </div>
                 </div>
 
